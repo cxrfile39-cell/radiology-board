@@ -1,6 +1,6 @@
 {
- "latest": "2026-11-23",
- "updated": "2026-11-23 10:55",
+ "latest": "2026-11-30",
+ "updated": "2026-11-30 06:33",
  "groups": [
   [
    "dx",
@@ -40,6 +40,15 @@
     "Clin Neuroradiol"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "UK RDCN/ABN · J Neurol Neurosurg Psychiatry",
+     "t": "Clinical guidance for the diagnosis and management of neurosarcoidosis: recommendations from the UK Neurosarcoidosis Rare Disease Collaborative Network and the Association of British Neurologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43098727/",
+     "p": "英國神經類肉瘤病診斷與處置指引，涵蓋 MRI 等影像在診斷分級與治療追蹤的角色。"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-11",
@@ -174,6 +183,26 @@
    ],
    "g": [
     {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "Multisociety · Arch Osteoporos",
+     "t": "Standardized framework for periprosthetic DXA in hip and knee arthroplasty: multisociety RAND/UCLA consensus recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43071296/",
+     "p": "多學會 RAND/UCLA 共識：統一髖、膝關節置換後假體周圍 DXA 的擷取、ROI、LSC 判讀與結構化報告，但不建議常規篩檢。"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "SSR · Skeletal Radiol",
+     "t": "SSR AI committee position statement: top 10 high-impact AI applications and value propositions for musculoskeletal radiologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43073385/",
+     "p": "SSR AI 委員會調查百餘位會員，列出對骨骼肌肉放射科最有價值的 10 大 AI 應用與價值主張。",
+     "f": "2.2",
+     "fy": "2024"
+    },
+    {
      "w": "2026-11-19",
      "d": "2026-04",
      "o": "ACR AC",
@@ -212,6 +241,33 @@
     "Radiol Cardiothorac Imaging"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "中國研究型醫院學會 · Zhonghua Yi Xue Za Zhi",
+     "t": "Expert consensus on imaging diagnosis of comorbid pulmonary tuberculosis and lung cancer (2026 edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43079827/",
+     "p": "中國專家共識：肺結核合併肺癌的影像表現、鑑別重點與 CT 診斷流程標準化。"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "BSR · Rheumatology (Oxford)",
+     "t": "The 2026 BSR Guideline for the diagnosis and management of systemic autoimmune rheumatic disease associated interstitial lung disease (SARD-ILD)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43039021/",
+     "p": "英國風濕病學會 2026 自體免疫疾病相關間質性肺病指引，含 HRCT 篩檢與追蹤建議。"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "JRS · Respir Investig",
+     "t": "The JRS guideline for the management of drug-induced lung disease",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43057095/",
+     "p": "日本呼吸器學會藥物性肺損傷指引更新，強調排除感染與心衰竭，並重視 DAD 型態的高死亡風險。"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-10",
@@ -312,6 +368,24 @@
    ],
    "g": [
     {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "Japan · Hepatol Res",
+     "t": "Consensus Statements on the Clinical Practice for Patients With Fontan-Associated Liver Disease",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43038485/",
+     "p": "Fontan 術後肝病（FALD）共識：約半數 10–20 年內出現肝異常，提出影像監測與 HCC 篩檢等實務建議。"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "AGA · Clin Gastroenterol Hepatol",
+     "t": "AGA Clinical Practice Update on the Role of Liver Biopsy: Commentary",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43062379/",
+     "p": "AGA 實務更新：在非侵入性檢查普及下，肝切片於肝病、肝功能異常與肝腫瘤評估中的適應症與最佳做法。"
+    },
+    {
      "w": "2026-11-23",
      "d": "2026-11",
      "k": "Guideline",
@@ -403,6 +477,17 @@
    ],
    "g": [
     {
+     "w": "2026-11-30",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "RadioGraphics",
+     "t": "Role of MRI in Evaluating Lower Genitourinary Trauma: A Pictorial Review",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43084433/",
+     "p": "下泌尿生殖道外傷以 US、CT 與尿道/膀胱攝影為主；MRI 在陰莖骨折、睪丸損傷與尿道狹窄重建前評估有輔助價值。",
+     "f": "6.2",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-23",
      "d": "2026-11",
      "k": "Guideline",
@@ -471,6 +556,17 @@
     "Abdom Radiol (NY)"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Commentary",
+     "o": "Diagn Interv Imaging",
+     "t": "PI-QUAL version 2: Consensus at the extremes, uncertainty in everyday practice?",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43086099/",
+     "p": "評論 PI-QUAL v2：對影像品質極好與極差的判定一致，但日常中間品質的判讀仍不確定。",
+     "f": "11.1",
+     "fy": "2025"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-11",
@@ -549,6 +645,28 @@
    ],
    "g": [
     {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Radiol Imaging Cancer",
+     "t": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43102378/",
+     "p": "38 篇研究、逾 420 萬次檢查：AI 輔助判讀偵測率最高，AI 分流最能減少偽陽性召回；不支持單獨以 AI 取代放射科醫師。",
+     "f": "7.2",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "RadioGraphics",
+     "t": "Role of Cryoablation in Breast Cancer: Current Evidence, Clinical Applications, and Future Directions",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43084432/",
+     "p": "影像導引冷凍消融用於高齡、低風險早期乳癌的證據、技術與可能的免疫調節角色。",
+     "f": "6.2",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-23",
      "d": "2026-11",
      "k": "Original",
@@ -580,6 +698,26 @@
     "Abdom Radiol (NY)"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "GynFoch · Facts Views Vis Obgyn",
+     "t": "Diagnosis and management of adenomyosis and its impact on ART-an international expert consensus from GynFoch 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43102288/",
+     "p": "國際專家共識：子宮肌腺症的影像（US/MRI）診斷標準化，以及對人工生殖結果的影響與處置。"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "CIRSE · CVIR",
+     "t": "CIRSE Standards of Practice for the Endovascular Treatment of Pelvic Venous Disorders in Women",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43086478/",
+     "p": "CIRSE 女性骨盆靜脈疾患血管內治療執業標準，涵蓋術前影像評估、病人選擇與栓塞技術。",
+     "f": "3.4",
+     "fy": "2025"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-10",
@@ -621,6 +759,15 @@
     "Pediatr Blood Cancer"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "J Pediatr Surg",
+     "t": "Impact of an Ultrasound-First Clinical Care Guideline on Imaging Utilization and Diagnostic Performance in Suspected Midgut Volvulus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43072556/",
+     "p": "嬰兒疑似腸扭轉改採超音波優先流程後，評估影像使用量、診斷表現與送開刀房時間的變化。"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-11",
@@ -691,6 +838,15 @@
     "J Trauma Acute Care Surg"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Commentary",
+     "o": "Int J Emerg Med",
+     "t": "What the 2026 AHA acute ischemic stroke guideline changes in emergency care",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43058480/",
+     "p": "從急診角度整理 2026 AHA/ASA 急性缺血性中風指引的重要改變。"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-11",
@@ -790,6 +946,24 @@
    ],
    "g": [
     {
+     "w": "2026-11-30",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "Trans-Atlantic Delphi · Semin Vasc Surg",
+     "t": "A trans-Atlantic, expert-based Delphi consensus document on the management of patients with abdominal aortic aneurysms",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43098646/",
+     "p": "美歐各 25 位專家 Delphi：多數同意未達門檻（男 <5.5 cm、女 <5.0 cm）的 AAA 保守追蹤，並比較兩地做法差異。"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Review",
+     "o": "AHA · Circulation",
+     "t": "Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common Presentations and Emergencies: A Scientific Statement From the American Heart Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43036895/",
+     "p": "AHA 科學聲明：住院與急性情境下 PAD 的診斷與處置，含血管通路相關併發症與急性肢體缺血。"
+    },
+    {
      "w": "2026-11-19",
      "d": "2026",
      "o": "ESVS · EJVES",
@@ -838,6 +1012,17 @@
     "CVIR Endovasc"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "CIRSE · CVIR",
+     "t": "CIRSE Standards of Practice for the Endovascular Treatment of Pelvic Venous Disorders in Women",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43086478/",
+     "p": "CIRSE 女性骨盆靜脈疾患血管內治療執業標準，涵蓋術前影像評估、病人選擇與栓塞技術。",
+     "f": "3.4",
+     "fy": "2025"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-11",
@@ -889,6 +1074,28 @@
     "Int J Hyperthermia"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "RadioGraphics",
+     "t": "Role of Cryoablation in Breast Cancer: Current Evidence, Clinical Applications, and Future Directions",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43084432/",
+     "p": "影像導引冷凍消融用於高齡、低風險早期乳癌的證據、技術與可能的免疫調節角色。",
+     "f": "6.2",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Review",
+     "o": "Skeletal Radiol",
+     "t": "Image-guided ablation treatment of Desmoid tumors: an approach for management and integration into the national comprehensive cancer network ® guidelines",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43033237/",
+     "p": "硬纖維瘤以影像導引冷凍消融達局部控制，並說明如何納入 NCCN 處置流程。",
+     "f": "2.2",
+     "fy": "2024"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-11",
@@ -1253,6 +1460,17 @@
    ],
    "g": [
     {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "Abdom Radiol",
+     "t": "Use of a large language model for identification and extraction of actionable details from recommendations for additional imaging in abdominopelvic CT reports",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43076966/",
+     "p": "比較 GPT-4.1 與 BERT 從腹骨盆 CT 報告辨識「建議追加影像」並擷取可執行細節，以支援追蹤閉環。",
+     "f": "2.3",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-19",
      "d": "2026-03",
      "o": "ACR",
@@ -1283,6 +1501,37 @@
     "Eur Radiol"
    ],
    "g": [
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "SSR · Skeletal Radiol",
+     "t": "SSR AI committee position statement: top 10 high-impact AI applications and value propositions for musculoskeletal radiologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43073385/",
+     "p": "SSR AI 委員會調查百餘位會員，列出對骨骼肌肉放射科最有價值的 10 大 AI 應用與價值主張。",
+     "f": "2.2",
+     "fy": "2024"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Radiol Imaging Cancer",
+     "t": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43102378/",
+     "p": "38 篇研究、逾 420 萬次檢查：AI 輔助判讀偵測率最高，AI 分流最能減少偽陽性召回；不支持單獨以 AI 取代放射科醫師。",
+     "f": "7.2",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "中國臨床腫瘤學會消融專委會 · Zhonghua Nei Ke Za Zhi",
+     "t": "Expert consensus on artificial intelligence optical navigation-assisted CT-guided percutaneous for thoracic lesions",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43035265/",
+     "p": "中國專家共識：AI 光學導航與機械手臂輔助 CT 導引胸部經皮穿刺的適應症、流程與安全規範。"
+    },
     {
      "w": "2026-11-23",
      "d": "2026-11",
