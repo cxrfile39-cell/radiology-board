@@ -77,6 +77,7 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
         <li><b>US</b>超音波</li><li><b>PE</b>小兒放射</li><li><b>BR</b>乳房影像</li>
       </ul>
       <p class="ex">出題編號格式：代碼-三位數，例如 NR-001、BR-001。</p>
+      <p class="ex">出題醫院選單依衛生福利部「108-114年醫院評鑑及教學醫院評鑑合格名單」的醫學中心與準醫學中心整理；不在名單上的醫院可選「其他」自行輸入。</p>
     </section>
   </div>
 </div></header>
@@ -100,7 +101,7 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
   <p class="hint" style="margin:-8px 0 14px">※ 本頁所有範例與提示文字（年齡、病史、診斷等）皆為虛擬，與任何真實病人、醫師或醫院無關。</p>
   <div class="grid">
     <label><span>命題醫師（中文姓名）</span><input id="doc" placeholder="請輸入命題醫師中文姓名" autocomplete="name"><div class="warn" id="docW"></div></label>
-    <label class="w2"><span>出題醫院（中文全名）</span><input id="hos" placeholder="請輸入出題醫院中文全名"><div class="warn" id="hosW"></div></label>
+    <label class="w2"><span>出題醫院（中文全名）</span><select id="hosSel"><option value="">請選擇出題醫院</option><optgroup label="北區醫學中心"><option>國立臺灣大學醫學院附設醫院</option><option>國立臺灣大學醫學院附設醫院兒童醫院</option><option>三軍總醫院</option><option>臺北榮民總醫院</option><option>臺北長庚紀念醫院</option><option>林口長庚紀念醫院</option><option>國泰綜合醫院</option><option>馬偕紀念醫院</option><option>淡水馬偕紀念醫院</option><option>馬偕兒童醫院</option><option>新光吳火獅紀念醫院</option><option>臺北市立萬芳醫院</option><option>亞東紀念醫院</option><option>臺北慈濟醫院</option><option>衛生福利部雙和醫院</option><option>國立臺灣大學醫學院附設醫院新竹臺大分院新竹醫院</option></optgroup><optgroup label="中區醫學中心"><option>臺中榮民總醫院</option><option>中國醫藥大學附設醫院</option><option>中國醫藥大學兒童醫院</option><option>中山醫學大學附設醫院</option><option>彰化基督教醫院</option><option>彰化基督教兒童醫院</option></optgroup><optgroup label="南區醫學中心"><option>國立成功大學醫學院附設醫院</option><option>奇美醫院</option></optgroup><optgroup label="高屏區醫學中心"><option>高雄榮民總醫院</option><option>高雄長庚紀念醫院</option><option>義大醫院</option><option>高雄醫學大學附設中和紀念醫院</option></optgroup><optgroup label="東區醫學中心"><option>花蓮慈濟醫院</option></optgroup><optgroup label="準醫學中心"><option>臺北醫學大學附設醫院</option><option>國立臺灣大學醫學院附設醫院雲林分院</option><option>大林慈濟醫院</option></optgroup><option value="__other">其他（自行輸入）</option></select><input id="hos" placeholder="請輸入出題醫院中文全名" style="margin-top:8px" hidden><div class="warn" id="hosW"></div></label>
     <label><span>醫院層級</span><select id="lvl"><option value="5">準醫學中心以上（每類 5 題）</option><option value="3">區域醫院以上（每類 3 題）</option></select></label>
     <label><span>次專科</span><select id="sub"></select></label>
     <label><span>起始編號</span><input id="start" type="number" min="1" max="999" value="1" inputmode="numeric"><div class="hint">第一題編號，之後自動遞增</div></label>
@@ -181,7 +182,7 @@ const ageTxt=q=>String(q.age).trim()?`${String(q.age).trim()}-year-old`:"";
 const filled=q=>q.slides.filter(s=>s.length);
 
 $("sub").innerHTML=SUBS.map(([c,n])=>`<option value="${c}">${c}　${n}</option>`).join("");
-$("doc").value=S.doc;$("hos").value=S.hos;$("lvl").value=S.lvl;$("sub").value=S.sub;$("start").value=st();
+$("doc").value=S.doc;$("hos").value=S.hos;{const o=[...$("hosSel").options].some(o=>o.value===S.hos&&S.hos);$("hosSel").value=o?S.hos:(S.hos?"__other":"");$("hos").hidden=$("hosSel").value!=="__other"}$("lvl").value=S.lvl;$("sub").value=S.sub;$("start").value=st();
 
 function fileName(){const n=SUBS.find(s=>s[0]===S.sub)[1];return `${S.sub}_${n}_${S.hos.trim()||"出題醫院"}_${S.doc.trim()||"命題醫師"}.pptx`.replace(/[^\p{L}\p{N} ._-]/gu,"")}
 function head(){
@@ -269,6 +270,7 @@ async function addFiles(i,k,files){
 function say(t,c){$("msg").textContent=t;$("msg").className="msg "+(c||"")}
 
 /* events */
+$("hosSel").addEventListener("change",e=>{const v=e.target.value,oth=v==="__other";$("hos").hidden=!oth;if(oth){$("hos").value="";$("hos").focus()}else{$("hos").value=v;if(v){S.lvl="5";$("lvl").value="5"}}$("hos").dispatchEvent(new Event("input"))});
 for(const id of ["doc","hos"])$(id).addEventListener("input",e=>{S[id]=e.target.value;save();head();list().forEach((q,i)=>$("pv"+q.id)&&($("pv"+q.id).innerHTML=qPreview(q,i)))});
 $("lvl").addEventListener("change",e=>{S.lvl=e.target.value;save();head()});
 $("sub").addEventListener("change",e=>{S.sub=e.target.value;$("start").value=st();save();render()});
