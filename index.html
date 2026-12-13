@@ -305,7 +305,7 @@ const WEEKS = () => ["cur", ...[...new Set(D.panels.flatMap(s=>(s.g||[]).map(x=>
 const ageDays = w => Math.round((Date.parse(D.latest)-Date.parse(w||D.latest))/864e5);
 const inMonth = x => ageDays(x.w) < 31;
 function weekLabel(w){
-  if(w==="cur"){ const e=new Date(D.latest+"T00:00:00Z"), s=new Date(e); s.setUTCDate(s.getUTCDate()-30); const md=d=>`${d.getUTCMonth()+1}/${d.getUTCDate()}`; return `近一個月 ${md(s)}–${md(e)}（含已保留）`; }
+  if(w==="cur"){ const e=new Date(D.latest+"T00:00:00Z"), s=new Date(e); s.setUTCDate(s.getUTCDate()-30); const md=d=>`${d.getUTCMonth()+1}/${d.getUTCDate()}`; return `近一個月 ${md(s)}–${md(e)}（含已收藏）`; }
   const [y,m]=w.split("-"); return `${y} 年 ${+m} 月`;
 }
 
