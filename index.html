@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radiology Guideline & Journal Board</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#123a4a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rad Board">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -98,6 +105,26 @@ footer{color:var(--dim);font-size:11.5px;padding:0 18px 30px;max-width:900px}
 .ldg{color:var(--dim);font-size:12.5px;padding:10px 0}
 .refresh{background:none;border:0;color:var(--acc);font:11.5px "IBM Plex Mono",monospace;cursor:pointer;padding:0}
 .item.gone a{opacity:.85}
+.tools{display:inline-flex;gap:6px;flex-wrap:wrap}
+.tbtn{background:none;border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:3px 9px;font:12px "IBM Plex Mono",monospace;cursor:pointer}
+.tbtn:hover{border-color:var(--acc)}
+.tbtn.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent)}
+.onlyhi{display:inline-flex;align-items:center;gap:3px;margin-left:6px;cursor:pointer}
+.onlyhi input{accent-color:var(--acc);margin:0}
+.star{margin-left:auto;background:none;border:0;cursor:pointer;font-size:15px;line-height:1;color:var(--dim);padding:0 2px}
+.star.on{color:#e0a400}
+.star:hover{color:#e0a400}
+.hl{font:600 10.5px/16px "IBM Plex Mono",monospace;padding:0 5px;border-radius:4px;color:var(--bg);background:var(--acc2)}
+.hl.ng{background:var(--acc)}
+.item.hi,.art.hi{box-shadow:inset 2px 0 0 var(--acc2);padding-left:8px}
+.pexp{background:none;border:0;color:var(--dim);cursor:pointer;font:11px "IBM Plex Mono",monospace;padding:0 0 0 8px}
+.pexp:hover{color:var(--acc)}
+.panel.fav{border-top:3px solid #e0a400}
+.panel.fav .ph h2{color:#c58a00}
+.favbar{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 6px}
+.fsrc{font:11px "IBM Plex Mono",monospace;color:var(--dim)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+#toast.show{opacity:.95}
 
 :root{--c-dx:#7fb0e8;--c-ir:#f0a45e;--c-adv:#b49ae8;--c-safe:#ec8a96}
 @media (prefers-color-scheme: light){:root{--c-dx:#2563a8;--c-ir:#b4580f;--c-adv:#6d4bb3;--c-safe:#b03a48}}
@@ -213,12 +240,14 @@ header:not(.open) #chips{display:none}
     <span>期間 <span class="seg" id="win"></span></span>
     <span>範圍 <select id="wk"></select></span>
     <span class="colsw">欄數 <span class="seg" id="cols"></span></span>
+    <span>標示 IF≥ <span class="seg" id="hiif"></span> <label class="onlyhi"><input type="checkbox" id="onlyHi">只看標示</label></span>
+    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button></span>
     <span class="custom"><input id="kw" placeholder="自訂主題，如 photon-counting CT"><button id="add">+ 面板</button></span>
   </div>
 </header>
 <main id="grid"></main>
 <footer><h3>搜尋邏輯說明</h3><ul>
-<li><b>重點指引</b>：每週一 06:33（台北時間）由 Claude 自動搜尋各科近兩週新發布的 guideline、consensus、practice parameter、ACR Appropriateness Criteria、RADS 新版本與 FDA 影像安全通報。每條須在 PubMed 查到文章編號並核對標題，或有 DOI／學會官網，查不到不收。每週更新，但面板預設顯示近一個月（31 天）內整理的所有項目，本週新加的標示「本週新增」；勾選「保留」的項目超過一個月也會一直留著（存在你的瀏覽器）。更早的月份可用上方「範圍」選單切換查看（保留最近 12 週）。</li>
+<li><b>重點指引</b>：每週一 06:33（台北時間）由 Claude 自動搜尋各科近兩週新發布的 guideline、consensus、practice parameter、ACR Appropriateness Criteria、RADS 新版本與 FDA 影像安全通報。每條須在 PubMed 查到文章編號並核對標題，或有 DOI／學會官網，查不到不收。每週更新，但面板預設顯示近一個月（31 天）內整理的所有項目，本週新加的標示「本週新增」；按 ☆ 收藏的項目超過一個月也會一直留著（存在你的瀏覽器）。更早的月份可用上方「範圍」選單切換查看（保留最近 12 週）。</li>
 <li><b>最新文章</b>：每天 05:17（台北時間）由 GitHub Actions 以 NCBI API key 向 PubMed 查詢並存成 feed.json，網頁直接讀取（網頁本身不含 key）；分四區各取最新 10 篇，依發表日期排序：
 <br>· Consensus / Guideline：科別關鍵字 + 影像關鍵字 + 文獻類型為 guideline／practice guideline／consensus statement，或標題含 consensus、recommendation、appropriateness criteria、reporting and data system、statement；不限期刊。
 <br>· Meta-analysis：科別關鍵字 + 影像關鍵字 + 文獻類型為 meta-analysis 或 systematic review；不限期刊。
@@ -233,6 +262,13 @@ header:not(.open) #chips{display:none}
 <li><b>科別關鍵字</b>：每個面板有預設關鍵字（例如 Thoracic 為 thoracic、chest、lung、pulmonary、pleura*）；點「查詢連結」裡的按鈕，可在 PubMed 搜尋框看到完整條件。</li>
 <li><b>文章類別標籤</b>：依 PubMed 的 Publication Type 判定，優先順序 Guideline → Consensus → Meta-analysis → Systematic Review → RCT → Clinical Trial → Review → Case Report → Commentary → Original；只標為一般期刊文章、但標題含 consensus、recommendations、practice parameter、position statement 者改標 Consensus。非 PubMed 文章（RADS、學會官網、FDA 通報）由人工判定。</li>
 <li><b>四區分組</b>：Original 區含 Original、RCT、Clinical Trial、Case Report、Commentary、News；Review 區為 Review；Meta-analysis 區含 Meta-analysis、Systematic Review；Consensus / Guideline 區含 Guideline、Consensus、RADS、Statement、FDA 通報。每區先顯示 2 篇與篇數，點擊展開。</li>
+</ul>
+<h3>小功能</h3><ul>
+<li><b>⭐ 收藏</b>：點文章右邊的 ☆ 收藏（重點指引與最新文章都可以），收藏存在你的瀏覽器，下次打開還在；點上方「⭐ 收藏」可看全部收藏。收藏的重點指引超過一個月也會一直顯示。</li>
+<li><b>📥 匯出引用</b>：收藏頁的「匯出全部收藏」或每個面板右上角的「RIS」，下載 .ris 檔，可直接匯入 EndNote、Zotero、Mendeley。</li>
+<li><b>🔗 分享此畫面</b>：網址會記住目前開啟的科別、期間、範圍、分頁與標示設定，按「分享此畫面」複製連結，別人點開就是同樣的畫面（收藏不會跟著分享）。</li>
+<li><b>📱 加到主畫面</b>：iPhone 用 Safari 按「分享 → 加入主畫面」；Android 用 Chrome 按「⋮ → 加到主畫面／安裝應用程式」，之後像 App 一樣從圖示開啟。</li>
+<li><b>🆕 標示</b>：「標示 IF≥」可選 關／5／10／20，達門檻的文章標「高 IF」；新收錄的指引與共識（重點指引為本週新增、最新文章為近 14 天）標「新指引」。勾「只看標示」只顯示這兩類。</li>
 </ul>
 <p>內容為篩選整理，請以原文為準，不構成臨床建議。</p><p>製作者：JH CHIU MD · 以 Claude Opus 5.5 協助開發</p></footer>
 
@@ -298,7 +334,7 @@ const absHTML = id => { const t = AB && AB[id]; if(!t) return "";
 let FEED = null; // feed.json：GitHub Actions 每天用 NCBI API key 查好的結果（網頁本身不帶 key）
 let D = {latest:"",groups:[],gen:[],panels:[]};
 const LS = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let state = Object.assign({sel:["neuro","chest","abd","vir","io","ai"],win:30,cols:3,custom:[],tab:{}}, LS.get("rb_state",{}));
+let state = Object.assign({sel:["neuro","chest","abd","vir","io","ai"],win:30,cols:3,custom:[],tab:{},ifHi:10,onlyHi:false,fav:false}, LS.get("rb_state",{}));
 let pins = LS.get("rb_pins",{}); // key -> {panel, item}
 const save=()=>LS.set("rb_state",state);
 const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -351,8 +387,92 @@ function feedHTML(s){
   if(f.status==="err") return `<div class="ldg">PubMed 暫時讀不到。<button class="refresh" data-rf="${s.id}">重試</button>　或改用「查詢連結」分頁。</div>`;
   const head=`<div class="meta" style="margin:2px 0 4px"><span>${state.win?("近 "+state.win+" 天"):"不限期間"} · 各區最新 10 篇 · 依發表日期 · ${f.src==="feed"?"每日自動更新 · ":"即時查詢 · "}${new Date(f.at).toLocaleString("zh-TW",{hour12:false,month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})} 更新</span><button class="refresh" data-rf="${s.id}">重新整理</button></div>`;
   if(!f.items.length) return head+`<div class="empty">這段期間沒有符合的文章，可把期間放寬。</div>`;
-  return head+blocksHTML(s.id+"|n",f.items,a=>({cg:"Guideline",meta:"Meta-analysis",rev:"Review",orig:"Original"})[a.b]||catOf(String(a.pt||"").split(", "),a.t),a=>{const g=/guideline|consensus/i.test(a.pt+" "+a.t);return `<div class="art"><a href="https://pubmed.ncbi.nlm.nih.gov/${a.id}/" target="_blank" rel="noopener">${esc(a.t)}</a>
-    <div class="meta"><span class="d">${esc(a.d)}</span><span>${esc(a.j)}</span>${ifb(jifJ(a.j))}${kb(catOf(String(a.pt||"").split(", "),a.t))}<span>${esc(a.au)}</span></div>${absHTML(a.id)}</div>`});
+  const fitems = state.onlyHi ? f.items.filter(a=>hiOf(feedItem(a,s)).on) : f.items;
+  if(!fitems.length) return head+`<div class="empty">目前沒有達標示門檻的文章（取消「只看標示」可看全部）。</div>`;
+  return head+blocksHTML(s.id+"|n",fitems,a=>({cg:"Guideline",meta:"Meta-analysis",rev:"Review",orig:"Original"})[a.b]||catOf(String(a.pt||"").split(", "),a.t),a=>{const fi=feedItem(a,s), H=hiOf(fi);return `<div class="art${H.on?' hi':''}"><a href="https://pubmed.ncbi.nlm.nih.gov/${a.id}/" target="_blank" rel="noopener">${esc(a.t)}</a>
+    <div class="meta"><span class="d">${esc(a.d)}</span><span>${esc(a.j)}</span>${ifb(jifJ(a.j))}${kb(catOf(String(a.pt||"").split(", "),a.t))}${H.html}<span>${esc(a.au)}</span>${starBtn(s.id,fi)}</div>${absHTML(a.id)}</div>`});
+}
+
+
+/* ---------- 收藏、標示、匯出、分享 ---------- */
+const REG = {};   // 畫面上每顆星號對應的項目
+const isoD = d => String(d||"").replace(/\//g,"-").slice(0,10);
+function feedItem(a,s){ return {src:"feed", id:a.id, t:a.t, u:`https://pubmed.ncbi.nlm.nih.gov/${a.id}/`, d:isoD(a.d), j:a.j, o:a.j, au:a.au,
+  k:({cg:"Guideline",meta:"Meta-analysis",rev:"Review"})[a.b]||catOf(String(a.pt||"").split(", "),a.t), b:a.b}; }
+function hiOf(x){
+  const f = parseFloat((x.src==="feed" ? jifJ(x.j) : jifOf(x)).f);
+  const hiIF = state.ifHi && f>=state.ifHi;
+  const guideK = /^(Guideline|Consensus|RADS|Statement|Regulatory)$/.test(x.k||"");
+  const newG = guideK && (x.src==="feed" ? (Date.now()-Date.parse(isoD(x.d)))/864e5 <= 14 : (x.w||D.latest)===D.latest);
+  return {on: !!(hiIF||newG), html: (hiIF?`<span class="hl" title="IF ≥ ${state.ifHi}">高 IF</span>`:"")+(newG?`<span class="hl ng" title="${x.src==="feed"?"近 14 天的指引／共識":"本週新收錄的指引／共識"}">新指引</span>`:"")};
+}
+function starBtn(panel,item){ const k=keyOf(item.t); REG[k]={panel,item}; const on=!!pins[k];
+  return `<button class="star ${on?'on':''}" data-star="${k}" title="${on?'取消收藏':'收藏（存在這個瀏覽器）'}" aria-label="收藏">${on?'★':'☆'}</button>`; }
+function toggleStar(k){ if(pins[k]) delete pins[k]; else if(REG[k]) pins[k]={panel:REG[k].panel, item:REG[k].item, at:Date.now()}; LS.set("rb_pins",pins); render(); }
+function toast(m){ let t=document.getElementById("toast"); if(!t){t=document.createElement("div");t.id="toast";document.body.appendChild(t);} t.textContent=m; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1800); }
+function risOf(items){
+  const L=[];
+  for(const x of items){
+    const pm=(String(x.u||"").match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)||[])[1]||x.id;
+    const doi=(String(x.u||"").match(/doi\.org\/(.+)$/)||[])[1];
+    const parts=String(x.o||"").split(" · ").map(s=>s.trim()).filter(Boolean);
+    const jo=x.j||(()=>{ for(const s of parts){ if(JIF[s]) return s; const al=JALIAS.find(([k])=>new RegExp("(^|[^A-Za-z])"+k+"([^A-Za-z]|$)").test(s)); if(al) return al[1]; } return parts.length>1?parts[parts.length-1]:""; })();
+    const y=(String(x.d||"").match(/\d{4}/)||[])[0];
+    L.push("TY  - "+(pm||jo?"JOUR":"GEN"), "TI  - "+x.t);
+    if(x.au) L.push("AU  - "+String(x.au).replace(/ et al\.$/,""));
+    if(jo) L.push("JO  - "+jo);
+    if(y) L.push("PY  - "+y);
+    if(x.d) L.push("DA  - "+isoD(x.d).replace(/-/g,"/"));
+    if(pm) L.push("AN  - "+pm, "DB  - PubMed");
+    if(doi) L.push("DO  - "+decodeURIComponent(doi));
+    if(x.u) L.push("UR  - "+x.u);
+    if(x.k) L.push("KW  - "+x.k);
+    if(x.p) L.push("N1  - "+x.p);
+    L.push("ER  - ","");
+  }
+  return L.join("\r\n");
+}
+function downloadRIS(items,name){
+  if(!items.length){ toast("沒有可匯出的文章"); return; }
+  const b=new Blob([risOf(items)],{type:"application/x-research-info-systems;charset=utf-8"}), a=document.createElement("a");
+  a.href=URL.createObjectURL(b); a.download=`${name}-${new Date().toISOString().slice(0,10)}.ris`; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000); toast(`已匯出 ${items.length} 篇（RIS）`);
+}
+function panelItems(id){
+  const s=findPanel(id); if(!s) return [];
+  const tab=state.tab[s.id] || (s.kw ? "n" : (curatedFor(s).length ? "g" : "n"));
+  if(tab==="g") return curatedFor(s).filter(x=>!state.onlyHi||hiOf(x).on).map(({_gone,...c})=>c);
+  const f=feeds[s.id]; if(!f||f.status!=="ok") return [];
+  return f.items.map(a=>feedItem(a,s)).filter(x=>!state.onlyHi||hiOf(x).on);
+}
+function favHTML(){
+  const list=Object.values(pins).sort((a,b)=>(b.at||0)-(a.at||0));
+  const pname=id=>(findPanel(id)||{}).name||id;
+  const rows=list.map(v=>{const x=v.item;return `<div class="item"><div class="meta"><span class="d">${esc(x.d||"")}</span>${kb(x.k)}<span>${esc(x.o||x.j||"")}</span>${x.src==="feed"?ifb(jifJ(x.j)):ifb(x)}<span class="fsrc">${esc(pname(v.panel))}</span>${starBtn(v.panel,x)}</div>
+    <a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>${x.p?`<p>${esc(x.p)}</p>`:""}</div>`;}).join("");
+  return `<section class="panel fav" style="grid-column:1/-1"><div class="ph"><h2>⭐ 我的收藏（${list.length}）</h2><span><button class="x" id="favClose" aria-label="關閉">×</button></span></div>
+    <div class="body"><div class="favbar"><button class="tbtn" id="favRis">📥 匯出全部收藏（RIS，可匯入 EndNote／Zotero）</button><span class="fsrc">收藏存在這個瀏覽器；換電腦或手機請先匯出。</span></div>
+    ${rows||'<div class="empty">還沒有收藏。點文章右邊的 ☆ 即可收藏，重點指引與最新文章都可以。</div>'}</div></section>`;
+}
+/* 分享：把目前的篩選寫進網址 */
+function hashOf(){
+  const p=new URLSearchParams(); p.set("p",state.sel.join(",")); p.set("w",state.win); p.set("r",curWeek||"cur"); p.set("c",state.cols);
+  if(state.ifHi!==10) p.set("if",state.ifHi); if(state.onlyHi) p.set("hi","1");
+  const tb=Object.entries(state.tab).filter(([k])=>state.sel.includes(k)).map(([k,v])=>k+":"+v); if(tb.length) p.set("t",tb.join(","));
+  if(state.custom.length) p.set("k",state.custom.join("|"));
+  return "#"+p.toString();
+}
+function readHash(){
+  if(!location.hash || location.hash.length<3) return;
+  const p=new URLSearchParams(location.hash.slice(1));
+  if(p.has("p")) state.sel=p.get("p").split(",").filter(Boolean);
+  if(p.has("w")) state.win=+p.get("w")||0;
+  if(p.has("r")) curWeek=p.get("r");
+  if(p.has("c")) state.cols=Math.min(4,Math.max(1,+p.get("c")||3));
+  state.ifHi = p.has("if") ? (+p.get("if")||0) : 10;
+  state.onlyHi = p.get("hi")==="1";
+  if(p.has("t")) p.get("t").split(",").forEach(x=>{const [k,v]=x.split(":"); if(k&&v) state.tab[k]=v;});
+  if(p.has("k")) state.custom=p.get("k").split("|").filter(Boolean);
 }
 
 /* ---------- curated guidelines ---------- */
@@ -363,14 +483,15 @@ function curatedFor(s){
   if(wk!=="cur") return (s.g||[]).filter(x=>(x.w||D.latest).slice(0,7)===wk);
   const cur = (s.g||[]).filter(x=>inMonth(x) || isPinned(x.t));
   const inData = new Set((s.g||[]).map(x=>keyOf(x.t)));
-  const kept = Object.entries(pins).filter(([k,v])=>v.panel===s.id && !inData.has(k)).map(([k,v])=>Object.assign({_gone:1},v.item));
+  const kept = Object.entries(pins).filter(([k,v])=>v.panel===s.id && v.item.src!=="feed" && !inData.has(k)).map(([k,v])=>Object.assign({_gone:1},v.item));
   return [...cur, ...kept];
 }
 function guideHTML(s){
-  const list=curatedFor(s);
+  const all=curatedFor(s), list=state.onlyHi?all.filter(x=>hiOf(x).on):all;
+  if(all.length && !list.length) return `<div class="empty">目前沒有達標示門檻的指引（取消「只看標示」可看全部）。</div>`;
   if(!list.length) return `<div class="empty">${(curWeek||"cur")==="cur"?"近一個月此科別沒有新整理的指引，請看「最新文章」或用「範圍」選單看更早的月份。":"這個月此科別沒有項目。"}</div>`;
-  return blocksHTML(s.id+"|g",list,x=>x.k,x=>{const on=isPinned(x.t);return `<div class="item ${on?'pinned':''} ${x._gone?'gone':''}"><div class="meta"><span class="d">${esc(x.d)}</span>${kb(x.k)}<span>${esc(x.o)}</span>${ifb(x)}${(x.w||D.latest)===D.latest?'<span class="wn">本週新增</span>':''}${recent(x.d)?'<span class="n">● NEW</span>':''}
-    <label class="keep"><input type="checkbox" data-pin="${esc(x.t)}" data-panel="${s.id}" ${on?'checked':''}>保留</label></div>
+  return blocksHTML(s.id+"|g",list,x=>x.k,x=>{const on=isPinned(x.t), H=hiOf(x);return `<div class="item ${on?'pinned':''} ${x._gone?'gone':''}${H.on?' hi':''}"><div class="meta"><span class="d">${esc(x.d)}</span>${kb(x.k)}<span>${esc(x.o)}</span>${ifb(x)}${(x.w||D.latest)===D.latest?'<span class="wn">本週新增</span>':''}${recent(x.d)?'<span class="n">● NEW</span>':''}${H.html}
+    ${starBtn(s.id,(({_gone,...c})=>c)(x))}</div>
     <a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>${x.p?`<p>${esc(x.p)}</p>`:""}</div>`});
 }
 function linksHTML(s){
@@ -391,8 +512,8 @@ function panelHTML(s, custom){
   const tab = state.tab[s.id] || (custom ? "n" : (curatedFor(s).length ? "g" : "n"));
   const tabs = (custom?[]:[["g","重點指引"]]).concat([["n","最新文章"],["l","查詢連結"]]);
   const body = tab==="g"?guideHTML(s):tab==="n"?feedHTML(s):linksHTML(s);
-  const nPin = custom?0:curatedFor(s).filter(x=>isPinned(x.t)).length;
-  return `<section class="panel ${custom?"":"g-"+s.grp}"><div class="ph"><h2>${esc(s.name)}</h2><span><span class="tag">${custom?"custom":(nPin+" 保留")}</span><button class="x" ${custom?`data-rmc="${esc(s.kw)}"`:`data-rm="${s.id}"`} aria-label="關閉">×</button></span></div>
+  const nPin = Object.values(pins).filter(v=>v.panel===s.id).length;
+  return `<section class="panel ${custom?"":"g-"+s.grp}"><div class="ph"><h2>${esc(s.name)}</h2><span><span class="tag">${custom?"custom":(nPin+" ★")}</span><button class="pexp" data-pexp="${esc(s.id)}" title="把這個分頁目前顯示的文章匯出成 RIS（EndNote／Zotero）">RIS</button><button class="x" ${custom?`data-rmc="${esc(s.kw)}"`:`data-rm="${s.id}"`} aria-label="關閉">×</button></span></div>
     <div class="tabs">${tabs.map(([k,l])=>`<button class="${tab===k?'on':''}" data-t="${k}" data-s="${esc(s.id)}">${l}</button>`).join("")}</div>
     <div class="body">${body}</div></section>`;
 }
@@ -411,9 +532,14 @@ function render(){
     + (state.custom.length?`<div class="grp"><span class="gl">Custom</span>${state.custom.map(k=>`<button class="chip on" data-c="${esc(k)}">★ ${esc(k)}</button>`).join("")}</div>`:"");
   {const ws=WEEKS(); if(!curWeek) curWeek="cur"; document.getElementById("wk").innerHTML=ws.map((w,i)=>`<option value="${w}" ${w===curWeek?"selected":""}>${weekLabel(w,i,ws)}</option>`).join("");}
   document.getElementById("win").innerHTML = [7,30,90,365,0].map(w=>`<button class="${state.win===w?'on':''}" data-w="${w}">${w?w+'d':'all'}</button>`).join("");
+  document.getElementById("hiif").innerHTML = [0,5,10,20].map(v=>`<button class="${state.ifHi===v?'on':''}" data-hi="${v}">${v||'關'}</button>`).join("");
+  document.getElementById("onlyHi").checked=!!state.onlyHi;
+  document.getElementById("favN").textContent=Object.keys(pins).length;
+  document.getElementById("favBtn").classList.toggle("on",!!state.fav);
+  try{ history.replaceState(null,"",hashOf()); }catch(e){}
   document.getElementById("cols").innerHTML = [1,2,3,4].map(c=>`<button class="${state.cols===c?'on':''}" data-c="${c}">${c}</button>`).join("");
   const g=document.getElementById("grid"); g.style.setProperty("--cols",state.cols);
-  const out=[]; let last=null;
+  const out=state.fav?[favHTML()]:[]; let last=null;
   D.panels.filter(s=>state.sel.includes(s.id)).forEach(s=>{ if(s.grp!==last){ out.push(`<div class="gsec g-${s.grp}">${esc((D.groups.find(x=>x[0]===s.grp)||[,""])[1])}</div>`); last=s.grp; } out.push(panelHTML(s,false)); });
   if(state.custom.length) out.push(`<div class="gsec">Custom</div>`);
   state.custom.forEach(k=>out.push(panelHTML({id:"c_"+keyOf(k),kw:k,name:"★ "+k,q:`(${k})`,j:[],g:[]},true)));
@@ -426,6 +552,12 @@ document.addEventListener("click",e=>{
   if(b.id==="chipToggle"){const hh=document.querySelector("header"); hh.classList.toggle("open"); try{localStorage.setItem("rb_hdr",hh.classList.contains("open")?"1":"0")}catch(e){} render(); return;}
   if(b.id==="selNone"){state.sel=[]; save(); render(); return;}
   if(b.dataset.rf){ const s=findPanel(b.dataset.rf); if(s) loadFeed(s,true); return; }
+  if(b.dataset.star){ toggleStar(b.dataset.star); return; }
+  if(b.dataset.pexp){ const s=findPanel(b.dataset.pexp); downloadRIS(panelItems(b.dataset.pexp), "radboard-"+(s?.id||"panel")); return; }
+  if(b.id==="favRis"){ downloadRIS(Object.values(pins).map(v=>v.item), "radboard-favorites"); return; }
+  if(b.id==="shareBtn"){ const u=location.href.split("#")[0]+hashOf(); (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("已複製連結，傳給別人點開就是同樣的畫面"),()=>{window.prompt("複製這個連結：",u);}); return; }
+  if(b.id==="favBtn"||b.id==="favClose"){ state.fav=!state.fav && b.id==="favBtn"; save(); render(); if(state.fav) window.scrollTo({top:0,behavior:"smooth"}); return; }
+  if(b.dataset.hi!==undefined){ state.ifHi=+b.dataset.hi; save(); render(); return; }
   if(b.dataset.g){const ids=D.panels.filter(s=>s.grp===b.dataset.g).map(s=>s.id);const allOn=ids.every(i=>state.sel.includes(i));state.sel=allOn?state.sel.filter(i=>!ids.includes(i)):[...new Set([...state.sel,...ids])];}
   else if(b.dataset.id){const i=b.dataset.id; state.sel=state.sel.includes(i)?state.sel.filter(x=>x!==i):[...state.sel,i];}
   else if(b.closest("#chips") && b.dataset.c){state.custom=state.custom.filter(x=>x!==b.dataset.c);}
@@ -438,7 +570,8 @@ document.addEventListener("click",e=>{
   else return;
   save(); render();
 });
-document.addEventListener("change",e=>{if(e.target.id==="wk"){curWeek=e.target.value; render(); return;}const c=e.target.closest("input[data-pin]"); if(!c) return; const s=D.panels.find(p=>p.id===c.dataset.panel); const item=[...(s?.g||[]),...Object.values(pins).map(v=>v.item)].find(x=>x.t===c.dataset.pin); if(item){const {_gone,...clean}=item; togglePin(c.dataset.panel,clean,c.checked);} });
+document.addEventListener("change",e=>{if(e.target.id==="wk"){curWeek=e.target.value; render(); return;} if(e.target.id==="onlyHi"){state.onlyHi=e.target.checked; save(); render();}});
+window.addEventListener("hashchange",()=>{readHash(); save(); render();});
 document.getElementById("kw").addEventListener("keydown",e=>{if(e.key==="Enter")document.getElementById("add").click();});
 try{if(localStorage.getItem("rb_hdr")==="1")document.querySelector("header").classList.add("open")}catch(e){}
 /* ---------- 瀏覽人次：GoatCounter（cxrfile2.goatcounter.com）；顯示數字需在 GoatCounter 設定開啟「Allow adding visitor counts on your website」 ---------- */
@@ -453,6 +586,7 @@ try{if(localStorage.getItem("rb_hdr")==="1")document.querySelector("header").cla
     el.hidden=false;
   });
 })();
+readHash();
 Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; render();
   fetch("abstracts.json?v="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AB=a; render(); } }).catch(()=>{});}).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
 </script>
