@@ -129,6 +129,10 @@ footer{color:var(--dim);font-size:11.5px;padding:0 18px 30px;max-width:900px}
 #iosTip ol{margin:8px 0 12px;padding-left:22px}
 #iosTip .sh{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:13px}
 #iosTip button{width:100%;margin-top:4px}
+#iosTip .box{max-height:88vh;overflow:auto}
+#iosTip .hw{margin-top:10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;opacity:.6}
+#iosTip .hw.me{opacity:1;border-color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,transparent)}
+#iosTip .hw.me>b::after{content:"（你的裝置）";color:var(--acc);font-weight:500;margin-left:4px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
 #toast.show{opacity:.95}
 
@@ -247,14 +251,17 @@ header:not(.open) #chips{display:none}
     <span>範圍 <select id="wk"></select></span>
     <span class="colsw">欄數 <span class="seg" id="cols"></span></span>
     <span>標示 IF≥ <span class="seg" id="hiif"></span> <label class="onlyhi"><input type="checkbox" id="onlyHi">只看標示</label></span>
-    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button" hidden>📱 安裝 App</button></span>
+    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button></span>
     <span class="custom"><input id="kw" placeholder="自訂主題，如 photon-counting CT"><button id="add">+ 面板</button></span>
   </div>
 </header>
 <main id="grid"></main>
-<div id="iosTip" hidden><div class="box"><b>📱 加到 iPhone 主畫面</b>
-<ol><li>用 <b>Safari</b> 開啟這個網頁（其他瀏覽器沒有這個功能）</li><li>點畫面下方的 <span class="sh">分享 ⬆︎</span> 按鈕</li><li>往下滑，選「<b>加入主畫面</b>」，再按「新增」</li></ol>
-之後從主畫面的圖示打開，就是全螢幕、像 App 一樣。<button class="tbtn" id="iosTipClose" type="button">知道了</button></div></div>
+<div id="iosTip" hidden><div class="box"><b>📱 把網站加到主畫面，像 App 一樣使用</b>
+<div class="hw" data-os="ios"><b>iPhone／iPad</b><ol><li>用 <b>Safari</b>（或新版 Chrome）開啟這個網頁</li><li>點 <span class="sh">分享 ⬆︎</span> 按鈕（Safari 在畫面下方，Chrome 在網址列右邊）</li><li>往下滑，選「<b>加入主畫面</b>」，再按「新增」</li></ol></div>
+<div class="hw" data-os="android"><b>Android</b><ol><li>用 <b>Chrome</b> 開啟這個網頁</li><li>點右上角 <span class="sh">⋮</span></li><li>選「<b>安裝應用程式</b>」或「<b>加到主畫面</b>」，再按「安裝」</li></ol><span class="fsrc">Samsung 網際網路：點下方 ≡ →「新增頁面至」→「主畫面」。</span></div>
+<div class="hw" data-os="desktop"><b>電腦（Chrome／Edge）</b><ol><li>點網址列右邊的 <span class="sh">安裝 ⊕</span> 圖示</li><li>或點 <span class="sh">⋮</span> →「投放、儲存與分享」→「安裝網頁…」（Edge：「應用程式」→「將此網站安裝為應用程式」）</li></ol></div>
+<p style="margin:6px 0 10px">完成後從主畫面（或桌面）的圖示打開，就是全螢幕、沒有網址列；沒網路時也能看上次載入的內容。</p>
+<button class="tbtn" id="iosTipClose" type="button">知道了</button></div></div>
 <footer><h3>搜尋邏輯說明</h3><ul>
 <li><b>重點指引</b>：每週一 06:33（台北時間）由 Claude 自動搜尋各科近兩週新發布的 guideline、consensus、practice parameter、ACR Appropriateness Criteria、RADS 新版本與 FDA 影像安全通報。每條須在 PubMed 查到文章編號並核對標題，或有 DOI／學會官網，查不到不收。每週更新，但面板預設顯示近一個月（31 天）內整理的所有項目，本週新加的標示「本週新增」；按 ☆ 收藏的項目超過一個月也會一直留著（存在你的瀏覽器）。更早的月份可用上方「範圍」選單切換查看（保留最近 12 週）。</li>
 <li><b>最新文章</b>：每天 05:17（台北時間）由 GitHub Actions 以 NCBI API key 向 PubMed 查詢並存成 feed.json，網頁直接讀取（網頁本身不含 key）；分四區各取最新 10 篇，依發表日期排序：
@@ -276,7 +283,7 @@ header:not(.open) #chips{display:none}
 <li><b>⭐ 收藏</b>：點文章右邊的 ☆ 收藏（重點指引與最新文章都可以），收藏存在你的瀏覽器，下次打開還在；點上方「⭐ 收藏」可看全部收藏。收藏的重點指引超過一個月也會一直顯示。</li>
 <li><b>📥 匯出引用</b>：收藏頁的「匯出全部收藏」或每個面板右上角的「RIS」，下載 .ris 檔，可直接匯入 EndNote、Zotero、Mendeley。</li>
 <li><b>🔗 分享此畫面</b>：網址會記住目前開啟的科別、期間、範圍、分頁與標示設定，按「分享此畫面」複製連結，別人點開就是同樣的畫面（收藏不會跟著分享）。</li>
-<li><b>📱 安裝 App</b>：Android／電腦版 Chrome 按上方「📱 安裝 App」直接安裝；iPhone 按同一個按鈕會顯示步驟（Safari 分享 →「加入主畫面」）。安裝後從主畫面圖示開啟為全螢幕，離線時也能看上次載入的內容。</li>
+<li><b>📱 加到主畫面</b>：按上方「📱 加到主畫面」會依你的裝置顯示步驟（iPhone、Android、電腦）；Chrome 判定可安裝時，按鈕會變成「📱 安裝 App」，按了直接安裝。安裝後從主畫面圖示開啟為全螢幕，離線時也能看上次載入的內容。</li>
 <li><b>🆕 標示</b>：「標示 IF≥」可選 關／5／10／20，達門檻的文章標「高 IF」；新收錄的指引與共識（重點指引為本週新增、最新文章為近 14 天）標「新指引」。勾「只看標示」只顯示這兩類。</li>
 </ul>
 <p>內容為篩選整理，請以原文為準，不構成臨床建議。</p><p>製作者：JH CHIU MD · 以 Claude Opus 5.5 協助開發</p></footer>
@@ -599,13 +606,19 @@ try{if(localStorage.getItem("rb_hdr")==="1")document.querySelector("header").cla
 (()=>{
   const btn=document.getElementById("installBtn"), tip=document.getElementById("iosTip");
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1);
+  const ua=navigator.userAgent;
+  const os = (/iphone|ipad|ipod/i.test(ua) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1)) ? "ios" : /android/i.test(ua) ? "android" : "desktop";
   let deferred=null;
   if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
-  if(standalone) return;                       // 已經從主畫面開啟，不顯示按鈕
-  if(ios){ btn.hidden=false; btn.onclick=()=>{tip.hidden=false;}; }
-  window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); deferred=e; btn.hidden=false;
-    btn.onclick=async()=>{ deferred.prompt(); const r=await deferred.userChoice; if(r.outcome==="accepted"){btn.hidden=true; toast("已安裝，可從主畫面開啟");} deferred=null; }; });
+  if(standalone){ btn.hidden=true; return; }   // 已經從主畫面開啟
+  const showTip=()=>{ tip.querySelectorAll(".hw").forEach(el=>{ el.classList.toggle("me", el.dataset.os===os); });
+    const me=tip.querySelector(".hw.me"); if(me) me.parentNode.insertBefore(me, tip.querySelector(".hw")); tip.hidden=false; };
+  window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); deferred=e; btn.textContent="📱 安裝 App"; });
+  btn.onclick=async()=>{
+    if(deferred){ deferred.prompt(); const r=await deferred.userChoice; deferred=null;
+      if(r.outcome==="accepted"){ btn.hidden=true; toast("已安裝，可從主畫面開啟"); } else btn.textContent="📱 加到主畫面"; return; }
+    showTip();
+  };
   window.addEventListener("appinstalled",()=>{btn.hidden=true;});
   tip.addEventListener("click",e=>{ if(e.target===tip||e.target.id==="iosTipClose") tip.hidden=true; });
 })();
