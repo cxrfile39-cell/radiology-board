@@ -264,7 +264,7 @@
     {
      "w": "2026-11-30",
      "d": "2026-11",
-     "k": "Original",
+     "k": "Guideline",
      "o": "BSR · Rheumatology (Oxford)",
      "t": "The 2026 BSR Guideline for the diagnosis and management of systemic autoimmune rheumatic disease associated interstitial lung disease (SARD-ILD)",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43039021/",
@@ -273,7 +273,7 @@
     {
      "w": "2026-11-30",
      "d": "2026-11",
-     "k": "Original",
+     "k": "Guideline",
      "o": "JRS · Respir Investig",
      "t": "The JRS guideline for the management of drug-induced lung disease",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43057095/",
@@ -537,7 +537,7 @@
     {
      "w": "2026-11-23",
      "d": "2026-11",
-     "k": "Review",
+     "k": "Consensus",
      "o": "PAIO · Nat Rev Endocrinol",
      "t": "Imaging for localizing and therapeutic management of primary aldosteronism: the primary aldosteronism imaging outcome consensus",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43045815/",
@@ -761,7 +761,7 @@
     {
      "w": "2026-11-30",
      "d": "2026-11",
-     "k": "Original",
+     "k": "Guideline",
      "o": "CIRSE · CVIR",
      "t": "CIRSE Standards of Practice for the Endovascular Treatment of Pelvic Venous Disorders in Women",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43086478/",
@@ -923,7 +923,7 @@
      "t": "ESR Essentials: trauma whole-body CT — ESER practice recommendations",
      "u": "https://pubmed.ncbi.nlm.nih.gov/42961651/",
      "p": "Protocol 依病人分層、急診放射科參與 MDT、結構化報告。",
-     "k": "Review"
+     "k": "Guideline"
     },
     {
      "w": "2026-11-19",
@@ -1028,7 +1028,7 @@
     {
      "w": "2026-11-30",
      "d": "2026-11",
-     "k": "Review",
+     "k": "Statement",
      "o": "AHA · Circulation",
      "t": "Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common Presentations and Emergencies: A Scientific Statement From the American Heart Association",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43036895/",
@@ -1097,7 +1097,7 @@
     {
      "w": "2026-11-30",
      "d": "2026-11",
-     "k": "Original",
+     "k": "Guideline",
      "o": "CIRSE · CVIR",
      "t": "CIRSE Standards of Practice for the Endovascular Treatment of Pelvic Venous Disorders in Women",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43086478/",
@@ -1108,7 +1108,7 @@
     {
      "w": "2026-11-23",
      "d": "2026-11",
-     "k": "Original",
+     "k": "Guideline",
      "o": "CIRSE · CVIR",
      "t": "CIRSE Standards of Practice for the Endovascular Management of Acute Arterial Upper Limb Ischemia",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43003983/",
@@ -1159,7 +1159,7 @@
     {
      "w": "2026-12-07",
      "d": "2026-12",
-     "k": "Review",
+     "k": "Consensus",
      "o": "Chinese consensus · Hepatobiliary Surg Nutr",
      "t": "Chinese expert consensus on multidisciplinary comprehensive treatment of liver cancer (2024 edition)",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43140866/",
@@ -1301,7 +1301,7 @@
     {
      "w": "2026-12-07",
      "d": "2026-11",
-     "k": "Original",
+     "k": "Guideline",
      "o": "ASIPP · Pain Physician",
      "t": "Updated 2026 Comprehensive Evidence-Based ASIPP Guidelines for Sedation and Fasting Status of Patients Undergoing Interventional Pain Management Procedures",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43123757/",
@@ -1523,7 +1523,7 @@
     {
      "w": "2026-11-23",
      "d": "2026-11",
-     "k": "Review",
+     "k": "Consensus",
      "o": "PAIO · Nat Rev Endocrinol",
      "t": "Imaging for localizing and therapeutic management of primary aldosteronism: the primary aldosteronism imaging outcome consensus",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43045815/",
@@ -1565,7 +1565,7 @@
     {
      "w": "2026-12-07",
      "d": "2026-11",
-     "k": "Review",
+     "k": "Consensus",
      "o": "Chinese Delphi · Acta Pharmacol Sin",
      "t": "Replacing liver biopsy: a Chinese Delphi consensus on noninvasive surrogate endpoints for MASH drug approval",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43108212/",
@@ -1681,16 +1681,7 @@
      "o": "中國臨床腫瘤學會消融專委會 · Zhonghua Nei Ke Za Zhi",
      "t": "Expert consensus on artificial intelligence optical navigation-assisted CT-guided percutaneous for thoracic lesions",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43035265/",
-     "p": "中國專家共識：AI 光學導航與機械手臂輔助 CT 導引胸部經皮穿刺的適應症、流程與安全規範。"
-    },
-    {
-     "w": "2026-11-23",
-     "d": "2026-11",
-     "k": "Consensus",
-     "o": "Zhonghua Nei Ke Za Zhi",
-     "t": "[Expert consensus on artificial intelligence optical navigation-assisted CT-guided percutaneous for thoracic lesions]",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43035265/",
-     "p": "中國專家共識：AI 光學導航輔助 CT 導引經皮胸部病灶穿刺。",
+     "p": "中國專家共識：AI 光學導航與機械手臂輔助 CT 導引胸部經皮穿刺的適應症、流程與安全規範。",
      "f": "none",
      "fy": ""
     },
