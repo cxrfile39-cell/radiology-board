@@ -283,7 +283,7 @@ header:not(.open) #chips{display:none}
 <li><b>⭐ 收藏</b>：點文章右邊的 ☆ 收藏（重點指引與最新文章都可以），收藏存在你的瀏覽器，下次打開還在；點上方「⭐ 收藏」可看全部收藏。收藏的重點指引超過一個月也會一直顯示。</li>
 <li><b>📥 匯出引用</b>：收藏頁的「匯出全部收藏」或每個面板右上角的「RIS」，下載 .ris 檔，可直接匯入 EndNote、Zotero、Mendeley。</li>
 <li><b>🔗 分享此畫面</b>：網址會記住目前開啟的科別、期間、範圍、分頁與標示設定，按「分享此畫面」複製連結，別人點開就是同樣的畫面（收藏不會跟著分享）。</li>
-<li><b>📱 加到主畫面</b>：按上方「📱 加到主畫面」會依你的裝置顯示步驟（iPhone、Android、電腦）；Chrome 判定可安裝時，按鈕會變成「📱 安裝 App」，按了直接安裝。安裝後從主畫面圖示開啟為全螢幕，離線時也能看上次載入的內容。</li>
+<li><b>📱 加到主畫面</b>：按上方「📱 加到主畫面」會依你的裝置顯示步驟（iPhone、Android、電腦）；Chrome 判定可安裝時，按鈕會變成「📱 安裝 App」，按了直接安裝。安裝後從主畫面圖示開啟為全螢幕，離線時也能看上次載入的內容；App 左下角有藍色「重新整理」圓形按鈕，離開超過 30 分鐘再回來也會自動更新。</li>
 <li><b>🆕 標示</b>：「標示 IF≥」可選 關／5／10／20，達門檻的文章標「高 IF」；新收錄的指引與共識（重點指引為本週新增、最新文章為近 14 天）標「新指引」。勾「只看標示」只顯示這兩類。</li>
 </ul>
 <p>內容為篩選整理，請以原文為準，不構成臨床建議。</p><p>製作者：JH CHIU MD · 以 Claude Opus 5.5 協助開發</p></footer>
@@ -610,7 +610,11 @@ try{if(localStorage.getItem("rb_hdr")==="1")document.querySelector("header").cla
   const os = (/iphone|ipad|ipod/i.test(ua) || (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1)) ? "ios" : /android/i.test(ua) ? "android" : "desktop";
   let deferred=null;
   if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
-  if(standalone){ btn.hidden=true; return; }   // 已經從主畫面開啟
+  if(standalone){   // 已經從主畫面開啟：離開超過 30 分鐘再回來時自動更新（重新整理按鈕在左下角）
+    btn.hidden=true;
+    let away=0; document.addEventListener("visibilitychange",()=>{ if(document.hidden) away=Date.now(); else if(away && Date.now()-away>30*60e3) location.reload(); });
+    return;
+  }
   const showTip=()=>{ tip.querySelectorAll(".hw").forEach(el=>{ el.classList.toggle("me", el.dataset.os===os); });
     const me=tip.querySelector(".hw.me"); if(me) me.parentNode.insertBefore(me, tip.querySelector(".hw")); tip.hidden=false; };
   window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); deferred=e; btn.textContent="📱 安裝 App"; });
