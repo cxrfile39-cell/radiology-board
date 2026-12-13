@@ -251,7 +251,7 @@ header:not(.open) #chips{display:none}
     <span>範圍 <select id="wk"></select></span>
     <span class="colsw">欄數 <span class="seg" id="cols"></span></span>
     <span>標示 IF≥ <span class="seg" id="hiif"></span> <label class="onlyhi"><input type="checkbox" id="onlyHi">只看標示</label></span>
-    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button></span>
+    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
     <span class="custom"><input id="kw" placeholder="自訂主題，如 photon-counting CT"><button id="add">+ 面板</button></span>
   </div>
 </header>
@@ -612,6 +612,7 @@ try{if(localStorage.getItem("rb_hdr")==="1")document.querySelector("header").cla
   if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
   if(standalone){   // 已經從主畫面開啟：離開超過 30 分鐘再回來時自動更新（重新整理按鈕在左下角）
     btn.hidden=true;
+    const ar=document.getElementById("appReload"); ar.hidden=false; ar.onclick=()=>{ ar.textContent="↻ 更新中…"; location.reload(); };
     let away=0; document.addEventListener("visibilitychange",()=>{ if(document.hidden) away=Date.now(); else if(away && Date.now()-away>30*60e3) location.reload(); });
     return;
   }
