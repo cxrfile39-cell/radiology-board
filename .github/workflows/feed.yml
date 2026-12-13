@@ -42,6 +42,6 @@ jobs:
             echo "feed.json / abstracts.json 沒有變動"
           else
             git commit -m "Update PubMed feed $(date -u +%Y-%m-%d)"
-            git pull --rebase
+            git pull --rebase -X theirs   # 兩次執行重疊時，以這次產生的 feed.json 為準
             git push
           fi
