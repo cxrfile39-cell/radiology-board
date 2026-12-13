@@ -1,6 +1,6 @@
 {
- "latest": "2026-11-30",
- "updated": "2026-11-30 06:33",
+ "latest": "2026-12-07",
+ "updated": "2026-12-07 06:33",
  "groups": [
   [
    "dx",
@@ -183,6 +183,17 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ACR AC · JACR",
+     "t": "ACR Appropriateness Criteria® Delayed Fracture Healing",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43142325/",
+     "p": "ACR 適當性準則新主題：骨折延遲癒合／不癒合的影像評估，建議結合時間、臨床與影像條件判定，涵蓋 X 光、CT 等選擇。",
+     "f": "5.3",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-30",
      "d": "2026-11",
      "k": "Consensus",
@@ -329,6 +340,15 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ASE/SIAC/DIC-SBC · J Am Soc Echocardiogr",
+     "t": "Guidelines for the Multimodality Cardiovascular Imaging of Adult Patients with Genetic Cardiomyopathies: Recommendations from the American Society of Echocardiography",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43132478/",
+     "p": "ASE 指引：成人遺傳性心肌病的多模態影像（超音波、CMR、CT、核醫）在診斷、分型、風險分層與家族篩檢中的角色。"
+    },
+    {
      "w": "2026-11-19",
      "d": "2026-06",
      "o": "SCCT/SCAI",
@@ -367,6 +387,15 @@
     "Eur J Radiol"
    ],
    "g": [
+    {
+     "w": "2026-12-07",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "Chinese MDT · J Clin Transl Hepatol",
+     "t": "Chinese Multidisciplinary Expert Consensus on the Management of Precancerous Lesions of Hepatocellular Carcinoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43121703/",
+     "p": "中國多專科共識：肝癌前病變（如異型增生結節）的影像辨識、監測間隔與處置。"
+    },
     {
      "w": "2026-11-30",
      "d": "2026-11",
@@ -557,6 +586,17 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "ESTRO/EAU/EANM · Lancet Oncol",
+     "t": "Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43112873/",
+     "p": "ESTRO-EAU-EANM Delphi 共識：PSMA PET-CT 在攝護腺癌放射治療分期、靶區勾畫與復發處置中的整合建議。",
+     "f": "33.7",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-30",
      "d": "2026-11",
      "k": "Commentary",
@@ -644,6 +684,17 @@
     "Eur J Radiol"
    ],
    "g": [
+    {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "EUSOBI · Eur Radiol",
+     "t": "Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43137774/",
+     "p": "EUSOBI 對對比增強乳房攝影（CEM）的使用建議，涵蓋適應症、技術、判讀與作為 MRI 替代的角色。",
+     "f": "6.0",
+     "fy": "2025"
+    },
     {
      "w": "2026-11-30",
      "d": "2026-11",
@@ -759,6 +810,15 @@
     "Pediatr Blood Cancer"
    ],
    "g": [
+    {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "EUPSA · Eur J Pediatr Surg",
+     "t": "European Paediatric Surgeons' Association Consensus Statement on the Management of Persistent Chylothorax and Persistent Chylous Ascites in Pediatric Patients",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43126205/",
+     "p": "EUPSA 共識：兒童持續性乳糜胸與乳糜腹水的定義、升級處置門檻與介入（含淋巴攝影／栓塞）選擇。"
+    },
     {
      "w": "2026-11-30",
      "d": "2026-11",
@@ -915,6 +975,17 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "SNMMI/EANM/ACNM · J Nucl Med",
+     "t": "18F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43132521/",
+     "p": "三學會共識：使用 GLP-1 受體促效劑等藥物的病人，FDG PET 前的準備、停藥考量與對腸胃道及肌肉攝取判讀的影響。",
+     "f": "9.6",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-19",
      "d": "2023",
      "o": "EANM/SNMMI",
@@ -1013,6 +1084,17 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "SIR · AJR",
+     "t": "The SIR Position Statement on Genicular Artery Embolization-Progress and Remaining Questions",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43123117/",
+     "p": "評論 SIR 對膝動脈栓塞（GAE）治療膝骨關節炎疼痛的立場聲明：目前進展與尚待解答的問題。",
+     "f": "7.4",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-30",
      "d": "2026-11",
      "k": "Original",
@@ -1074,6 +1156,15 @@
     "Int J Hyperthermia"
    ],
    "g": [
+    {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "Chinese consensus · Hepatobiliary Surg Nutr",
+     "t": "Chinese expert consensus on multidisciplinary comprehensive treatment of liver cancer (2024 edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43140866/",
+     "p": "中國肝癌多專科綜合治療共識：手術、TACE／消融等局部治療與全身治療的整合。"
+    },
     {
      "w": "2026-11-30",
      "d": "2026-12",
@@ -1208,6 +1299,24 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "ASIPP · Pain Physician",
+     "t": "Updated 2026 Comprehensive Evidence-Based ASIPP Guidelines for Sedation and Fasting Status of Patients Undergoing Interventional Pain Management Procedures",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43123757/",
+     "p": "ASIPP 2026 更新：介入性疼痛治療的鎮靜層級與術前禁食建議。"
+    },
+    {
+     "w": "2026-12-07",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Pain Physician",
+     "t": "Thoracic Interlaminar Epidural Injections for Chronic Thoracic Pain: A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43123764/",
+     "p": "胸椎椎板間硬膜外注射治療慢性胸背痛的系統性回顧與統合分析。"
+    },
+    {
      "w": "2026-11-19",
      "d": "2026-06",
      "o": "ACR–ASNR–ASSR–SIR–SNIS",
@@ -1248,6 +1357,17 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ASNC/SNMMI · J Nucl Cardiol",
+     "t": "2026 American Society of Nuclear Cardiology guideline/Society of Nuclear Medicine & Molecular Imaging procedure standard for positron emission tomography radiotracers and protocols in nuclear cardiology procedures",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43126707/",
+     "p": "更新 2016 版心臟 PET 程序標準：各種灌流示蹤劑、心肌血流定量與檢查流程建議。",
+     "f": "3.0",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-19",
      "d": "2026-06",
      "o": "SCCT/SCAI",
@@ -1287,6 +1407,17 @@
     "Radiology"
    ],
    "g": [
+    {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "RöFo",
+     "t": "Virtual Monoenergetic Imaging in Photon-Counting Detector CT: Clinical Applications and Practical Recommendations for Energy Level Selection",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43119011/",
+     "p": "光子計數 CT 虛擬單能影像（VMI）各臨床情境的 keV 選擇實務建議。",
+     "f": "2.0",
+     "fy": ""
+    },
     {
      "w": "2026-11-19",
      "d": "2026-04",
@@ -1368,6 +1499,17 @@
    ],
    "g": [
     {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "ESTRO/EAU/EANM · Lancet Oncol",
+     "t": "Integration of prostate-specific membrane antigen PET-CT into radiotherapy-based management of prostate cancer: ESTRO-EAU-EANM evidence-informed Delphi consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43112873/",
+     "p": "PSMA PET-CT 納入攝護腺癌放療決策的跨學會共識，含各期別何時做 PSMA PET 與結果如何改變治療。",
+     "f": "33.7",
+     "fy": "2025"
+    },
+    {
      "w": "2026-11-23",
      "d": "2026-11",
      "k": "Review",
@@ -1420,6 +1562,15 @@
     "Tomography"
    ],
    "g": [
+    {
+     "w": "2026-12-07",
+     "d": "2026-11",
+     "k": "Review",
+     "o": "Chinese Delphi · Acta Pharmacol Sin",
+     "t": "Replacing liver biopsy: a Chinese Delphi consensus on noninvasive surrogate endpoints for MASH drug approval",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43108212/",
+     "p": "中國 Delphi 共識：以 MRI-PDFF、彈性成像等非侵入性指標取代肝切片，作為 MASH 新藥審查的替代終點。"
+    },
     {
      "w": "2026-11-19",
      "d": "2026",
