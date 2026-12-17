@@ -227,6 +227,8 @@ function head(){
 const SW=13.333,SH=7.5;
 const COL={yellow:"FFE600",red:"FF2D2D",white:"FFFFFF",green:"00E676"};
 function lay(imgs){const top=1.4,bot=0.35,ah=SH-top-bot,gap=0.08,m=imgs.length,cw=(SW-0.4-gap*(m-1))/m;
+  if(m===4){const gw=(SW-0.4-gap)/2,gh=(ah-gap)/2;return imgs.map((im,j)=>{const r=Math.min(gw/im.w,gh/im.h),w=im.w*r,h=im.h*r,cx=0.2+(j%2)*(gw+gap),cy=top+Math.floor(j/2)*(gh+gap);
+    return{x:cx+(j%2?0:gw-w),y:cy+(j<2?gh-h:0),w,h}})}
   const sz=imgs.map(im=>{const r=Math.min(cw/im.w,ah/im.h);return[im.w*r,im.h*r]});
   let x=(SW-sz.reduce((a,b)=>a+b[0],0)-gap*(m-1))/2;
   return sz.map(([w,h])=>{const o={x,y:top+(ah-h)/2,w,h};x+=w+gap;return o})}
@@ -357,14 +359,12 @@ function build(){
       const lab=`${c} (${k+1}/${n})`,lw=labW(lab);
       s.addText(lab,{x:0,y:0,w:lw,h:0.62,fill:{color:"FFFF00"},color:"000000",fontFace:FONT,fontSize:28,margin:[0,4,0,4],valign:"middle"});
       s.addText(qText(q),{x:lw+0.08,y:0,w:W-lw-0.2,h:1.15,color:"FFFFFF",fontFace:FONT,fontSize:24,valign:"top",margin:[2,4,2,4],fit:"shrink"});
-      const top=1.4,bot=0.35,ah=H-top-bot,gap=0.08,m=imgs.length,cw=(W-0.4-gap*(m-1))/m;
-      const sz=imgs.map(im=>{const r=Math.min(cw/im.w,ah/im.h);return[im.w*r,im.h*r]});
-      let x=(W-sz.reduce((a,b)=>a+b[0],0)-gap*(m-1))/2;
-      imgs.forEach((im,j)=>{const[w,h]=sz[j],y=top+(ah-h)/2;s.addImage({data:im.src,x,y,w,h});
+      const B=lay(imgs);
+      imgs.forEach((im,j)=>{const{x,y,w,h}=B[j];s.addImage({data:im.src,x,y,w,h});
         for(const a of im.ar||[]){const X1=x+a.x1*w,Y1=y+a.y1*h,X2=x+a.x2*w,Y2=y+a.y2*h;
           s.addShape(p.ShapeType.line,{x:Math.min(X1,X2),y:Math.min(Y1,Y2),w:Math.max(Math.abs(X2-X1),0.01),h:Math.max(Math.abs(Y2-Y1),0.01),flipH:X2<X1,flipV:Y2<Y1,line:{color:COL[a.c||"yellow"],width:3,endArrowType:"triangle"}})}
         if(im.cap&&im.cap.trim())s.addText(im.cap.trim(),{x,y:y+h-0.34,w:Math.min(w,labW(im.cap.trim())*0.5+0.2),h:0.34,fontFace:FONT,fontSize:14,color:"FFFFFF",fill:{color:"000000",transparency:35},margin:[0,4,0,4],valign:"middle"});
-        x+=w+gap});
+        });
     });
     const s=p.addSlide();s.background={color:"000000"};
     s.addText(`${c} 答案`,{x:0,y:0,w:labW(`${c} 答案`),h:0.62,fill:{color:"FFFF00"},color:"000000",fontFace:FONT,fontSize:28,margin:[0,4,0,4],valign:"middle"});
