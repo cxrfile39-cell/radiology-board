@@ -182,7 +182,7 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
 
 <div class="foot"><div class="wrap">
   <div class="msg" id="msg" role="status">資料只存在你的瀏覽器，不會上傳。影像在重新整理後需重新匯入。</div>
-  <button class="btn ghost" id="clr" type="button">清除此次專科</button>
+  <button class="btn ghost" id="clr" type="button">清空此次專科題目</button>
   <button class="btn pri" id="exp" type="button">匯出 PowerPoint</button>
 </div></div>
 
@@ -212,6 +212,7 @@ $("doc").value=S.doc;$("hos").value=S.hos;{const o=[...$("hosSel").options].some
 
 function fileName(){const n=SUBS.find(s=>s[0]===S.sub)[1];return `${S.sub}_${n}_${S.hos.trim()||"出題醫院"}_${S.doc.trim()||"命題醫師"}.pptx`.replace(/[^\p{L}\p{N} ._-]/gu,"")}
 function head(){
+  [...$("sub").options].forEach(o=>{const n=(S.qs[o.value]||[]).filter(used).length,nm=SUBS.find(x=>x[0]===o.value)[1];o.textContent=`${o.value}　${nm}${n?`（已填 ${n} 題）`:""}`});
   $("fname").value=fileName();
   $("docW").textContent=hasLatin(S.doc)?"請標示中文，勿用姓名英文縮寫":"";
   $("hosW").textContent=hasLatin(S.hos)?"請標示中文，勿用醫院英文縮寫":"";
@@ -308,10 +309,15 @@ function say(t,c){$("msg").textContent=t;$("msg").className="msg "+(c||"")}
 $("hosSel").addEventListener("change",e=>{const v=e.target.value,oth=v==="__other";$("hos").hidden=!oth;if(oth){$("hos").value="";$("hos").focus()}else{$("hos").value=v;if(v){S.lvl="5";$("lvl").value="5"}}$("hos").dispatchEvent(new Event("input"))});
 for(const id of ["doc","hos"])$(id).addEventListener("input",e=>{S[id]=e.target.value;save();head();list().forEach((q,i)=>$("pv"+q.id)&&($("pv"+q.id).innerHTML=qPreview(q,i)))});
 $("lvl").addEventListener("change",e=>{S.lvl=e.target.value;save();head()});
-$("sub").addEventListener("change",e=>{S.sub=e.target.value;$("start").value=st();save();render()});
+const used=q=>!!(q.hx.trim()||q.dx.trim()||q.qt.trim()||String(q.age).trim()||q.slides.some(x=>x.length));
+$("sub").addEventListener("change",e=>{
+  const prev=S.sub,nv=e.target.value,pl=(S.qs[prev]||[]).filter(used),tl=(S.qs[nv]||[]).filter(used),nm=c=>SUBS.find(x=>x[0]===c)[1];
+  if(pl.length&&!tl.length){S.qs[nv]=S.qs[prev];S.qs[prev]=[blank()];if(!S.start[nv])S.start[nv]=S.start[prev];say(`已把已填的 ${pl.length} 題改到「${nv} ${nm(nv)}」，內容都保留`,"o")}
+  else if(pl.length)say(`已切換到「${nv} ${nm(nv)}」；「${prev} ${nm(prev)}」的 ${pl.length} 題仍保留，切回即可看到`,"o");
+  S.sub=nv;$("start").value=st();save();render()});
 $("start").addEventListener("input",e=>{S.start[S.sub]=e.target.value;save();render()});
 $("addQ").addEventListener("click",()=>{list().push(blank());save();render();const a=document.querySelectorAll(".q");a[a.length-1].scrollIntoView({behavior:"smooth",block:"start"})});
-$("clr").addEventListener("click",()=>{const b=$("clr");if(b.dataset.c){S.qs[S.sub]=[blank()];save();render();b.textContent="清除此次專科";delete b.dataset.c;say("已清除")}else{b.dataset.c=1;b.textContent="再按一次確認清除";setTimeout(()=>{b.textContent="清除此次專科";delete b.dataset.c},4000)}});
+$("clr").addEventListener("click",()=>{const b=$("clr");if(b.dataset.c){S.qs[S.sub]=[blank()];save();render();b.textContent="清空此次專科題目";delete b.dataset.c;say("已清除")}else{b.dataset.c=1;b.textContent="再按一次確認清除";setTimeout(()=>{b.textContent="清空此次專科題目";delete b.dataset.c},4000)}});
 const qs=$("qs");
 qs.addEventListener("input",e=>{const k=e.target.dataset.k,art=e.target.closest(".q");if(!k||!art)return;const i=+art.dataset.i;list()[i][k]=e.target.value;save();refresh(i)});
 qs.addEventListener("change",e=>{if(e.target.type!=="file")return;const i=+e.target.closest(".q").dataset.i;addFiles(i,+e.target.dataset.s,[...e.target.files])});
