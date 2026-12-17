@@ -226,14 +226,14 @@ function head(){
 
 const SW=13.333,SH=7.5;
 const COL={yellow:"FFE600",red:"FF2D2D",white:"FFFFFF",green:"00E676"};
-function lay(imgs){const top=1.4,bot=0.35,ah=SH-top-bot,gap=0.08,m=imgs.length,cw=(SW-0.4-gap*(m-1))/m;
-  if(m===4){const gw=(SW-0.4-gap)/2,gh=(ah-gap)/2,S2=imgs.map(im=>{const r=Math.min(gw/im.w,gh/im.h);return[im.w*r,im.h*r]});
-    const cwd=[0,1].map(c=>Math.max(S2[c][0],S2[c+2][0])),rh=[0,1].map(r=>Math.max(S2[r*2][1],S2[r*2+1][1]));
-    const x0=(SW-cwd[0]-cwd[1]-gap)/2,y0=top+(ah-rh[0]-rh[1]-gap)/2;
-    return S2.map(([w,h],j)=>{const c=j%2,r=j>>1;return{x:x0+(c?cwd[0]+gap:0)+(cwd[c]-w)/2,y:y0+(r?rh[0]+gap:0)+(rh[r]-h)/2,w,h}})}
-  const sz=imgs.map(im=>{const r=Math.min(cw/im.w,ah/im.h);return[im.w*r,im.h*r]});
-  let x=(SW-sz.reduce((a,b)=>a+b[0],0)-gap*(m-1))/2;
-  return sz.map(([w,h])=>{const o={x,y:top+(ah-h)/2,w,h};x+=w+gap;return o})}
+function grid(imgs,cols){const top=1.2,bot=0.1,side=0.1,gap=0.06,ah=SH-top-bot,m=imgs.length,rows=Math.ceil(m/cols),
+    gw=(SW-2*side-gap*(cols-1))/cols,gh=(ah-gap*(rows-1))/rows,S2=imgs.map(im=>{const r=Math.min(gw/im.w,gh/im.h);return[im.w*r,im.h*r]});
+  const R=[];for(let r=0;r<rows;r++)R.push(S2.slice(r*cols,r*cols+cols));
+  const rh=R.map(row=>Math.max(...row.map(z=>z[1])));let y=top+(ah-rh.reduce((a,b)=>a+b,0)-gap*(rows-1))/2;const out=[];
+  R.forEach((row,r)=>{let x=(SW-row.reduce((a,z)=>a+z[0],0)-gap*(row.length-1))/2;row.forEach(([w,h])=>{out.push({x,y:y+(rh[r]-h)/2,w,h});x+=w+gap});y+=rh[r]+gap});
+  return out}
+function lay(imgs){const m=imgs.length;if(m===4)return grid(imgs,2);let best=null,ba=-1;
+  for(let c=1;c<=m;c++){const g=grid(imgs,c),a=g.reduce((s,b)=>s+b.w*b.h,0);if(a>ba+1e-6){ba=a;best=g}}return best}
 function arrowsSVG(ar,m,sw){return ar.map(a=>{const x1=a.x1*m.w,y1=a.y1*m.h,x2=a.x2*m.w,y2=a.y2*m.h,t=Math.atan2(y2-y1,x2-x1),L=sw*4.2,hw=sw*2.4,c=Math.cos(t),s=Math.sin(t),bx=x2-L*c,by=y2-L*s,col="#"+COL[a.c||"yellow"];
   return `<line x1="${x1}" y1="${y1}" x2="${bx}" y2="${by}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/><polygon points="${x2},${y2} ${bx-hw*s},${by+hw*c} ${bx+hw*s},${by-hw*c}" fill="${col}"/>`}).join("")}
 const swOf=(m,b)=>0.042*m.w/b.w;
