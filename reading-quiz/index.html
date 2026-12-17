@@ -67,7 +67,7 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
         <li>準醫學中心以上醫院請提供每一類別各五題；區域醫院以上醫院請提供每一類別各三題</li>
         <li>出題醫院、命題醫師請標示中文，勿標示英文縮寫</li>
       </ol>
-      <p class="ex">本工具輸出：題目頁為黑底，左上黃底標籤「編號 (頁/總頁)」，旁邊為病史，下方影像；每題最後一張為答案頁，列出 8 項資料。字型設為微軟正黑體。可匯入 TIFF、JPG、PNG。</p>
+      <p class="ex">本工具輸出：題目頁為黑底，左上黃底標籤「編號 (頁/總頁)」，旁邊為病史，下方影像；每題最後一張為答案頁，列出 8 項資料。字型設為微軟正黑體。可匯入 TIFF、JPG、PNG。每張影像可按「標註」加上 series/image 註解與箭頭；箭頭匯出為 PowerPoint 原生箭頭，可在 PowerPoint 內再調整。</p>
     </section>
     <section>
       <h2>次專科編碼原則</h2>
@@ -133,9 +133,24 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
 .slot{border:1.5px dashed var(--line);border-radius:8px;padding:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .slot.drag{border-color:#2f6fdb;background:light-dark(#eef3fc,#1a2333)}
 .slot .t{font-size:13px;color:var(--mute);width:100%;display:flex;justify-content:space-between;gap:8px}
-.th{position:relative;width:64px;height:64px;background:#000;border-radius:4px;overflow:hidden}
+.th{position:relative;width:76px;height:76px;background:#000;border-radius:4px;overflow:hidden}
 .th img{width:100%;height:100%;object-fit:contain}
 .th button{position:absolute;top:0;right:0;width:24px;height:24px;border:0;background:#000c;color:#fff;cursor:pointer;line-height:1}
+.th button.ed{top:auto;bottom:0;left:0;right:0;width:auto;height:24px;font-size:12px;color:var(--y);background:#000d}
+.th .bd{position:absolute;top:2px;left:2px;background:var(--y);color:#000;font-size:11px;line-height:1;padding:2px 4px;border-radius:3px;font-weight:700}
+.sl .ib{position:absolute}.sl .ib img,.sl .ib svg{position:absolute;inset:0;width:100%;height:100%}
+.sl .ib .cp{position:absolute;left:0;bottom:0;background:#000a;color:#fff;font-size:1.5cqw;line-height:1.3;padding:0 .4em;white-space:nowrap}
+.ov{position:fixed;inset:0;background:#000c;z-index:20;display:grid;place-items:center;padding:12px}
+.ov[hidden]{display:none}
+.ov .box{background:var(--panel);border-radius:12px;padding:14px;width:min(1100px,100%);max-height:100%;overflow:auto;display:grid;gap:12px}
+.eh{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.eh .sp{flex:1}
+.stgw{background:#000;border-radius:8px;display:grid;place-items:center;padding:8px}
+.stg{position:relative;display:inline-block;line-height:0}
+.stg img{display:block;max-width:100%;max-height:62vh}
+.stg svg{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:none}
+.tools{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.3fr);gap:12px;align-items:end}
+.sw{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:4px;border:1px solid #888}
+@media(max-width:700px){.tools{grid-template-columns:minmax(0,1fr)}}
 .add{width:64px;height:64px;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;cursor:pointer;font-size:26px;color:var(--mute)}
 .add input{display:none}
 .qw{font-size:13px;color:var(--err);padding:0 16px 12px}
@@ -154,6 +169,17 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
 .foot .msg{flex:1 1 260px;font-size:14px}
 .msg.e{color:var(--err)}.msg.o{color:var(--ok)}
 </style>
+<div class="ov" id="ed" hidden role="dialog" aria-modal="true" aria-labelledby="edT"><div class="box">
+  <div class="eh"><strong id="edT">影像標註</strong><span class="hint" id="edN"></span><span class="sp"></span><button class="btn pri" id="edX" type="button">完成</button></div>
+  <div class="stgw"><div class="stg"><img id="edI" alt=""><svg id="edS"></svg></div></div>
+  <div class="tools">
+    <div><span class="hint">箭頭顏色</span><div class="seg" id="edCol"><button type="button" data-c="yellow" aria-pressed="true"><i class="sw" style="background:#FFE600"></i>黃</button><button type="button" data-c="red" aria-pressed="false"><i class="sw" style="background:#FF2D2D"></i>紅</button><button type="button" data-c="white" aria-pressed="false"><i class="sw" style="background:#fff"></i>白</button><button type="button" data-c="green" aria-pressed="false"><i class="sw" style="background:#00E676"></i>綠</button></div></div>
+    <div style="display:flex;gap:8px"><button class="btn" id="edU" type="button" style="flex:1">復原</button><button class="btn" id="edC" type="button" style="flex:1">清除箭頭</button></div>
+    <label><span>Series / Image 註解（顯示在影像左下角）</span><input id="edCap" placeholder="例：Se 3 / Im 45"></label>
+  </div>
+  <p class="hint" style="margin:0">在影像上從箭尾「按住拖曳」到要指的位置放開，就畫好一支箭頭。快捷鍵：Ctrl+Z 復原、Esc 完成。</p>
+</div></div>
+
 <div class="foot"><div class="wrap">
   <div class="msg" id="msg" role="status">資料只存在你的瀏覽器，不會上傳。影像在重新整理後需重新匯入。</div>
   <button class="btn ghost" id="clr" type="button">清除此次專科</button>
@@ -195,10 +221,19 @@ function head(){
   $("progH").textContent=have>=need?"已達建議題數":`${SUBS.find(s=>s[0]===S.sub)[1]}還差 ${need-have} 題（需有影像與診斷才算完成）`;
 }
 
+const SW=13.333,SH=7.5;
+const COL={yellow:"FFE600",red:"FF2D2D",white:"FFFFFF",green:"00E676"};
+function lay(imgs){const top=1.4,bot=0.35,ah=SH-top-bot,gap=0.08,m=imgs.length,cw=(SW-0.4-gap*(m-1))/m;
+  const sz=imgs.map(im=>{const r=Math.min(cw/im.w,ah/im.h);return[im.w*r,im.h*r]});
+  let x=(SW-sz.reduce((a,b)=>a+b[0],0)-gap*(m-1))/2;
+  return sz.map(([w,h])=>{const o={x,y:top+(ah-h)/2,w,h};x+=w+gap;return o})}
+function arrowsSVG(ar,m,sw){return ar.map(a=>{const x1=a.x1*m.w,y1=a.y1*m.h,x2=a.x2*m.w,y2=a.y2*m.h,t=Math.atan2(y2-y1,x2-x1),L=sw*4.2,hw=sw*2.4,c=Math.cos(t),s=Math.sin(t),bx=x2-L*c,by=y2-L*s,col="#"+COL[a.c||"yellow"];
+  return `<line x1="${x1}" y1="${y1}" x2="${bx}" y2="${by}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/><polygon points="${x2},${y2} ${bx-hw*s},${by+hw*c} ${bx+hw*s},${by-hw*c}" fill="${col}"/>`}).join("")}
+const swOf=(m,b)=>0.042*m.w/b.w;
 function qPreview(q,i){
   const sl=filled(q),n=sl.length||1,out=[];
   (sl.length?sl:[[]]).forEach((imgs,k)=>{
-    out.push(`<div class="sl"><div class="lb">${code(i)} (${k+1}/${n})</div><div class="hx" style="left:${(code(i).length+6)*2.05+1.5}cqw">${esc(qText(q))}</div><div class="im">${imgs.length?imgs.map(m=>`<img src="${m.src}" alt="">`).join(""):'<span class="ph">匯入影像後會顯示在這裡</span>'}</div></div>`)});
+    out.push(`<div class="sl"><div class="lb">${code(i)} (${k+1}/${n})</div><div class="hx" style="left:${(code(i).length+6)*2.05+1.5}cqw">${esc(qText(q))}</div>${imgs.length?(()=>{const B=lay(imgs);return imgs.map((m,j)=>{const b=B[j];return `<div class="ib" style="left:${b.x/SW*100}%;top:${b.y/SH*100}%;width:${b.w/SW*100}%;height:${b.h/SH*100}%"><img src="${m.src}" alt=""><svg viewBox="0 0 ${m.w} ${m.h}">${arrowsSVG(m.ar||[],m,swOf(m,b))}</svg>${m.cap?`<span class="cp">${esc(m.cap)}</span>`:""}</div>`}).join("")})():'<div class="im"><span class="ph">匯入影像後會顯示在這裡</span></div>'}</div>`)});
   out.push(`<div class="sl"><div class="lb">${code(i)} 答案</div><ul class="ans">${ansLines(q,i).map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>`);
   return out.join("");
 }
@@ -224,7 +259,7 @@ function render(){
         <label class="full"><span>診斷－答案</span><input data-k="dx" value="${esc(q.dx)}" placeholder="例：Lobar pneumonia"></label>
         <div class="full slots">${q.slides.map((s,k)=>`
           <div class="slot" data-k="${k}"><div class="t"><span>題目投影片 ${k+1}　${s.length}/4 張</span>${q.slides.length>1?`<button class="btn ghost" style="min-height:28px;padding:0 8px" type="button" data-a="rmslide" data-s="${k}">移除此頁</button>`:""}</div>
-            ${s.map((m,j)=>`<div class="th"><img src="${m.src}" alt="${esc(m.name)}" title="${esc(m.name)}  ${m.w}×${m.h}"><button type="button" data-a="rmimg" data-s="${k}" data-j="${j}" aria-label="移除">×</button></div>`).join("")}
+            ${s.map((m,j)=>`<div class="th"><img src="${m.src}" alt="${esc(m.name)}" title="${esc(m.name)}  ${m.w}×${m.h}"><button type="button" data-a="rmimg" data-s="${k}" data-j="${j}" aria-label="移除">×</button>${(m.ar&&m.ar.length)||m.cap?`<span class="bd">${m.ar&&m.ar.length?"↗"+m.ar.length:""}${m.cap?" 註":""}</span>`:""}<button type="button" class="ed" data-a="edit" data-s="${k}" data-j="${j}">標註</button></div>`).join("")}
             ${s.length<4?`<label class="add" title="匯入影像（可拖放）">＋<input type="file" multiple accept="image/*,.tif,.tiff" data-s="${k}"></label>`:""}
           </div>`).join("")}
           ${q.slides.length<3?`<button class="btn ghost" type="button" data-a="addslide">＋ 增加題目投影片（最多 3 張）</button>`:""}
@@ -255,7 +290,7 @@ async function toImg(f){
   let src;
   if(/\.tiff?$/i.test(f.name)||f.type==="image/tiff")src=await tiffToPng(await f.arrayBuffer());
   else{src=await readURL(f);if(!/^data:image\/(png|jpeg|gif)/.test(src)){const[w,h]=await dims(src);const c=document.createElement("canvas");c.width=w;c.height=h;const im=new Image();im.src=src;await im.decode();c.getContext("2d").drawImage(im,0,0);src=c.toDataURL("image/png")}}
-  const[w,h]=await dims(src);return{name:f.name,src,w,h};
+  const[w,h]=await dims(src);return{name:f.name,src,w,h,ar:[],cap:""};
 }
 async function addFiles(i,k,files){
   const q=list()[i];let msgs=[];
@@ -282,6 +317,7 @@ qs.addEventListener("input",e=>{const k=e.target.dataset.k,art=e.target.closest(
 qs.addEventListener("change",e=>{if(e.target.type!=="file")return;const i=+e.target.closest(".q").dataset.i;addFiles(i,+e.target.dataset.s,[...e.target.files])});
 qs.addEventListener("click",e=>{
   const b=e.target.closest("button[data-a]");if(!b)return;const i=+b.closest(".q").dataset.i,L=list(),q=L[i],a=b.dataset.a;
+  if(a==="edit"){openEd(i,+b.dataset.s,+b.dataset.j);return}
   if(a==="diff"||a==="sex"){q[a]=b.dataset.v;b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));save();refresh(i);return}
   if(a==="del"){if(!b.dataset.c){b.dataset.c=1;b.textContent="確認刪除？";setTimeout(()=>{b.textContent="刪除";delete b.dataset.c},4000);return}L.splice(i,1)}
   if(a==="up")[L[i-1],L[i]]=[L[i],L[i-1]];
@@ -314,7 +350,11 @@ function build(){
       const top=1.4,bot=0.35,ah=H-top-bot,gap=0.08,m=imgs.length,cw=(W-0.4-gap*(m-1))/m;
       const sz=imgs.map(im=>{const r=Math.min(cw/im.w,ah/im.h);return[im.w*r,im.h*r]});
       let x=(W-sz.reduce((a,b)=>a+b[0],0)-gap*(m-1))/2;
-      imgs.forEach((im,j)=>{const[w,h]=sz[j];s.addImage({data:im.src,x,y:top+(ah-h)/2,w,h});x+=w+gap});
+      imgs.forEach((im,j)=>{const[w,h]=sz[j],y=top+(ah-h)/2;s.addImage({data:im.src,x,y,w,h});
+        for(const a of im.ar||[]){const X1=x+a.x1*w,Y1=y+a.y1*h,X2=x+a.x2*w,Y2=y+a.y2*h;
+          s.addShape(p.ShapeType.line,{x:Math.min(X1,X2),y:Math.min(Y1,Y2),w:Math.max(Math.abs(X2-X1),0.01),h:Math.max(Math.abs(Y2-Y1),0.01),flipH:X2<X1,flipV:Y2<Y1,line:{color:COL[a.c||"yellow"],width:3,endArrowType:"triangle"}})}
+        if(im.cap&&im.cap.trim())s.addText(im.cap.trim(),{x,y:y+h-0.34,w:Math.min(w,labW(im.cap.trim())*0.5+0.2),h:0.34,fontFace:FONT,fontSize:14,color:"FFFFFF",fill:{color:"000000",transparency:35},margin:[0,4,0,4],valign:"middle"});
+        x+=w+gap});
     });
     const s=p.addSlide();s.background={color:"000000"};
     s.addText(`${c} 答案`,{x:0,y:0,w:labW(`${c} 答案`),h:0.62,fill:{color:"FFFF00"},color:"000000",fontFace:FONT,fontSize:28,margin:[0,4,0,4],valign:"middle"});
@@ -343,6 +383,25 @@ $("exp").addEventListener("click",async()=>{
   }catch(err){say("匯出失敗："+(err&&err.message||err),"e")}
   b.disabled=false;b.textContent="匯出 PowerPoint";
 });
+/* annotation editor */
+let ed=null,tmp=null,arc="yellow";
+const edS=$("edS");
+function edImg(){const q=list()[ed.i];return q&&q.slides[ed.k]&&q.slides[ed.k][ed.j]}
+function edDraw(){const m=edImg();if(!m)return;const b=lay(list()[ed.i].slides[ed.k])[ed.j];edS.innerHTML=arrowsSVG(tmp?m.ar.concat(tmp):m.ar,m,swOf(m,b));$("edN").textContent=`${code(ed.i)} 投影片 ${ed.k+1} 第 ${ed.j+1} 張　箭頭 ${m.ar.length} 支`}
+function openEd(i,k,j){ed={i,k,j};const m=edImg();m.ar=m.ar||[];$("edI").src=m.src;edS.setAttribute("viewBox",`0 0 ${m.w} ${m.h}`);$("edCap").value=m.cap||"";$("ed").hidden=false;edDraw();$("edCap").focus({preventScroll:true})}
+function closeEd(){if(!ed)return;$("ed").hidden=true;const i=ed.i;ed=null;tmp=null;render();const a=document.querySelector(`.q[data-i="${i}"]`);if(a)a.scrollIntoView({block:"nearest"})}
+const frac=e=>{const r=edS.getBoundingClientRect();return[Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),Math.min(1,Math.max(0,(e.clientY-r.top)/r.height))]};
+edS.addEventListener("pointerdown",e=>{if(!ed)return;e.preventDefault();edS.setPointerCapture(e.pointerId);const[x,y]=frac(e);tmp={x1:x,y1:y,x2:x,y2:y,c:arc}});
+edS.addEventListener("pointermove",e=>{if(!tmp)return;const[x,y]=frac(e);tmp.x2=x;tmp.y2=y;edDraw()});
+edS.addEventListener("pointerup",e=>{if(!tmp)return;const r=edS.getBoundingClientRect(),d=Math.hypot((tmp.x2-tmp.x1)*r.width,(tmp.y2-tmp.y1)*r.height);if(d>10)edImg().ar.push(tmp);tmp=null;edDraw();refresh(ed.i)});
+edS.addEventListener("pointercancel",()=>{tmp=null;edDraw()});
+$("edCol").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;arc=b.dataset.c;$("edCol").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))});
+$("edU").addEventListener("click",()=>{edImg().ar.pop();edDraw();refresh(ed.i)});
+$("edC").addEventListener("click",()=>{edImg().ar=[];edDraw();refresh(ed.i)});
+$("edCap").addEventListener("input",e=>{edImg().cap=e.target.value;refresh(ed.i)});
+$("edX").addEventListener("click",closeEd);
+$("ed").addEventListener("click",e=>{if(e.target===$("ed"))closeEd()});
+document.addEventListener("keydown",e=>{if(!ed)return;if(e.key==="Escape")closeEd();if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="z"&&document.activeElement!==$("edCap")){e.preventDefault();$("edU").click()}});
 render();
 }
 </script>
