@@ -67,7 +67,7 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
         <li>準醫學中心以上醫院請提供每一類別各五題；區域醫院以上醫院請提供每一類別各三題</li>
         <li>出題醫院、命題醫師請標示中文，勿標示英文縮寫</li>
       </ol>
-      <p class="ex">本工具輸出：題目頁為黑底，左上黃底標籤「編號 (頁/總頁)」，旁邊為病史，下方影像；每題最後一張為答案頁，列出 8 項資料。字型設為微軟正黑體。可匯入 TIFF、JPG、PNG。每張影像可點縮圖或按黃色「標註」加上 series/image 註解與箭頭；箭頭匯出為 PowerPoint 原生箭頭，可在 PowerPoint 內再調整。</p>
+      <p class="ex">本工具輸出：題目頁為黑底，左上黃底標籤「編號 (頁/總頁)」，旁邊為病史，下方影像；每題最後一張為答案頁，列出 8 項資料。字型設為微軟正黑體。可匯入 TIFF、JPG、PNG。每張影像可點縮圖或按黃色「標註」加上註解與箭頭；箭頭匯出為 PowerPoint 原生箭頭，可在 PowerPoint 內再調整。</p>
     </section>
     <section>
       <h2>次專科編碼原則</h2>
@@ -177,7 +177,7 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
   <div class="tools">
     <div><span class="hint">箭頭顏色</span><div class="seg" id="edCol"><button type="button" data-c="yellow" aria-pressed="true"><i class="sw" style="background:#FFE600"></i>黃</button><button type="button" data-c="red" aria-pressed="false"><i class="sw" style="background:#FF2D2D"></i>紅</button><button type="button" data-c="white" aria-pressed="false"><i class="sw" style="background:#fff"></i>白</button><button type="button" data-c="green" aria-pressed="false"><i class="sw" style="background:#00E676"></i>綠</button></div></div>
     <div style="display:flex;gap:8px"><button class="btn" id="edU" type="button" style="flex:1">復原</button><button class="btn" id="edC" type="button" style="flex:1">清除箭頭</button></div>
-    <label><span>Series / Image 註解（顯示在影像左下角）</span><input id="edCap" placeholder="例：Se 3 / Im 45"></label>
+    <label><span>註解（顯示在影像左下角）</span><input id="edCap" placeholder="例：Se 3 / Im 45"></label>
   </div>
   <p class="hint" style="margin:0">在影像上從箭尾「按住拖曳」到要指的位置放開，就畫好一支箭頭。快捷鍵：Ctrl+Z 復原、Esc 完成。</p>
 </div></div>
@@ -265,7 +265,7 @@ function render(){
             ${s.map((m,j)=>`<div class="th"><img src="${m.src}" alt="${esc(m.name)}" title="${esc(m.name)}  ${m.w}×${m.h}"><button type="button" data-a="rmimg" data-s="${k}" data-j="${j}" aria-label="移除">×</button>${(m.ar&&m.ar.length)||m.cap?`<span class="bd">${m.ar&&m.ar.length?"↗"+m.ar.length:""}${m.cap?" 註":""}</span>`:""}<button type="button" class="ed" data-a="edit" data-s="${k}" data-j="${j}">標註</button></div>`).join("")}
             ${s.length<4?`<label class="add" title="匯入影像（可拖放）">＋<input type="file" multiple accept="image/*,.tif,.tiff" data-s="${k}"></label>`:""}
           </div>`).join("")}
-          ${q.slides.some(x=>x.length)?`<div class="tip">提示：點縮圖或縮圖下方黃色「標註」，可在影像上加 series/image 註解與箭頭。</div>`:""}
+          ${q.slides.some(x=>x.length)?`<div class="tip">提示：點縮圖或縮圖下方黃色「標註」，可在影像上加註解與箭頭。</div>`:""}
           ${q.slides.length<3?`<button class="btn ghost" type="button" data-a="addslide">＋ 增加題目投影片（最多 3 張）</button>`:""}
         </div>
       </div>
@@ -303,7 +303,7 @@ async function addFiles(i,k,files){
     if(s.length>=4){if(q.slides.length<3&&k===q.slides.length-1){q.slides.push([]);k++;s=q.slides[k]}else{msgs.push(`${f.name}：此頁已滿 4 張`);continue}}
     try{const m=await toImg(f);s.push(m);if(Math.max(m.w,m.h)<800)msgs.push(`${f.name} 解析度偏低（${m.w}×${m.h}）`)}catch(e){msgs.push(`${f.name} 無法讀取`)}
   }
-  render();say(msgs.length?msgs.join("；"):`已匯入 ${files.length} 張影像。點縮圖或黃色「標註」可加 series/image 註解與箭頭`,msgs.length?"e":"o");
+  render();say(msgs.length?msgs.join("；"):`已匯入 ${files.length} 張影像。點縮圖或黃色「標註」可加註解與箭頭`,msgs.length?"e":"o");
 }
 
 function say(t,c){$("msg").textContent=t;$("msg").className="msg "+(c||"")}
