@@ -227,8 +227,10 @@ function head(){
 const SW=13.333,SH=7.5;
 const COL={yellow:"FFE600",red:"FF2D2D",white:"FFFFFF",green:"00E676"};
 function lay(imgs){const top=1.4,bot=0.35,ah=SH-top-bot,gap=0.08,m=imgs.length,cw=(SW-0.4-gap*(m-1))/m;
-  if(m===4){const gw=(SW-0.4-gap)/2,gh=(ah-gap)/2;return imgs.map((im,j)=>{const r=Math.min(gw/im.w,gh/im.h),w=im.w*r,h=im.h*r,cx=0.2+(j%2)*(gw+gap),cy=top+Math.floor(j/2)*(gh+gap);
-    return{x:cx+(j%2?0:gw-w),y:cy+(j<2?gh-h:0),w,h}})}
+  if(m===4){const gw=(SW-0.4-gap)/2,gh=(ah-gap)/2,S2=imgs.map(im=>{const r=Math.min(gw/im.w,gh/im.h);return[im.w*r,im.h*r]});
+    const cwd=[0,1].map(c=>Math.max(S2[c][0],S2[c+2][0])),rh=[0,1].map(r=>Math.max(S2[r*2][1],S2[r*2+1][1]));
+    const x0=(SW-cwd[0]-cwd[1]-gap)/2,y0=top+(ah-rh[0]-rh[1]-gap)/2;
+    return S2.map(([w,h],j)=>{const c=j%2,r=j>>1;return{x:x0+(c?cwd[0]+gap:0)+(cwd[c]-w)/2,y:y0+(r?rh[0]+gap:0)+(rh[r]-h)/2,w,h}})}
   const sz=imgs.map(im=>{const r=Math.min(cw/im.w,ah/im.h);return[im.w*r,im.h*r]});
   let x=(SW-sz.reduce((a,b)=>a+b[0],0)-gap*(m-1))/2;
   return sz.map(([w,h])=>{const o={x,y:top+(ah-h)/2,w,h};x+=w+gap;return o})}
