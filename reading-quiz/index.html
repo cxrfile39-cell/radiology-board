@@ -67,7 +67,7 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
         <li>準醫學中心以上醫院請提供每一類別各五題；區域醫院以上醫院請提供每一類別各三題</li>
         <li>出題醫院、命題醫師請標示中文，勿標示英文縮寫</li>
       </ol>
-      <p class="ex">本工具輸出：題目頁為黑底，左上黃底標籤「編號 (頁/總頁)」，旁邊為病史，下方影像；每題最後一張為答案頁，列出 8 項資料。字型設為微軟正黑體。可匯入 TIFF、JPG、PNG。每張影像可按「標註」加上 series/image 註解與箭頭；箭頭匯出為 PowerPoint 原生箭頭，可在 PowerPoint 內再調整。</p>
+      <p class="ex">本工具輸出：題目頁為黑底，左上黃底標籤「編號 (頁/總頁)」，旁邊為病史，下方影像；每題最後一張為答案頁，列出 8 項資料。字型設為微軟正黑體。可匯入 TIFF、JPG、PNG。每張影像可點縮圖或按黃色「標註」加上 series/image 註解與箭頭；箭頭匯出為 PowerPoint 原生箭頭，可在 PowerPoint 內再調整。</p>
     </section>
     <section>
       <h2>次專科編碼原則</h2>
@@ -136,7 +136,9 @@ label>span{display:block;font-size:14px;color:var(--mute);margin-bottom:4px}
 .th{position:relative;width:76px;height:76px;background:#000;border-radius:4px;overflow:hidden}
 .th img{width:100%;height:100%;object-fit:contain}
 .th button{position:absolute;top:0;right:0;width:24px;height:24px;border:0;background:#000c;color:#fff;cursor:pointer;line-height:1}
-.th button.ed{top:auto;bottom:0;left:0;right:0;width:auto;height:24px;font-size:12px;color:var(--y);background:#000d}
+.th button.ed{top:auto;bottom:0;left:0;right:0;width:auto;height:24px;font-size:12px;font-weight:700;color:#000;background:var(--y)}
+.th img{cursor:pointer}
+.tip{font-size:13px;background:light-dark(#fff8c2,#3a3412);color:var(--ink);border-left:4px solid var(--y);padding:6px 10px;border-radius:4px}
 .th .bd{position:absolute;top:2px;left:2px;background:var(--y);color:#000;font-size:11px;line-height:1;padding:2px 4px;border-radius:3px;font-weight:700}
 .sl .ib{position:absolute}.sl .ib img,.sl .ib svg{position:absolute;inset:0;width:100%;height:100%}
 .sl .ib .cp{position:absolute;left:0;bottom:0;background:#000a;color:#fff;font-size:1.5cqw;line-height:1.3;padding:0 .4em;white-space:nowrap}
@@ -263,6 +265,7 @@ function render(){
             ${s.map((m,j)=>`<div class="th"><img src="${m.src}" alt="${esc(m.name)}" title="${esc(m.name)}  ${m.w}×${m.h}"><button type="button" data-a="rmimg" data-s="${k}" data-j="${j}" aria-label="移除">×</button>${(m.ar&&m.ar.length)||m.cap?`<span class="bd">${m.ar&&m.ar.length?"↗"+m.ar.length:""}${m.cap?" 註":""}</span>`:""}<button type="button" class="ed" data-a="edit" data-s="${k}" data-j="${j}">標註</button></div>`).join("")}
             ${s.length<4?`<label class="add" title="匯入影像（可拖放）">＋<input type="file" multiple accept="image/*,.tif,.tiff" data-s="${k}"></label>`:""}
           </div>`).join("")}
+          ${q.slides.some(x=>x.length)?`<div class="tip">提示：點縮圖或縮圖下方黃色「標註」，可在影像上加 series/image 註解與箭頭。</div>`:""}
           ${q.slides.length<3?`<button class="btn ghost" type="button" data-a="addslide">＋ 增加題目投影片（最多 3 張）</button>`:""}
         </div>
       </div>
@@ -300,7 +303,7 @@ async function addFiles(i,k,files){
     if(s.length>=4){if(q.slides.length<3&&k===q.slides.length-1){q.slides.push([]);k++;s=q.slides[k]}else{msgs.push(`${f.name}：此頁已滿 4 張`);continue}}
     try{const m=await toImg(f);s.push(m);if(Math.max(m.w,m.h)<800)msgs.push(`${f.name} 解析度偏低（${m.w}×${m.h}）`)}catch(e){msgs.push(`${f.name} 無法讀取`)}
   }
-  render();say(msgs.length?msgs.join("；"):`已匯入 ${files.length} 張影像`,msgs.length?"e":"o");
+  render();say(msgs.length?msgs.join("；"):`已匯入 ${files.length} 張影像。點縮圖或黃色「標註」可加 series/image 註解與箭頭`,msgs.length?"e":"o");
 }
 
 function say(t,c){$("msg").textContent=t;$("msg").className="msg "+(c||"")}
@@ -322,6 +325,7 @@ const qs=$("qs");
 qs.addEventListener("input",e=>{const k=e.target.dataset.k,art=e.target.closest(".q");if(!k||!art)return;const i=+art.dataset.i;list()[i][k]=e.target.value;save();refresh(i)});
 qs.addEventListener("change",e=>{if(e.target.type!=="file")return;const i=+e.target.closest(".q").dataset.i;addFiles(i,+e.target.dataset.s,[...e.target.files])});
 qs.addEventListener("click",e=>{
+  if(e.target.matches(".th img")){e.target.parentElement.querySelector(".ed").click();return}
   const b=e.target.closest("button[data-a]");if(!b)return;const i=+b.closest(".q").dataset.i,L=list(),q=L[i],a=b.dataset.a;
   if(a==="edit"){openEd(i,+b.dataset.s,+b.dataset.j);return}
   if(a==="diff"||a==="sex"){q[a]=b.dataset.v;b.parentElement.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));save();refresh(i);return}
