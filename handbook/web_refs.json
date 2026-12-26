@@ -19,12 +19,5 @@
 "W_lr26":{"t":"Lung-RADS v2026：分級表與附註（Table and Notes，2026 年 11 月，全 5 頁已核對）","s":"American College of Radiology","u":"https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS"},
 "W_lr26b":{"t":"ACR Lung-RADS v2026 Change Document（2026 年 11 月，全 8 頁已核對）","s":"American College of Radiology","u":"https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS"},
 "W_birads":{"t":"BI-RADS v2025: What's New","s":"American College of Radiology","u":"https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BIRADS-v2025-Whats-New.pdf"},
-"W_hcm":{"t":"ACC/AHA Reaffirms HCM Guideline With One Addition","s":"American College of Cardiology，2026 年 12 月 14 日","u":"https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/14/17/03/ACC-AHA-Reaffirms-HCM-Guideline-With-One-Addition"},
-"W_gwu":{"t":"Radiology: First Year Residents Recommended Readings","s":"George Washington University, Himmelfarb Library","u":"https://guides.himmelfarb.gwu.edu/radiology/residents1"},
-"W_nyu":{"t":"General – Recommended Books","s":"NYU Health Sciences Library","u":"https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/general"},
-"W_nyu_ne":{"t":"Neuroradiology – Recommended Books","s":"NYU Health Sciences Library","u":"https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/neuro"},
-"W_nyu_pe":{"t":"Pediatric – Recommended Books","s":"NYU Health Sciences Library","u":"https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/pediatric"},
-"W_nyu_br":{"t":"Breast Imaging – Recommended Books","s":"NYU Health Sciences Library","u":"https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/breast"},
-"W_nyu_ca":{"t":"Cardiac – Recommended Books","s":"NYU Health Sciences Library","u":"https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/cardiac"},
-"W_nyu_ph":{"t":"Physics – Recommended Books","s":"NYU Health Sciences Library","u":"https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/physics"}
+"W_hcm":{"t":"ACC/AHA Reaffirms HCM Guideline With One Addition","s":"American College of Cardiology，2026 年 12 月 14 日","u":"https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/14/17/03/ACC-AHA-Reaffirms-HCM-Guideline-With-One-Addition"}
 }

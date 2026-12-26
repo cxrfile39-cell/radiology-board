@@ -6,7 +6,7 @@ D = pathlib.Path(__file__).resolve().parent
 ns = {}
 for f in ("content_a.py", "content_b.py"):
     exec((D / f).read_text("utf-8"), ns)
-CH = sorted(ns["CH"], key=lambda c: {"books": 1}.get(c["id"], 0))  # 書目排最後
+CH = ns["CH"]
 R = json.loads((D / "refs.json").read_text("utf-8"))
 for k, v in json.loads((D / "web_refs.json").read_text("utf-8")).items():
     R[k] = dict(v, lv="網頁")

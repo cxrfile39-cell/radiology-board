@@ -1,6 +1,6 @@
 # 放射影像重點筆記
 
-更新：2026-12-26　內容 468 條、來源 274 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
+更新：2026-12-26　內容 460 條、來源 266 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -19,7 +19,6 @@
 - [乳房影像 Breast](#br)
 - [超音波 Ultrasound](#us)
 - [介入放射 Interventional radiology](#ir)
-- [參考書目 Suggested reading](#books)
 - [參考文獻](#refs)
 
 <a id="upd"></a>
@@ -1211,35 +1210,6 @@ C and D = dense breasts [[238]](#r238)
 - Bronchial artery embolization is the most effective way to stop massive hemoptysis, with >75% immediate control; recurrence is common in progressive lung disease; spinal cord ischemia is rare but serious. [[266]](#r266)
 - Treat type I and III endoleaks promptly; no consensus for type II. [[124]](#r124)
 
-<a id="books"></a>
-
-## 參考書目 Suggested reading
-
-*Compiled from public library guides of George Washington University and NYU; check for newer editions*
-
-### Textbooks by subject
-
-
-| Subject | Title (year listed) |
-|---|---|
-| General | Primer of Diagnostic Imaging, 6th ed. (2019) |
-| Body, GI, GU | Webb, Fundamentals of Body CT (2019); Newhouse, Genitourinary Radiology, 6th ed. (2017); Boland, Gastrointestinal Imaging: The Requisites, 4th ed. (2013) |
-| MSK | May, Musculoskeletal Imaging (2021) |
-| Chest | Goodman, Felson’s Principles of Chest Roentgenology, 5th ed. (2020); Elicker & Webb, Fundamentals of High-Resolution Lung CT, 2nd ed. (2018); Shepard, Thoracic Imaging: The Requisites, 3rd ed. (2018) |
-| Ultrasound | Hertzberg & Middleton, Ultrasound: The Requisites, 3rd ed. (2015) |
-| IR | Kaufman & Lee, Vascular and Interventional Radiology: The Requisites, 2nd ed. (2013) |
-| Nuclear medicine | Mettler & Guiberteau, Essentials of Nuclear Medicine and Molecular Imaging, 7th ed. (2018) |
-
-[[267]](#r267)
-
-- General: Brant and Helms’ Fundamentals of Diagnostic Radiology, 5th ed. (2018); Mandell, Core Radiology (2013). [[268]](#r268)
-- Neuroradiology: Dubey et al., Neuroradiology (2023); Barkovich & Raybaud, Pediatric Neuroimaging (2011); Som & Curtin, Head and Neck Imaging (2011). [[269]](#r269)
-- Pediatric: Coley, Caffey’s Pediatric Diagnostic Imaging; Donnelly, Fundamentals of Pediatric Imaging (2021); Blumer et al., Pediatric Imaging (2023). [[270]](#r270)
-- Breast: Cardeñosa, Breast Imaging Companion, 4th ed. (2017); Shah & Mandava, Breast Imaging (2023); ACR BI-RADS Atlas. [[271]](#r271)
-- Cardiac: Boxt & Abbara, Cardiac Imaging: The Requisites (2015); Jeudy & Malik, Cardiac Imaging: A Core Review (2021). [[272]](#r272)
-- Physics: Huda, Review of Radiologic Physics (2016). [[273]](#r273)
-- Free online: 42 open-access core curriculum lectures in MSK imaging, at radiologycorelectures.org/msk. [[274]](#r274)
-
 <a id="refs"></a>
 
 ## 參考文獻
@@ -1510,11 +1480,3 @@ C and D = dense breasts [[238]](#r238)
 264. <a id="r264"></a>[Percutaneous nephrostomy: technical aspects and indications](<https://pubmed.ncbi.nlm.nih.gov/23204641/>). Dagli et al. Semin Intervent Radiol 2011;28:424-37 [doi:10.1055/s-0031-1296085](https://doi.org/10.1055/s-0031-1296085)（核對依據：摘要）
 265. <a id="r265"></a>[Complication rates of CT-guided transthoracic lung biopsy: meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/27108299/>). Heerink et al. Eur Radiol 2017;27:138-148 [doi:10.1007/s00330-016-4357-8](https://doi.org/10.1007/s00330-016-4357-8)（核對依據：全文）
 266. <a id="r266"></a>[Bronchial artery embolization](<https://pubmed.ncbi.nlm.nih.gov/19853230/>). Kalva Tech Vasc Interv Radiol 2009;12:130-8 [doi:10.1053/j.tvir.2009.08.006](https://doi.org/10.1053/j.tvir.2009.08.006)（核對依據：摘要）
-267. <a id="r267"></a>[Radiology: First Year Residents Recommended Readings](<https://guides.himmelfarb.gwu.edu/radiology/residents1>). George Washington University, Himmelfarb Library（核對依據：網頁）
-268. <a id="r268"></a>[General – Recommended Books](<https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/general>). NYU Health Sciences Library（核對依據：網頁）
-269. <a id="r269"></a>[Neuroradiology – Recommended Books](<https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/neuro>). NYU Health Sciences Library（核對依據：網頁）
-270. <a id="r270"></a>[Pediatric – Recommended Books](<https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/pediatric>). NYU Health Sciences Library（核對依據：網頁）
-271. <a id="r271"></a>[Breast Imaging – Recommended Books](<https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/breast>). NYU Health Sciences Library（核對依據：網頁）
-272. <a id="r272"></a>[Cardiac – Recommended Books](<https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/cardiac>). NYU Health Sciences Library（核對依據：網頁）
-273. <a id="r273"></a>[Physics – Recommended Books](<https://hslguides.med.nyu.edu/Radiology/radiologyresidents/books/physics>). NYU Health Sciences Library（核對依據：網頁）
-274. <a id="r274"></a>[Core curriculum online lecture series in musculoskeletal imaging: initial results](<https://pubmed.ncbi.nlm.nih.gov/31278539/>). White et al. Skeletal Radiol 2020;49:125-128 [doi:10.1007/s00256-019-03265-2](https://doi.org/10.1007/s00256-019-03265-2)（核對依據：摘要）

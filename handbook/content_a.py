@@ -3,26 +3,6 @@ CH = []
 def chap(id, name, note, secs): CH.append(dict(id=id, name=name, note=note, secs=secs))
 def T(head, rows, refs, cap=""): return dict(t="table", head=head, rows=rows, refs=refs.split(), cap=cap)
 
-chap("books", "參考書目 Suggested reading", "Compiled from public library guides of George Washington University and NYU; check for newer editions", [
- ("Textbooks by subject", [
-  T(["Subject", "Title (year listed)"], [
-   ["General", "Primer of Diagnostic Imaging, 6th ed. (2019)"],
-   ["Body, GI, GU", "Webb, Fundamentals of Body CT (2019); Newhouse, Genitourinary Radiology, 6th ed. (2017); Boland, Gastrointestinal Imaging: The Requisites, 4th ed. (2013)"],
-   ["MSK", "May, Musculoskeletal Imaging (2021)"],
-   ["Chest", "Goodman, Felson’s Principles of Chest Roentgenology, 5th ed. (2020); Elicker & Webb, Fundamentals of High-Resolution Lung CT, 2nd ed. (2018); Shepard, Thoracic Imaging: The Requisites, 3rd ed. (2018)"],
-   ["Ultrasound", "Hertzberg & Middleton, Ultrasound: The Requisites, 3rd ed. (2015)"],
-   ["IR", "Kaufman & Lee, Vascular and Interventional Radiology: The Requisites, 2nd ed. (2013)"],
-   ["Nuclear medicine", "Mettler & Guiberteau, Essentials of Nuclear Medicine and Molecular Imaging, 7th ed. (2018)"]], "W_gwu"),
-  ("General: Brant and Helms’ Fundamentals of Diagnostic Radiology, 5th ed. (2018); Mandell, Core Radiology (2013).", "W_nyu"),
-  ("Neuroradiology: Dubey et al., Neuroradiology (2023); Barkovich & Raybaud, Pediatric Neuroimaging (2011); Som & Curtin, Head and Neck Imaging (2011).", "W_nyu_ne"),
-  ("Pediatric: Coley, Caffey’s Pediatric Diagnostic Imaging; Donnelly, Fundamentals of Pediatric Imaging (2021); Blumer et al., Pediatric Imaging (2023).", "W_nyu_pe"),
-  ("Breast: Cardeñosa, Breast Imaging Companion, 4th ed. (2017); Shah & Mandava, Breast Imaging (2023); ACR BI-RADS Atlas.", "W_nyu_br"),
-  ("Cardiac: Boxt & Abbara, Cardiac Imaging: The Requisites (2015); Jeudy & Malik, Cardiac Imaging: A Core Review (2021).", "W_nyu_ca"),
-  ("Physics: Huda, Review of Radiologic Physics (2016).", "W_nyu_ph"),
-  ("Free online: 42 open-access core curriculum lectures in MSK imaging, at radiologycorelectures.org/msk.", "31278539"),
- ]),
-])
-
 chap("upd", "近兩年指引更新 Guideline & consensus update", "2024-12-26 to 2026-12-26 · guidelines, consensus statements and society recommendations only", [
  ("Read first: updates that change practice", [
   T(["Topic", "Before", "Now"], [["Acute stroke EVT", "Mainly ASPECTS ≥6", "2026: ASPECTS 3–10 within 0–6 h and 3–5 within 6–24 h are COR 1; medium/distal vessel EVT not recommended"], ["Lung-RADS", "v2022: growth threshold 1.5 mm; PET/CT an option for 4A", "v2026: whole-mm measurement, growth ≥2 mm; PET/CT removed from 4A, diagnostic chest CT removed from 4B"], ["BI-RADS", "5th edition", "v2025: US non-mass lesion and CEM chapter added; MRI focus removed"], ["ICM hypersensitivity", "Routine corticosteroid premedication", "2025: after a mild reaction, switch agent; no routine steroid"], ["ILA", "Incidental finding; high-risk groups excluded", "2025: high-risk groups included; fibrosis ≥5% of total lung volume = ILD"]], "41582814 W_aha W_lr26 W_lr26b W_birads 41078020 40387336", "Details in each chapter"),
