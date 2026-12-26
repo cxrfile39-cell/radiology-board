@@ -3,9 +3,9 @@
 "W_uw_ich":{"t":"MRI appearance of intracranial hemorrhage","s":"University of Washington","u":"https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/1-cns/mri-appearance-of-intracranial-hemorrhage"},
 "W_fl1":{"t":"Fleischner guidelines for pulmonary nodules 2017（整理表）","s":"University of Washington","u":"https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/4-chest/fleischner-guidelines-for-pulmonary-nodules-2017"},
 "W_fl2":{"t":"Fleischner Society 2017 Guidelines（整理表）","s":"North York General Hospital","u":"https://www.nygh.on.ca/wp-content/uploads/2024/03/3133_Fleischner_Society_2017_Guidelines.pdf"},
-"W_lr":{"t":"CT/MRI LI-RADS v2018 Core","s":"American College of Radiology","u":"https://acr.org/-/media/ACR/Files/RADS/LI-RADS/LI-RADS-2018-Core"},
+"W_lr":{"t":"CT/MRI LI-RADS v2018 Core","s":"American College of Radiology","u":"https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/LI-RADS/LI-RADS-CT-MRI-2018-Core.pdf"},
 "W_lr2":{"t":"LI-RADS 綜論（納入與排除條件表）","s":"Thieme，doi 10.1055/s-0043-1774305","u":"https://www.thieme-connect.de/products/ejournals/html/10.1055/s-0043-1774305"},
-"W_cad":{"t":"CAD-RADS 初版與 2.0 版比較表","s":"J Korean Soc Radiol，doi 10.3348/jksr.2025.0122","u":"https://doi.org/10.3348/jksr.2025.0122"},
+"W_cad":{"t":"CAD-RADS 2.0 分級與修飾詞","s":"J Korean Soc Radiol，doi 10.3348/jksr.2025.0122","u":"https://doi.org/10.3348/jksr.2025.0122"},
 "W_ra":{"t":"Bosniak Classification 2019","s":"The Radiology Assistant","u":"https://radiologyassistant.nl/abdomen/kidney/bozniak-2019"},
 "W_om":{"t":"The imaging of osteomyelitis（Lee 2016, Quant Imaging Med Surg 6:184）","s":"PubMed Central","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/"},
 "W_sir":{"t":"Anticoagulation for IR Procedures（依 2019 SIR 共識）","s":"Vanderbilt University Medical Center","u":"https://vimbook.vumc.org/radiology/anticoagulation-ir-procedures"},
@@ -18,5 +18,6 @@
 "W_lr26":{"t":"Lung-RADS v2026：分級表與附註（Table and Notes，2026 年 11 月，全 5 頁已核對）","s":"American College of Radiology","u":"https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS"},
 "W_lr26b":{"t":"ACR Lung-RADS v2026 Change Document（2026 年 11 月，全 8 頁已核對）","s":"American College of Radiology","u":"https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS"},
 "W_birads":{"t":"BI-RADS v2025: What's New","s":"American College of Radiology","u":"https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BIRADS-v2025-Whats-New.pdf"},
-"W_hcm":{"t":"ACC/AHA Reaffirms HCM Guideline With One Addition","s":"American College of Cardiology，2026 年 12 月 14 日","u":"https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/14/17/03/ACC-AHA-Reaffirms-HCM-Guideline-With-One-Addition"}
+"W_hcm":{"t":"ACC/AHA Reaffirms HCM Guideline With One Addition","s":"American College of Cardiology，2026 年 12 月 14 日","u":"https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/14/17/03/ACC-AHA-Reaffirms-HCM-Guideline-With-One-Addition"},
+"W_hcm2":{"t":"Hypertrophic Cardiomyopathy guideline summary（6.3 CMR Imaging）","s":"Guideline Central，AHA/ACC 指引建議摘要","u":"https://www.guidelinecentral.com/guideline/309715/"}
 }

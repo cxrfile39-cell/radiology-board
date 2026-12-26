@@ -172,7 +172,7 @@
   "s": "Hoffman et al. CA Cancer J Clin 2026;76:",
   "doi": "10.3322/caac.70112",
   "pmc": "PMC13756826",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "42681263": {
   "t": "Delphi consensus of specialist radiologists on imaging criteria for gadolinium contrast use and whole-body MRI in prostate cancer",
@@ -200,7 +200,7 @@
   "s": "Vallée et al. Facts Views Vis Obgyn 2026;18:15-35",
   "doi": "10.52054/FVVO.2026.261511",
   "pmc": "PMC13817374",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "41193054": {
   "t": "ACR Appropriateness Criteria® Suspected Osteomyelitis of the Foot in Patients With Diabetes Mellitus: 2025 Update",
@@ -522,7 +522,7 @@
   "s": "Albers et al. N Engl J Med 2018;378:708-718",
   "doi": "10.1056/NEJMoa1713973",
   "pmc": "PMC6590673",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "43034829": {
   "t": "The Scandinavian Neurotrauma Committee 2026 guidelines for initial management of minimal, mild and moderate head injuries in adults: a systematic review, meta-analysis and modified Delphi consensus study",
@@ -536,14 +536,14 @@
   "s": "Weerink et al. Br J Radiol 2023;96:20220304",
   "doi": "10.1259/bjr.20220304",
   "pmc": "PMC10392652",
-  "lv": "摘要與網路摘錄"
+  "lv": "全文"
  },
  "38784090": {
   "t": "Neuro-imaging in intracerebral hemorrhage: updates and knowledge gaps",
   "s": "Penckofer et al. Front Neurosci 2024;18:1408288",
   "doi": "10.3389/fnins.2024.1408288",
   "pmc": "PMC11111865",
-  "lv": "摘要與網路摘錄"
+  "lv": "全文"
  },
  "33902874": {
   "t": "Imaging of Spontaneous Intracerebral Hemorrhage",
@@ -662,7 +662,7 @@
   "s": "MacMahon et al. Radiology 2017;284:228-243",
   "doi": "10.1148/radiol.2017161659",
   "pmc": "",
-  "lv": "摘要與網路摘錄"
+  "lv": "摘要；細節由並列來源核對"
  },
  "33178935": {
   "t": "Management of pulmonary nodules",
@@ -741,18 +741,25 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "39532741": {
+  "t": "[Plaque characterization and individualized risk assessment]",
+  "s": "Brendel et al. Radiologie (Heidelb) 2024;64:946-955",
+  "doi": "10.1007/s00117-024-01385-y",
+  "pmc": "PMC11602846",
+  "lv": "全文"
+ },
+ "38453814": {
+  "t": "Coronary computed tomography angiography for clinical practice",
+  "s": "Yoshida et al. Jpn J Radiol 2024;42:555-580",
+  "doi": "10.1007/s11604-024-01543-1",
+  "pmc": "PMC11139719",
+  "lv": "全文"
+ },
  "36339062": {
   "t": "CAD-RADS™ 2.0 - 2022 Coronary Artery Disease - Reporting and Data System An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the American College of Radiology (ACR) and the North America Society of Cardiovascular Imaging (NASCI)",
   "s": "Cury et al. Radiol Cardiothorac Imaging 2022;4:e220183",
   "doi": "10.1148/ryct.220183",
   "pmc": "PMC9627235",
-  "lv": "摘要與網路摘錄"
- },
- "31734213": {
-  "t": "Prognostic Value of Coronary CTA in Stable Chest Pain: CAD-RADS, CAC, and Cardiovascular Events in PROMISE",
-  "s": "Bittner et al. JACC Cardiovasc Imaging 2020;13:1534-1545",
-  "doi": "10.1016/j.jcmg.2019.09.012",
-  "pmc": "PMC7202954",
   "lv": "摘要與網路摘錄"
  },
  "2407762": {
@@ -768,6 +775,13 @@
   "doi": "10.1259/bjr.20140354",
   "pmc": "PMC4170868",
   "lv": "摘要"
+ },
+ "42225572": {
+  "t": "Modernizing Aortic Dissection Classification in the Era of Endovascular and Hybrid Repair: Implications for Radiology Reporting",
+  "s": "Soon et al. Korean J Radiol 2026;27:518-531",
+  "doi": "10.3348/kjr.2025.1511",
+  "pmc": "PMC13236439",
+  "lv": "全文"
  },
  "27163587": {
   "t": "Emerging Concepts in Intramural Hematoma Imaging",
@@ -858,7 +872,7 @@
   "s": "La Mura et al. J Clin Med 2026;15:",
   "doi": "10.3390/jcm15030949",
   "pmc": "PMC12898374",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "27860551": {
   "t": "Congenital Variants and Anomalies of the Aortic Arch",
@@ -921,7 +935,7 @@
   "s": "Stanley et al. J Am Soc Echocardiogr 2025;38:924-931",
   "doi": "10.1016/j.echo.2025.05.020",
   "pmc": "PMC12354200",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "29690933": {
   "t": "LI-RADS v2017 for liver nodules: how we read and report",
@@ -935,7 +949,7 @@
   "s": "Chernyak et al. Radiology 2018;289:816-830",
   "doi": "10.1148/radiol.2018181494",
   "pmc": "PMC6677371",
-  "lv": "摘要與網路摘錄"
+  "lv": "全文"
  },
  "42045702": {
   "t": "The 2024 LI-RADS treatment response update: practical reporting after non-radiation and radiation locoregional therapies for hepatocellular carcinoma",
@@ -991,7 +1005,7 @@
   "s": "Bonatti et al. Insights Imaging 2017;8:243-253",
   "doi": "10.1007/s13244-017-0544-7",
   "pmc": "PMC5359147",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "29032636": {
   "t": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis (with videos)",
@@ -1012,7 +1026,7 @@
   "s": "Banks et al. Gut 2013;62:102-11",
   "doi": "10.1136/gutjnl-2012-302779",
   "pmc": "",
-  "lv": "摘要"
+  "lv": "摘要；細節由並列來源核對"
  },
  "28744075": {
   "t": "Severity assessment of acute pancreatitis using CT severity index and modified CT severity index: Correlation with clinical outcomes and severity grading as per the Revised Atlanta Classification",
@@ -1026,14 +1040,14 @@
   "s": "Morana et al. Insights Imaging 2021;12:115",
   "doi": "10.1186/s13244-021-01060-z",
   "pmc": "PMC8355307",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "25202326": {
   "t": "The utilization of imaging features in the management of intraductal papillary mucinous neoplasms",
   "s": "Palmucci et al. Gastroenterol Res Pract 2014;2014:765451",
   "doi": "10.1155/2014/765451",
   "pmc": "PMC4151493",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "38182527": {
   "t": "International evidence-based Kyoto guidelines for the management of intraductal papillary mucinous neoplasm of the pancreas",
@@ -1112,26 +1126,19 @@
   "pmc": "PMC7471246",
   "lv": "全文"
  },
- "31210616": {
-  "t": "Bosniak Classification of Cystic Renal Masses, Version 2019: An Update Proposal and Needs Assessment",
-  "s": "Silverman et al. Radiology 2019;292:475-488",
-  "doi": "10.1148/radiol.2019182646",
-  "pmc": "PMC6677285",
-  "lv": "摘要與網路摘錄"
- },
- "33861647": {
-  "t": "Bosniak Classification of Cystic Renal Masses, Version 2019: A Pictorial Guide to Clinical Use",
-  "s": "Schieda et al. Radiographics 2021;41:814-828",
-  "doi": "10.1148/rg.2021200160",
-  "pmc": "",
-  "lv": "摘要與網路摘錄"
- },
  "36330503": {
   "t": "Diagnostic performance of the Bosniak classification, version 2019 for cystic renal masses: A systematic review and meta-analysis",
   "s": "Zhang et al. Front Oncol 2022;12:931592",
   "doi": "10.3389/fonc.2022.931592",
   "pmc": "PMC9623069",
   "lv": "全文"
+ },
+ "31210616": {
+  "t": "Bosniak Classification of Cystic Renal Masses, Version 2019: An Update Proposal and Needs Assessment",
+  "s": "Silverman et al. Radiology 2019;292:475-488",
+  "doi": "10.1148/radiol.2019182646",
+  "pmc": "PMC6677285",
+  "lv": "摘要；細節由並列來源核對"
  },
  "26185343": {
   "t": "Renal cell carcinoma: histological classification and correlation with imaging findings",
@@ -1145,7 +1152,7 @@
   "s": "Szmigielski et al. Pol J Radiol 2013;78:27-35",
   "doi": "10.12659/PJR.889780",
   "pmc": "PMC3908505",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "31402153": {
   "t": "Imaging in Suspected Renal Colic: Systematic Review of the Literature and Multispecialty Consensus",
@@ -1523,7 +1530,7 @@
   "s": "Samim et al. J Pers Med 2021;11:",
   "doi": "10.3390/jpm11040270",
   "pmc": "PMC8066332",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "29427028": {
   "t": "2017 PRETEXT: radiologic staging system for primary hepatic malignancies of childhood revised for the Paediatric Hepatic International Tumour Trial (PHITT)",
@@ -1579,7 +1586,7 @@
   "s": "Tsunoda et al. Korean J Radiol 2024;25:134-145",
   "doi": "10.3348/kjr.2023.0769",
   "pmc": "PMC10831301",
-  "lv": "摘要"
+  "lv": "全文"
  },
  "43137774": {
   "t": "Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)",
@@ -1635,7 +1642,7 @@
   "s": "Tessler et al. J Am Coll Radiol 2017;14:587-595",
   "doi": "10.1016/j.jacr.2017.01.046",
   "pmc": "",
-  "lv": "摘要"
+  "lv": "摘要；細節由並列來源核對"
  },
  "14500855": {
   "t": "Carotid artery stenosis: gray-scale and Doppler US diagnosis--Society of Radiologists in Ultrasound Consensus Conference",

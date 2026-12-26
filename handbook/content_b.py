@@ -3,7 +3,7 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
  ("HCC and LI-RADS", [
   ("Applies to high-risk patients (cirrhosis, chronic liver disease). Not for cirrhosis from vascular disorders: Budd-Chiari, chronic portal vein occlusion, cardiac congestion, hereditary hemorrhagic telangiectasia.", "29690933 W_lr2 | 29690933 W_lr2"),
   ("Major features: nonrim APHE, nonperipheral washout, enhancing capsule, size, threshold growth.", "W_lr 29690933"),
-  T(["Size, with nonrim APHE", "LR-5 if"], [["10–19 mm", "Nonperipheral washout or threshold growth (capsule only = LR-4)"], ["≥20 mm", "At least one of washout, capsule, threshold growth"]], "W_lr 30251931"),
+  T(["Size, with nonrim APHE", "LR-5 if"], [["10–19 mm", "Nonperipheral washout or threshold growth (capsule only = LR-4)"], ["≥20 mm", "At least one of washout, capsule, threshold growth"]], "W_lr"),
   ("v2018 threshold growth has one definition: ≥50% size increase in ≤6 months; anything else is subthreshold growth.", "W_lr 30251931"),
   ("v2018 dropped the need for visibility on antecedent US and removed the -us and -g labels.", "W_lr 30251931"),
   ("LR-M: malignant, not HCC specific; targetoid (rim APHE, peripheral washout, delayed central enhancement).", "29690933"),
@@ -54,7 +54,7 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
   ("Acute mesenteric ischemia: MDCT first (sensitivity 93%, specificity 96%); arterial, venous, nonocclusive or mixed.", "33914188"),
   ("Wall changes: venous type shows more thickening and target sign; paper-thin wall and pneumatosis suggest transmural necrosis.", "33914188"),
   ("Colonic volvulus: MDCT with multiplanar and 3D reconstruction defines site, mechanism and severity.", "20965909"),
-  ("SAR 2025 consensus redefines small bowel Crohn stricture: older definitions miss strictures without upstream dilatation or those impassable at endoscopy.", "40662968"),
+  ("SAR 2025 consensus: small bowel Crohn stricture now uses a dilation threshold of 2.5 cm (was 3.0 cm). Failed endoscopic passage also counts, even without upstream dilation on CT/MR enterography.", "40662968 | 40662968"),
   ("CT/MR enterography: use consensus terms for mural inflammation, penetrating disease and mesenteric findings.", "31951512"),
   ("C-RADS 2023: new C2b (masslike diverticular stricture, likely benign); E1 and E2 merged.", "38289209"),
  ]),
@@ -71,8 +71,8 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
   T(["Bosniak 2019", "Key features", "Management"], [
    ["I", "Thin wall ≤2 mm, homogeneous simple fluid (−9 to 20 HU), no septa or calcification", "No follow-up"], ["II", "Thin wall; 1–3 thin septa; or homogeneous ≥70 HU, etc.", "No follow-up"],
    ["IIF", "Wall or septa 3 mm, or ≥4 thin enhancing septa", "Imaging follow-up"], ["III", "Wall or septa ≥4 mm, or irregular ≤3 mm obtuse convex protrusion", "Usually favors resection"],
-   ["IV", "Enhancing nodule: ≥4 mm with obtuse margins, or any size with acute margins", "Regard as malignant"]], "31210616 33861647 36330503 W_ra"),
-  ("Malignancy: about half of Bosniak III, about 90% of IV; active surveillance is an option for some small lesions.", "36330503 33861647"),
+   ["IV", "Enhancing nodule: ≥4 mm with obtuse margins, or any size with acute margins", "Regard as malignant"]], "W_ra 36330503 31210616"),
+  ("Malignancy: about half of Bosniak III, about 90% of IV; active surveillance is an option for some small lesions.", "36330503"),
   T(["RCC subtype", "Share", "Imaging", "Syndrome"], [["Clear cell", "Most common", "Hypervascular; may contain microscopic fat", "von Hippel-Lindau, tuberous sclerosis"], ["Papillary", "~10%", "Hypovascular, T2 dark", "Hereditary papillary RCC"], ["Chromophobe", "~5%", "Hypovascular, intermediate T2", "Birt-Hogg-Dubé"]], "26185343"),
   ("Renal trauma: AAST grading, mainly by CT; interventional radiology can treat some vascular injuries.", "24505221"),
   ("Suspected renal colic: experts agreed no initial CT for a 35-year-old with known stones, typical symptoms and pain relief.", "31402153"),

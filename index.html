@@ -108,6 +108,8 @@ footer{color:var(--dim);font-size:11.5px;padding:0 18px 30px;max-width:900px}
 .tools{display:inline-flex;gap:6px;flex-wrap:wrap}
 .tbtn{background:none;border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:3px 9px;font:12px "IBM Plex Mono",monospace;cursor:pointer}
 .tbtn:hover{border-color:var(--acc)}
+.tbtn.hb{background:var(--acc);border-color:var(--acc);color:var(--panel,#fff);font-size:14px;font-weight:600;padding:5px 13px;text-decoration:none}
+.tbtn.hb:hover{filter:brightness(1.08)}
 .tbtn.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent)}
 .onlyhi{display:inline-flex;align-items:center;gap:3px;margin-left:6px;cursor:pointer}
 .onlyhi input{accent-color:var(--acc);margin:0}
@@ -257,7 +259,7 @@ header:not(.open) #chips{display:none}
     <span>範圍 <select id="wk"></select></span>
     <span class="colsw">欄數 <span class="seg" id="cols"></span></span>
     <span>標示 IF≥ <span class="seg" id="hiif"></span> <label class="onlyhi"><input type="checkbox" id="onlyHi">只看標示</label></span>
-    <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><a class="tbtn" href="handbook/" style="text-decoration:none">📖 重點筆記</a><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
+    <span class="tools"><a class="tbtn hb" href="handbook/">📖 重點筆記</a><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
     <span class="custom"><input id="kw" placeholder="自訂主題，如 photon-counting CT"><button id="add">+ 面板</button></span>
   </div>
 </header>

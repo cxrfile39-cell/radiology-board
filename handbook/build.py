@@ -53,11 +53,14 @@ def chips(refs):
     return '<span class="rf">' + "".join(f'<button type="button" class="c" data-r="{num[r]}" aria-label="來源 {num[r]}">{num[r]}</button>' for r in refs) + "</span>"
 nav, body = [], []
 for c in CH:
-    nav.append(f'<a href="#{c["id"]}"><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></a>')
+    subs = "".join(f'<a href="#{c["id"]}-s{k}">{e(x[0])}</a>' for k, x in enumerate(c["secs"], 1))
+    nav.append(f'<details data-c="{c["id"]}"><summary><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></summary>{subs}</details>')
+    sn = 0
     b = [f'<section class="ch" id="{c["id"]}"><header><h2>{e(c["name"])}</h2>' + (f'<div class="ex tx">{e(c["note"])}</div>' if c["note"] else "") + "</header>"]
     k = 0
     for title, items in c["secs"]:
-        b.append(f'<div class="sec"><h3>{e(title)}</h3><ul>')
+        sn += 1
+        b.append(f'<div class="sec" id="{c["id"]}-s{sn}"><h3>{e(title)}</h3><ul>')
         for i in items:
             k += 1; key = f'{c["id"]}-{k}'
             if isinstance(i, dict):
@@ -67,7 +70,7 @@ for c in CH:
                 cls = "it tb"
             else:
                 inner = "<p>" + " ".join(e(t) + chips(rs) for t, rs in pairs(i)) + "</p>"; cls = "it"
-            b.append(f'<li class="{cls}" id="{key}"><label class="ck"><input type="checkbox" data-k="{key}" aria-label="標記為已熟悉"></label><div class="tx">{inner}</div></li>')
+            b.append(f'<li class="{cls}" id="{key}"><label class="ck"><input type="checkbox" data-k="{key}" aria-label="標記為已熟悉" title="讀熟了就打勾"></label><div class="tx">{inner}</div></li>')
         b.append("</ul></div>")
     b.append("</section>"); body.append("".join(b))
 rl = []

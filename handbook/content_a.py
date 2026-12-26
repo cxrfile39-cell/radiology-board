@@ -42,7 +42,7 @@ chap("upd", "近兩年指引更新 Guideline & consensus update", "2024-12-26 to
   ("GBCA in prostate MRI (UK Delphi 2026): supported for PI-RADS 3 and for PI-QUAL ≤3; avoidable at PI-QUAL 4–5. Only 11 radiologists completed round 3.", "42681263"),
   ("Penetrating urinary tract trauma (ACR AC 2026): upper tract — CT urography; lower tract — retrograde urethrography and CT cystography.", "41863524"),
   ("Endometrial cancer (ACR AC 2026): pelvic MRI for local extent; no routine imaging surveillance in asymptomatic low- or intermediate-risk patients.", "42955038"),
-  ("Adenomyosis (GynFoch 2026): transvaginal US with MUSA features and MRI are the main tools.", "43102288"),
+  ("Adenomyosis (GynFoch 2025 consensus): transvaginal US with MUSA features and MRI are the main tools.", "43102288"),
   ("Diabetic foot, suspected osteomyelitis (ACR AC 2025): radiographs first; MRI if negative, indeterminate or for surgical planning.", "41193054"),
   ("Malignant spinal cord compression (Spanish consensus 2025): covers indications and time intervals; recommends compression and instability scales plus structured reports.", "40412852"),
  ]),
@@ -332,15 +332,15 @@ chap("ch", "胸腔影像 Chest", "", [
 
 chap("cv", "心臟血管影像 Cardiovascular", "", [
  ("Coronary CT", [
-  T(["CAD-RADS", "Stenosis"], [["0", "No plaque or stenosis"], ["1", "1–24%"], ["2", "25–49%"], ["3", "50–69%"], ["4A", "70–99%"], ["4B", "Left main ≥50% or three-vessel ≥70%"], ["5", "Total occlusion"]], "36339062 31734213"),
-  ("CAD-RADS 2.0 adds plaque burden P1–P4 and modifiers I (ischemia) and E (exception); V (vulnerable plaque) becomes HRP (high-risk plaque).", "36339062 W_cad"),
-  ("HRP: low-attenuation plaque (<30 HU) together with positive remodeling.", "36339062"),
+  T(["CAD-RADS", "Stenosis"], [["0", "No plaque or stenosis"], ["1", "1–24%"], ["2", "25–49%"], ["3", "50–69%"], ["4A", "70–99%"], ["4B", "Left main ≥50% or three-vessel ≥70%"], ["5", "Total occlusion"]], "39532741 38453814"),
+  ("CAD-RADS 2.0 adds plaque burden P1–P4. Modifiers: N (non-diagnostic), S (stent), G (graft), HRP (high-risk plaque), I (ischemia), E (exception).", "36339062 | 38453814 W_cad"),
+  ("HRP: at least two of positive remodeling, low-attenuation plaque (<30 HU), napkin-ring sign and spotty calcification.", "38453814 39532741 W_cad"),
   ("Grade the patient by the most severe stenosis.", "36339062"),
   ("Agatston score: number and area of lesions and peak CT number.", "2407762"),
  ]),
  ("Acute aortic syndrome", [
   ("Aortic dissection, intramural hematoma and penetrating atherosclerotic ulcer; MDCT sensitivity and specificity approach 100%.", "25083552"),
-  ("Stanford A involves the ascending aorta; B does not and usually starts distal to the left subclavian artery.", "27163587"),
+  ("Stanford A involves the ascending aorta; B is limited to the descending aorta. Arch involvement sparing the ascending aorta is now termed non-A non-B.", "42225572 | 42225572"),
   ("Intramural hematoma: crescentic hyperattenuating wall thickening, best seen on unenhanced CT — so scan unenhanced first.", "27163587"),
   ("Intramural hematoma may resorb, or progress to aneurysm, dissection or rupture.", "27163587"),
   ("Beak sign and cobweb sign identify the false lumen on MDCT.", "24976936"),
@@ -353,7 +353,7 @@ chap("cv", "心臟血管影像 Cardiovascular", "", [
   ("Myocarditis (2018 Lake Louise): at least one T2-based criterion (edema) plus at least one T1-based criterion (T1, ECV or LGE).", "30545455"),
   ("Dilated cardiomyopathy: about 60–90% have no LGE; mid-wall LGE (10–35%) is an adverse prognostic sign.", "38016680"),
   ("Hypertrophic cardiomyopathy: adult LV wall ≥15 mm not explained by loading; LGE is often patchy or at RV insertion points, not in a coronary distribution.", "30350182"),
-  ("The 2026 AHA/ACC HCM guideline reaffirms the 2024 version, adding only the newly approved cardiac myosin inhibitors. CMR when echocardiography is inconclusive.", "43186068 W_hcm | 43186068"),
+  ("The 2026 AHA/ACC HCM guideline reaffirms the 2024 version, adding only the newly approved cardiac myosin inhibitors. CMR is indicated in suspected HCM when echocardiography is inconclusive.", "W_hcm 43186068 | W_hcm2"),
   ("Cardiac sarcoid FDG PET: prolonged fasting and a high-fat, low-carbohydrate diet suppress normal myocardial uptake.", "40873372"),
  ]),
  ("Congenital heart disease: approach and radiographic signs", [

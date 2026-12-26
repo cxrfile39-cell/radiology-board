@@ -1,6 +1,6 @@
 # 放射影像重點筆記
 
-更新：2026-12-26　內容 460 條、來源 268 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
+更新：2026-12-26　內容 460 條、來源 270 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -81,7 +81,7 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 - GBCA in prostate MRI (UK Delphi 2026): supported for PI-RADS 3 and for PI-QUAL ≤3; avoidable at PI-QUAL 4–5. [[32]](#r32) Only 11 radiologists completed round 3. [[32]](#r32)
 - Penetrating urinary tract trauma (ACR AC 2026): upper tract — CT urography; lower tract — retrograde urethrography and CT cystography. [[33]](#r33)
 - Endometrial cancer (ACR AC 2026): pelvic MRI for local extent; no routine imaging surveillance in asymptomatic low- or intermediate-risk patients. [[34]](#r34)
-- Adenomyosis (GynFoch 2026): transvaginal US with MUSA features and MRI are the main tools. [[35]](#r35)
+- Adenomyosis (GynFoch 2025 consensus): transvaginal US with MUSA features and MRI are the main tools. [[35]](#r35)
 - Diabetic foot, suspected osteomyelitis (ACR AC 2025): radiographs first; MRI if negative, indeterminate or for surgical planning. [[36]](#r36)
 - Malignant spinal cord compression (Spanish consensus 2025): covers indications and time intervals; recommends compression and instability scales plus structured reports. [[37]](#r37)
 
@@ -569,18 +569,18 @@ Thin-walled (&lt;2 mm) unilocular cysts are benign and not classified; air withi
 
 [[119]](#r119)[[120]](#r120)
 
-- CAD-RADS 2.0 adds plaque burden P1–P4 and modifiers I (ischemia) and E (exception); V (vulnerable plaque) becomes HRP (high-risk plaque). [[119]](#r119)[[121]](#r121)
-- HRP: low-attenuation plaque (&lt;30 HU) together with positive remodeling. [[119]](#r119)
-- Grade the patient by the most severe stenosis. [[119]](#r119)
-- Agatston score: number and area of lesions and peak CT number. [[122]](#r122)
+- CAD-RADS 2.0 adds plaque burden P1–P4. [[121]](#r121) Modifiers: N (non-diagnostic), S (stent), G (graft), HRP (high-risk plaque), I (ischemia), E (exception). [[120]](#r120)[[122]](#r122)
+- HRP: at least two of positive remodeling, low-attenuation plaque (&lt;30 HU), napkin-ring sign and spotty calcification. [[120]](#r120)[[119]](#r119)[[122]](#r122)
+- Grade the patient by the most severe stenosis. [[121]](#r121)
+- Agatston score: number and area of lesions and peak CT number. [[123]](#r123)
 
 ### Acute aortic syndrome
 
-- Aortic dissection, intramural hematoma and penetrating atherosclerotic ulcer; MDCT sensitivity and specificity approach 100%. [[123]](#r123)
-- Stanford A involves the ascending aorta; B does not and usually starts distal to the left subclavian artery. [[124]](#r124)
-- Intramural hematoma: crescentic hyperattenuating wall thickening, best seen on unenhanced CT — so scan unenhanced first. [[124]](#r124)
-- Intramural hematoma may resorb, or progress to aneurysm, dissection or rupture. [[124]](#r124)
-- Beak sign and cobweb sign identify the false lumen on MDCT. [[125]](#r125)
+- Aortic dissection, intramural hematoma and penetrating atherosclerotic ulcer; MDCT sensitivity and specificity approach 100%. [[124]](#r124)
+- Stanford A involves the ascending aorta; B is limited to the descending aorta. [[125]](#r125) Arch involvement sparing the ascending aorta is now termed non-A non-B. [[125]](#r125)
+- Intramural hematoma: crescentic hyperattenuating wall thickening, best seen on unenhanced CT — so scan unenhanced first. [[126]](#r126)
+- Intramural hematoma may resorb, or progress to aneurysm, dissection or rupture. [[126]](#r126)
+- Beak sign and cobweb sign identify the false lumen on MDCT. [[127]](#r127)
 
 ### Endoleak
 
@@ -593,22 +593,22 @@ Thin-walled (&lt;2 mm) unilocular cysts are benign and not classified; air withi
 | IV | Graft porosity, usually seen on the completion angiogram |  |
 | V | Endotension; diagnosis of exclusion |  |
 
-[[126]](#r126)
+[[128]](#r128)
 
 
 ### Cardiac MRI
 
-- Ischemic LGE starts subendocardially in a coronary distribution; mid-wall or subepicardial LGE suggests a nonischemic cause. [[127]](#r127)
-- Myocarditis (2018 Lake Louise): at least one T2-based criterion (edema) plus at least one T1-based criterion (T1, ECV or LGE). [[128]](#r128)
-- Dilated cardiomyopathy: about 60–90% have no LGE; mid-wall LGE (10–35%) is an adverse prognostic sign. [[129]](#r129)
-- Hypertrophic cardiomyopathy: adult LV wall ≥15 mm not explained by loading; LGE is often patchy or at RV insertion points, not in a coronary distribution. [[130]](#r130)
-- The 2026 AHA/ACC HCM guideline reaffirms the 2024 version, adding only the newly approved cardiac myosin inhibitors. [[131]](#r131)[[132]](#r132) CMR when echocardiography is inconclusive. [[131]](#r131)
-- Cardiac sarcoid FDG PET: prolonged fasting and a high-fat, low-carbohydrate diet suppress normal myocardial uptake. [[127]](#r127)
+- Ischemic LGE starts subendocardially in a coronary distribution; mid-wall or subepicardial LGE suggests a nonischemic cause. [[129]](#r129)
+- Myocarditis (2018 Lake Louise): at least one T2-based criterion (edema) plus at least one T1-based criterion (T1, ECV or LGE). [[130]](#r130)
+- Dilated cardiomyopathy: about 60–90% have no LGE; mid-wall LGE (10–35%) is an adverse prognostic sign. [[131]](#r131)
+- Hypertrophic cardiomyopathy: adult LV wall ≥15 mm not explained by loading; LGE is often patchy or at RV insertion points, not in a coronary distribution. [[132]](#r132)
+- The 2026 AHA/ACC HCM guideline reaffirms the 2024 version, adding only the newly approved cardiac myosin inhibitors. [[133]](#r133)[[134]](#r134) CMR is indicated in suspected HCM when echocardiography is inconclusive. [[135]](#r135)
+- Cardiac sarcoid FDG PET: prolonged fasting and a high-fat, low-carbohydrate diet suppress normal myocardial uptake. [[129]](#r129)
 
 ### Congenital heart disease: approach and radiographic signs
 
-- Segmental approach: visceroatrial situs, then ventricular loop, then great vessels; next atrioventricular and ventriculoarterial connections, then associated abnormalities. [[133]](#r133)
-- Van Praagh notation: situs, ventricular loop, great vessels. [[134]](#r134) Normal = {S, D, S}. [[134]](#r134)
+- Segmental approach: visceroatrial situs, then ventricular loop, then great vessels; next atrioventricular and ventriculoarterial connections, then associated abnormalities. [[136]](#r136)
+- Van Praagh notation: situs, ventricular loop, great vessels. [[137]](#r137) Normal = {S, D, S}. [[137]](#r137)
 
 | Classic sign | Diagnosis |
 |---|---|
@@ -620,16 +620,16 @@ Thin-walled (&lt;2 mm) unilocular cysts are benign and not classified; air withi
 | Boot-shaped heart | Tetralogy of Fallot |
 | Box-shaped heart | Ebstein anomaly |
 
-[[135]](#r135)
+[[138]](#r138)
 
-- Increased pulmonary vascularity suggests a left-to-right shunt. [[136]](#r136) Ebstein anomaly: right atrial enlargement, globular heart, decreased pulmonary vascularity. [[136]](#r136)
-- Ostium secundum = 75% of ASDs; radiograph may show right atrial enlargement, prominent pulmonary artery segment and increased pulmonary vascularity. [[136]](#r136)
-- Aortic coarctation: at the isthmus in 95%; notching of the undersides of ribs 3–9 from enlarged intercostal collaterals; associated with bicuspid aortic valve. [[137]](#r137)[[136]](#r136)
-- Vascular rings such as double aortic arch compress the trachea. [[138]](#r138) Right arch with mirror-image branching is strongly associated with CHD; type B interrupted arch with 22q11.2 microdeletion. [[138]](#r138)
+- Increased pulmonary vascularity suggests a left-to-right shunt. [[139]](#r139) Ebstein anomaly: right atrial enlargement, globular heart, decreased pulmonary vascularity. [[139]](#r139)
+- Ostium secundum = 75% of ASDs; radiograph may show right atrial enlargement, prominent pulmonary artery segment and increased pulmonary vascularity. [[139]](#r139)
+- Aortic coarctation: at the isthmus in 95%; notching of the undersides of ribs 3–9 from enlarged intercostal collaterals; associated with bicuspid aortic valve. [[140]](#r140)[[139]](#r139)
+- Vascular rings such as double aortic arch compress the trachea. [[141]](#r141) Right arch with mirror-image branching is strongly associated with CHD; type B interrupted arch with 22q11.2 microdeletion. [[141]](#r141)
 
 ### Congenital heart disease: key lesions and follow-up
 
-- Tetralogy of Fallot: subpulmonary infundibular stenosis, VSD, overriding aorta, right ventricular hypertrophy. [[136]](#r136)
+- Tetralogy of Fallot: subpulmonary infundibular stenosis, VSD, overriding aorta, right ventricular hypertrophy. [[139]](#r139)
 
 | TGA | D-TGA | Congenitally corrected (L-TGA) |
 |---|---|---|
@@ -638,14 +638,14 @@ Thin-walled (&lt;2 mm) unilocular cysts are benign and not classified; air withi
 | Presentation | Neonatal | May be as late as adulthood |
 | Surgery | Arterial switch, atrial switch, Rastelli, Nikaidoh | Associated lesions, or double switch |
 
-[[139]](#r139)
+[[142]](#r142)
 
-- Major conotruncal anomalies: tetralogy of Fallot, TGA, double-outlet right ventricle, truncus arteriosus, interrupted aortic arch. [[140]](#r140)[[141]](#r141)
-- After arterial switch: supravalvular or branch PA stenosis, neoaortic root dilatation, coronary stenosis. [[139]](#r139)[[142]](#r142) After atrial switch: baffle stenosis or leak, systemic ventricular dysfunction. [[139]](#r139)
-- Repaired TOF: follow pulmonary regurgitation and the RV with CMR. [[142]](#r142)[[143]](#r143) Valve replacement criteria in asymptomatic patients: at least moderate regurgitation plus factors such as RVEDVi ≥160 or RVESVi ≥80 mL/m², or RV/LV volume ratio ≥2. [[142]](#r142)
-- Single-ventricle palliation: Glenn is stage 2, Fontan stage 3. [[144]](#r144) Fontan complications: thrombus, stenosis, collaterals, protein-losing enteropathy, plastic bronchitis, hepatic congestion and cirrhosis. [[144]](#r144)
-- Echocardiography first; MRI for function and flow; CT for vessels, coronaries and stents, or when MRI is not possible. [[144]](#r144)[[145]](#r145)
-- TAPVC: initial echocardiogram misassigned the subtype in 9%, more often with prematurity, weight &lt;3 kg or mixed type; CT or MR adds value. [[146]](#r146)
+- Major conotruncal anomalies: tetralogy of Fallot, TGA, double-outlet right ventricle, truncus arteriosus, interrupted aortic arch. [[143]](#r143)[[144]](#r144)
+- After arterial switch: supravalvular or branch PA stenosis, neoaortic root dilatation, coronary stenosis. [[142]](#r142)[[145]](#r145) After atrial switch: baffle stenosis or leak, systemic ventricular dysfunction. [[142]](#r142)
+- Repaired TOF: follow pulmonary regurgitation and the RV with CMR. [[145]](#r145)[[146]](#r146) Valve replacement criteria in asymptomatic patients: at least moderate regurgitation plus factors such as RVEDVi ≥160 or RVESVi ≥80 mL/m², or RV/LV volume ratio ≥2. [[145]](#r145)
+- Single-ventricle palliation: Glenn is stage 2, Fontan stage 3. [[147]](#r147) Fontan complications: thrombus, stenosis, collaterals, protein-losing enteropathy, plastic bronchitis, hepatic congestion and cirrhosis. [[147]](#r147)
+- Echocardiography first; MRI for function and flow; CT for vessels, coronaries and stents, or when MRI is not possible. [[147]](#r147)[[148]](#r148)
+- TAPVC: initial echocardiogram misassigned the subtype in 9%, more often with prematurity, weight &lt;3 kg or mixed type; CT or MR adds value. [[149]](#r149)
 
 <a id="gi"></a>
 
@@ -653,38 +653,38 @@ Thin-walled (&lt;2 mm) unilocular cysts are benign and not classified; air withi
 
 ### HCC and LI-RADS
 
-- Applies to high-risk patients (cirrhosis, chronic liver disease). [[147]](#r147)[[148]](#r148) Not for cirrhosis from vascular disorders: Budd-Chiari, chronic portal vein occlusion, cardiac congestion, hereditary hemorrhagic telangiectasia. [[147]](#r147)[[148]](#r148)
-- Major features: nonrim APHE, nonperipheral washout, enhancing capsule, size, threshold growth. [[149]](#r149)[[147]](#r147)
+- Applies to high-risk patients (cirrhosis, chronic liver disease). [[150]](#r150)[[151]](#r151) Not for cirrhosis from vascular disorders: Budd-Chiari, chronic portal vein occlusion, cardiac congestion, hereditary hemorrhagic telangiectasia. [[150]](#r150)[[151]](#r151)
+- Major features: nonrim APHE, nonperipheral washout, enhancing capsule, size, threshold growth. [[152]](#r152)[[150]](#r150)
 
 | Size, with nonrim APHE | LR-5 if |
 |---|---|
 | 10–19 mm | Nonperipheral washout or threshold growth (capsule only = LR-4) |
 | ≥20 mm | At least one of washout, capsule, threshold growth |
 
-[[149]](#r149)[[150]](#r150)
+[[152]](#r152)
 
-- v2018 threshold growth has one definition: ≥50% size increase in ≤6 months; anything else is subthreshold growth. [[149]](#r149)[[150]](#r150)
-- v2018 dropped the need for visibility on antecedent US and removed the -us and -g labels. [[149]](#r149)[[150]](#r150)
-- LR-M: malignant, not HCC specific; targetoid (rim APHE, peripheral washout, delayed central enhancement). [[147]](#r147)
-- LR-TIV: definite enhancing soft tissue in vein, with or without a visible parenchymal mass. [[147]](#r147)
-- Ancillary features can upgrade or downgrade, but never up to LR-5. [[147]](#r147)
-- Treatment response v2024: separate nonradiation and radiation algorithms; viability simplified to masslike enhancement in any phase. [[151]](#r151)
+- v2018 threshold growth has one definition: ≥50% size increase in ≤6 months; anything else is subthreshold growth. [[152]](#r152)[[153]](#r153)
+- v2018 dropped the need for visibility on antecedent US and removed the -us and -g labels. [[152]](#r152)[[153]](#r153)
+- LR-M: malignant, not HCC specific; targetoid (rim APHE, peripheral washout, delayed central enhancement). [[150]](#r150)
+- LR-TIV: definite enhancing soft tissue in vein, with or without a visible parenchymal mass. [[150]](#r150)
+- Ancillary features can upgrade or downgrade, but never up to LR-5. [[150]](#r150)
+- Treatment response v2024: separate nonradiation and radiation algorithms; viability simplified to masslike enhancement in any phase. [[154]](#r154)
 
 ### Benign and other liver lesions
 
-- FNH and FNH-like lesions are the commonest cause of hepatobiliary-phase hyperintensity in noncirrhotic liver; about 9–14% of well-differentiated HCC also take up the agent. [[152]](#r152)
-- Hepatobiliary-phase enhancement depends on gadoxetate uptake by OATP1B3 on hepatocytes. [[152]](#r152)
-- Hepatic adenoma subtypes: HNF1α-mutated, β-catenin-mutated, inflammatory, unclassified; MRI helps subtype and separate from FNH. [[153]](#r153)
-- Cholangiocarcinoma: capsular retraction, adjacent parenchymal atrophy, peripheral (targetoid) arterial enhancement. [[154]](#r154)
-- Unenhanced CT: normal liver 50–65 HU, 8–10 HU above spleen; sensitivity only about 50% for ≥5% steatosis. [[155]](#r155)
-- US for steatosis is nonspecific: hepatitis, iron and fibrosis also alter attenuation. [[155]](#r155)
+- FNH and FNH-like lesions are the commonest cause of hepatobiliary-phase hyperintensity in noncirrhotic liver; about 9–14% of well-differentiated HCC also take up the agent. [[155]](#r155)
+- Hepatobiliary-phase enhancement depends on gadoxetate uptake by OATP1B3 on hepatocytes. [[155]](#r155)
+- Hepatic adenoma subtypes: HNF1α-mutated, β-catenin-mutated, inflammatory, unclassified; MRI helps subtype and separate from FNH. [[156]](#r156)
+- Cholangiocarcinoma: capsular retraction, adjacent parenchymal atrophy, peripheral (targetoid) arterial enhancement. [[157]](#r157)
+- Unenhanced CT: normal liver 50–65 HU, 8–10 HU above spleen; sensitivity only about 50% for ≥5% steatosis. [[158]](#r158)
+- US for steatosis is nonspecific: hepatitis, iron and fibrosis also alter attenuation. [[158]](#r158)
 
 ### Gallbladder
 
-- Most polyps &lt;10 mm are cholesterol polyps with no malignant potential. [[156]](#r156)
-- Cohort gallbladder cancer rate per 100,000 person-years: 1.3 for polyps &lt;6 mm, 128.2 for ≥10 mm. [[157]](#r157)
-- Adenomyomatosis: wall thickening with small cysts (Rokitansky-Aschoff sinuses); US first, with a high-frequency probe. [[158]](#r158)
-- Acute cholecystitis: TG13 diagnostic and severity criteria were kept as TG18; severity relates to 30-day mortality, length of stay and conversion to open surgery. [[159]](#r159)
+- Most polyps &lt;10 mm are cholesterol polyps with no malignant potential. [[159]](#r159)
+- Cohort gallbladder cancer rate per 100,000 person-years: 1.3 for polyps &lt;6 mm, 128.2 for ≥10 mm. [[160]](#r160)
+- Adenomyomatosis: wall thickening with small cysts (Rokitansky-Aschoff sinuses); US first, with a high-frequency probe. [[161]](#r161)
+- Acute cholecystitis: TG13 diagnostic and severity criteria were kept as TG18; severity relates to 30-day mortality, length of stay and conversion to open surgery. [[162]](#r162)
 
 ### Pancreas
 
@@ -694,20 +694,20 @@ Thin-walled (&lt;2 mm) unilocular cysts are benign and not classified; air withi
 | Interstitial edematous | Acute peripancreatic fluid collection (APFC) | Pseudocyst |
 | Necrotizing | Acute necrotic collection (ANC) | Walled-off necrosis (WON) |
 
-[[160]](#r160)[[161]](#r161)
+[[163]](#r163)[[164]](#r164)
 
-- Very early CT underestimates necrosis; clearer after about 72 h and better defined at about 1 week. [[160]](#r160)
-- Infection mostly affects ANC and WON; gas in a collection means infection or a communication with bowel. [[160]](#r160)
-- CTSI: mild 0–3, moderate 4–6, severe 7–10. [[162]](#r162) Modified CTSI: 0–2, 4–6, 8–10. [[162]](#r162)
-- Pancreatic cyst: first look for communication with the main duct, then morphology, with age, sex and history of pancreatitis. [[163]](#r163)
-- IPMN features linked to malignancy: marked main duct dilatation (>1 cm), large cyst, mural nodule. [[164]](#r164)
-- Kyoto 2024 guidelines include EUS and cytology in high-risk assessment; small branch-duct IPMN stable for 5 years may stop or continue surveillance. [[165]](#r165)
-- Report pancreatic cancer staging with a standardized template and consensus terms. [[166]](#r166)
+- Very early CT underestimates necrosis; clearer after about 72 h and better defined at about 1 week. [[163]](#r163)
+- Infection mostly affects ANC and WON; gas in a collection means infection or a communication with bowel. [[163]](#r163)
+- CTSI: mild 0–3, moderate 4–6, severe 7–10. [[165]](#r165) Modified CTSI: 0–2, 4–6, 8–10. [[165]](#r165)
+- Pancreatic cyst: first look for communication with the main duct, then morphology, with age, sex and history of pancreatitis. [[166]](#r166)
+- IPMN features linked to malignancy: marked main duct dilatation (>1 cm), large cyst, mural nodule. [[167]](#r167)
+- Kyoto 2024 guidelines include EUS and cytology in high-risk assessment; small branch-duct IPMN stable for 5 years may stop or continue surveillance. [[168]](#r168)
+- Report pancreatic cancer staging with a standardized template and consensus terms. [[169]](#r169)
 
 ### Pancreatic cancer resectability
 
-- Dual-phase CT: pancreatic phase (40–50 s) for tumor and arteries; portal venous phase (65–70 s) for veins and liver metastases. [[167]](#r167)
-- Terms: no contact (fat plane preserved); abutment (≤180°), with or without vessel deformity; encasement (>180°). [[167]](#r167) Also report stenosis, obstruction and thrombosis. [[167]](#r167)
+- Dual-phase CT: pancreatic phase (40–50 s) for tumor and arteries; portal venous phase (65–70 s) for veins and liver metastases. [[170]](#r170)
+- Terms: no contact (fat plane preserved); abutment (≤180°), with or without vessel deformity; encasement (>180°). [[170]](#r170) Also report stenosis, obstruction and thrombosis. [[170]](#r170)
 
 | No distant metastasis (NCCN) | Arterial | Venous (SMV/PV) |
 |---|---|---|
@@ -715,24 +715,24 @@ Thin-walled (&lt;2 mm) unilocular cysts are benign and not classified; air withi
 | Borderline resectable | Head: abutment of SMA (≤180°), of CHA without extension to CA or HA bifurcation, or of a variant HA. Body/tail: abutment of CA (≤180°) | ≤180° with deformity, or >180°, if safely resectable and reconstructible; or IVC abutment |
 | Locally advanced | Encasement of SMA or CA (>180°); CA plus aortic involvement | Unreconstructible SMV/PV |
 
-NCCN criteria as summarized in a 2026 Korean J Radiol review [[167]](#r167)
+NCCN criteria as summarized in a 2026 Korean J Radiol review [[170]](#r170)
 
-- Version change: body/tail tumor with isolated CA invasion was borderline resectable, now locally advanced. [[167]](#r167)
-- International consensus (IAP 2016): venous involvement beyond the inferior border of the duodenum = locally advanced. [[168]](#r168)[[167]](#r167) Borderline also includes biological (CA 19-9 >500 U/mL, suspected metastasis) and conditional (performance status) criteria. [[168]](#r168)
-- Small tumors: main duct stricture is a red flag; 5.4–11% are isoattenuating; uncinate process tumors may lack duct dilatation. [[168]](#r168)
-- Before pancreaticoduodenectomy, report celiac artery stenosis and hepatic arterial variants. [[168]](#r168)[[167]](#r167)
-- Restaging after neoadjuvant therapy: residual tumor–vessel contact may not be true invasion; regression of contact predicts R0 resection even if some contact remains. [[167]](#r167)
-- CT has limited sensitivity for regional lymph node metastasis. [[167]](#r167)
-- About 10% of 102 patients had vascular involvement that fit no category of the 2017 NCCN criteria. [[169]](#r169)
+- Version change: body/tail tumor with isolated CA invasion was borderline resectable, now locally advanced. [[170]](#r170)
+- International consensus (IAP 2016): venous involvement beyond the inferior border of the duodenum = locally advanced. [[171]](#r171)[[170]](#r170) Borderline also includes biological (CA 19-9 >500 U/mL, suspected metastasis) and conditional (performance status) criteria. [[171]](#r171)
+- Small tumors: main duct stricture is a red flag; 5.4–11% are isoattenuating; uncinate process tumors may lack duct dilatation. [[171]](#r171)
+- Before pancreaticoduodenectomy, report celiac artery stenosis and hepatic arterial variants. [[171]](#r171)[[170]](#r170)
+- Restaging after neoadjuvant therapy: residual tumor–vessel contact may not be true invasion; regression of contact predicts R0 resection even if some contact remains. [[170]](#r170)
+- CT has limited sensitivity for regional lymph node metastasis. [[170]](#r170)
+- About 10% of 102 patients had vascular involvement that fit no category of the 2017 NCCN criteria. [[172]](#r172)
 
 ### Bowel
 
-- Acute mesenteric ischemia: MDCT first (sensitivity 93%, specificity 96%); arterial, venous, nonocclusive or mixed. [[170]](#r170)
-- Wall changes: venous type shows more thickening and target sign; paper-thin wall and pneumatosis suggest transmural necrosis. [[170]](#r170)
-- Colonic volvulus: MDCT with multiplanar and 3D reconstruction defines site, mechanism and severity. [[171]](#r171)
-- SAR 2025 consensus redefines small bowel Crohn stricture: older definitions miss strictures without upstream dilatation or those impassable at endoscopy. [[172]](#r172)
-- CT/MR enterography: use consensus terms for mural inflammation, penetrating disease and mesenteric findings. [[173]](#r173)
-- C-RADS 2023: new C2b (masslike diverticular stricture, likely benign); E1 and E2 merged. [[174]](#r174)
+- Acute mesenteric ischemia: MDCT first (sensitivity 93%, specificity 96%); arterial, venous, nonocclusive or mixed. [[173]](#r173)
+- Wall changes: venous type shows more thickening and target sign; paper-thin wall and pneumatosis suggest transmural necrosis. [[173]](#r173)
+- Colonic volvulus: MDCT with multiplanar and 3D reconstruction defines site, mechanism and severity. [[174]](#r174)
+- SAR 2025 consensus: small bowel Crohn stricture now uses a dilation threshold of 2.5 cm (was 3.0 cm). [[175]](#r175) Failed endoscopic passage also counts, even without upstream dilation on CT/MR enterography. [[175]](#r175)
+- CT/MR enterography: use consensus terms for mural inflammation, penetrating disease and mesenteric findings. [[176]](#r176)
+- C-RADS 2023: new C2b (masslike diverticular stricture, likely benign); E1 and E2 merged. [[177]](#r177)
 
 ### Rectal cancer MRI
 
@@ -746,11 +746,11 @@ NCCN criteria as summarized in a 2026 Korean J Radiol review [[167]](#r167)
 | T4a | Peritoneum |
 | T4b | Adjacent organs |
 
-[[175]](#r175)
+[[178]](#r178)
 
-- Do not rely on node size alone: about 48% of positive nodes are ≤5 mm. [[175]](#r175)
-- EMVI independently predicts local recurrence, distant metastasis and worse survival; MRI sensitivity 62%, specificity 88%. [[175]](#r175)
-- Circumferential resection margin: shortest distance from tumor to mesorectal fascia on high-resolution T2WI perpendicular to the tumor axis. [[175]](#r175)
+- Do not rely on node size alone: about 48% of positive nodes are ≤5 mm. [[178]](#r178)
+- EMVI independently predicts local recurrence, distant metastasis and worse survival; MRI sensitivity 62%, specificity 88%. [[178]](#r178)
+- Circumferential resection margin: shortest distance from tumor to mesorectal fascia on high-resolution T2WI perpendicular to the tumor axis. [[178]](#r178)
 
 <a id="gu"></a>
 
@@ -767,9 +767,9 @@ NCCN criteria as summarized in a 2026 Korean J Radiol review [[167]](#r167)
 | III | Wall or septa ≥4 mm, or irregular ≤3 mm obtuse convex protrusion | Usually favors resection |
 | IV | Enhancing nodule: ≥4 mm with obtuse margins, or any size with acute margins | Regard as malignant |
 
-[[176]](#r176)[[177]](#r177)[[178]](#r178)[[179]](#r179)
+[[179]](#r179)[[180]](#r180)[[181]](#r181)
 
-- Malignancy: about half of Bosniak III, about 90% of IV; active surveillance is an option for some small lesions. [[178]](#r178)[[177]](#r177)
+- Malignancy: about half of Bosniak III, about 90% of IV; active surveillance is an option for some small lesions. [[180]](#r180)
 
 | RCC subtype | Share | Imaging | Syndrome |
 |---|---|---|---|
@@ -777,43 +777,43 @@ NCCN criteria as summarized in a 2026 Korean J Radiol review [[167]](#r167)
 | Papillary | \~10% | Hypovascular, T2 dark | Hereditary papillary RCC |
 | Chromophobe | \~5% | Hypovascular, intermediate T2 | Birt-Hogg-Dubé |
 
-[[180]](#r180)
+[[182]](#r182)
 
-- Renal trauma: AAST grading, mainly by CT; interventional radiology can treat some vascular injuries. [[181]](#r181)
-- Suspected renal colic: experts agreed no initial CT for a 35-year-old with known stones, typical symptoms and pain relief. [[182]](#r182)
-- US first lowers radiation without worse outcomes; use reduced-radiation CT when CT is needed. [[182]](#r182)
+- Renal trauma: AAST grading, mainly by CT; interventional radiology can treat some vascular injuries. [[183]](#r183)
+- Suspected renal colic: experts agreed no initial CT for a 35-year-old with known stones, typical symptoms and pain relief. [[184]](#r184)
+- US first lowers radiation without worse outcomes; use reduced-radiation CT when CT is needed. [[184]](#r184)
 
 ### Adrenal incidentaloma
 
-- Homogeneous and ≤10 HU on unenhanced CT: benign; no further imaging whatever the size. [[183]](#r183)
-- >4 cm and heterogeneous or >20 HU: malignancy risk high enough that surgery is usually advised. [[183]](#r183)
-- Hormonal work-up for every patient: metanephrines and 1-mg dexamethasone suppression test. [[183]](#r183)
-- Traditional washout for adenoma: absolute >60%, relative >40%; recent literature questions its value and proposes a 20 HU threshold (&lt;4 cm). [[184]](#r184)
+- Homogeneous and ≤10 HU on unenhanced CT: benign; no further imaging whatever the size. [[185]](#r185)
+- >4 cm and heterogeneous or >20 HU: malignancy risk high enough that surgery is usually advised. [[185]](#r185)
+- Hormonal work-up for every patient: metanephrines and 1-mg dexamethasone suppression test. [[185]](#r185)
+- Traditional washout for adenoma: absolute >60%, relative >40%; recent literature questions its value and proposes a 20 HU threshold (&lt;4 cm). [[186]](#r186)
 
 ### Prostate and bladder
 
-- PI-RADS v2.1: score each sequence, then derive the overall category; revisions centered on the transition zone and DWI scores 2 and 3. [[185]](#r185)[[186]](#r186)
-- Transition zone: T2 score 2 with DWI ≥4 becomes 3; T2 score 3 with DWI 5 becomes 4. [[186]](#r186)
-- A completely encapsulated typical nodule in the transition zone scores 1 and need not be reported. [[186]](#r186)
-- Size ≥15 mm, definite extraprostatic extension or invasive behavior separates 5 from 4. [[186]](#r186)
-- Wait at least 6 weeks between biopsy and MRI. [[186]](#r186)
-- VI-RADS: muscularis propria is a dark T2 line; T2 shows morphology, DWI and DCE decide muscle invasion. [[187]](#r187)
-- VI-RADS 3 equivocal; 4 muscle invasion likely; 5 invasion of muscle and beyond the bladder very likely. [[187]](#r187)
-- Moderate bladder filling (about 300 mL): underfilling overstages, overfilling causes motion artifact. [[187]](#r187)
+- PI-RADS v2.1: score each sequence, then derive the overall category; revisions centered on the transition zone and DWI scores 2 and 3. [[187]](#r187)[[188]](#r188)
+- Transition zone: T2 score 2 with DWI ≥4 becomes 3; T2 score 3 with DWI 5 becomes 4. [[188]](#r188)
+- A completely encapsulated typical nodule in the transition zone scores 1 and need not be reported. [[188]](#r188)
+- Size ≥15 mm, definite extraprostatic extension or invasive behavior separates 5 from 4. [[188]](#r188)
+- Wait at least 6 weeks between biopsy and MRI. [[188]](#r188)
+- VI-RADS: muscularis propria is a dark T2 line; T2 shows morphology, DWI and DCE decide muscle invasion. [[189]](#r189)
+- VI-RADS 3 equivocal; 4 muscle invasion likely; 5 invasion of muscle and beyond the bladder very likely. [[189]](#r189)
+- Moderate bladder filling (about 300 mL): underfilling overstages, overfilling causes motion artifact. [[189]](#r189)
 
 ### Ovary and gynecologic emergencies
 
-- O-RADS US 4 is a suitable cut-off for malignancy; O-RADS 3 lesions not removed should have US follow-up. [[188]](#r188)
-- O-RADS US v2022 adds benign clues: bilocular cyst without solid component; smooth solid lesion with shadowing. [[188]](#r188)
-- O-RADS MRI: for adnexal lesions indeterminate on US; higher specificity avoids unnecessary surgery. [[189]](#r189)[[188]](#r188)
-- Adnexal torsion: enlarged edematous ovary, peripheral follicles, twisted pedicle (whirlpool); more common on the right. [[190]](#r190)
-- Corpus luteum: crenulated, avidly enhancing wall. [[190]](#r190) Rupture is the commonest gynecologic cause of hemoperitoneum; look for sentinel clot. [[190]](#r190)
+- O-RADS US 4 is a suitable cut-off for malignancy; O-RADS 3 lesions not removed should have US follow-up. [[190]](#r190)
+- O-RADS US v2022 adds benign clues: bilocular cyst without solid component; smooth solid lesion with shadowing. [[190]](#r190)
+- O-RADS MRI: for adnexal lesions indeterminate on US; higher specificity avoids unnecessary surgery. [[191]](#r191)[[190]](#r190)
+- Adnexal torsion: enlarged edematous ovary, peripheral follicles, twisted pedicle (whirlpool); more common on the right. [[192]](#r192)
+- Corpus luteum: crenulated, avidly enhancing wall. [[192]](#r192) Rupture is the commonest gynecologic cause of hemoperitoneum; look for sentinel clot. [[192]](#r192)
 
 ### Uterus and endometriosis
 
-- Adenomyosis: junctional zone ≥12 mm and T2 bright myometrial foci; supporting: junctional zone/myometrium >40%, max–min difference >5 mm. [[191]](#r191)
-- Endometrioma: T2 shading, from high iron and protein after repeated bleeding. [[192]](#r192)
-- Pelvic endometriosis MRI should include fat-suppressed T1WI to detect hemorrhagic cysts. [[193]](#r193)
+- Adenomyosis: junctional zone ≥12 mm and T2 bright myometrial foci; supporting: junctional zone/myometrium >40%, max–min difference >5 mm. [[193]](#r193)
+- Endometrioma: T2 shading, from high iron and protein after repeated bleeding. [[194]](#r194)
+- Pelvic endometriosis MRI should include fat-suppressed T1WI to detect hemorrhagic cysts. [[195]](#r195)
 
 | Endometrial cancer FIGO 2023 | Definition |
 |---|---|
@@ -823,9 +823,9 @@ NCCN criteria as summarized in a 2026 Korean J Radiol review [[167]](#r167)
 | IB | Nonaggressive, ≥50% myometrium |
 | IC | Aggressive histology, no myometrial invasion |
 
-[[194]](#r194)[[195]](#r195)
+[[196]](#r196)[[197]](#r197)
 
-- FIGO 2023 adds molecular class: POLE-mutated has better prognosis; p53-abnormal has the worst recurrence-free survival. [[195]](#r195)
+- FIGO 2023 adds molecular class: POLE-mutated has better prognosis; p53-abnormal has the worst recurrence-free survival. [[197]](#r197)
 
 | Cervical cancer FIGO 2018 | Definition |
 |---|---|
@@ -835,10 +835,10 @@ NCCN criteria as summarized in a 2026 Korean J Radiol review [[167]](#r167)
 | IIIC1 | Pelvic nodal metastasis |
 | IIIC2 | Para-aortic nodal metastasis |
 
-[[196]](#r196)
+[[198]](#r198)
 
-- Cervical cancer stage may be assigned by imaging (r) or pathology (p); note which. [[196]](#r196)
-- Placenta accreta spectrum: MRI best at 24–30 weeks; intraplacental dark T2 bands, placental or uterine bulge. [[197]](#r197) Main risk factors: placenta previa and prior cesarean. [[197]](#r197)
+- Cervical cancer stage may be assigned by imaging (r) or pathology (p); note which. [[198]](#r198)
+- Placenta accreta spectrum: MRI best at 24–30 weeks; intraplacental dark T2 bands, placental or uterine bulge. [[199]](#r199) Main risk factors: placenta previa and prior cesarean. [[199]](#r199)
 
 <a id="ms"></a>
 
@@ -854,15 +854,15 @@ NCCN criteria as summarized in a 2026 Korean J Radiol review [[167]](#r167)
 | 3 | Follow-up imaging |
 | 4 | Biopsy and/or oncologic referral |
 
-Incidental solitary bone lesion on CT or MRI in adults [[198]](#r198)
+Incidental solitary bone lesion on CT or MRI in adults [[200]](#r200)
 
-- Chemical shift MRI: >20% signal drop on opposed phase favors benign; ≤20% is indeterminate. [[198]](#r198)
-- Intralesional fat: about −120 to −30 HU. [[198]](#r198) With fluid–fluid levels use the T2-hyperintense algorithm, since hemorrhage can mask tumor. [[198]](#r198)
-- Bone-RADS 3: follow up at 6-, 6- and 12-month intervals, 2 years in total. [[198]](#r198)
+- Chemical shift MRI: >20% signal drop on opposed phase favors benign; ≤20% is indeterminate. [[200]](#r200)
+- Intralesional fat: about −120 to −30 HU. [[200]](#r200) With fluid–fluid levels use the T2-hyperintense algorithm, since hemorrhage can mask tumor. [[200]](#r200)
+- Bone-RADS 3: follow up at 6-, 6- and 12-month intervals, 2 years in total. [[200]](#r200)
 
 ### Bone tumors on radiographs
 
-- Radiography is still the key first test. [[199]](#r199) Assess age, location, margin and zone of transition, periosteal reaction, mineralization, size and number, soft-tissue component. [[200]](#r200)
+- Radiography is still the key first test. [[201]](#r201) Assess age, location, margin and zone of transition, periosteal reaction, mineralization, size and number, soft-tissue component. [[202]](#r202)
 
 | Lodwick–Madewell | Margin | Meaning and examples |
 |---|---|---|
@@ -872,10 +872,10 @@ Incidental solitary bone lesion on CT or MRI in adults [[198]](#r198)
 | II | Moth-eaten | Mostly aggressive; also osteomyelitis |
 | III | Permeative | Most aggressive: Ewing sarcoma, osteosarcoma, lymphoma, metastases |
 
-[[201]](#r201)
+[[203]](#r203)
 
-- Modified grading: grade I 94% benign; grade II about even; grade III 81% malignant. [[202]](#r202)
-- Lodwick pitfalls: total cortical penetration is at least IC; moth-eaten margin >1 cm is II; any permeative part is III; expanded shell >1 cm is IB even with a sclerotic rim. [[203]](#r203)
+- Modified grading: grade I 94% benign; grade II about even; grade III 81% malignant. [[204]](#r204)
+- Lodwick pitfalls: total cortical penetration is at least IC; moth-eaten margin >1 cm is II; any permeative part is III; expanded shell >1 cm is IB even with a sclerotic rim. [[205]](#r205)
 
 | Site in long bone | Typical lesions |
 |---|---|
@@ -883,7 +883,7 @@ Incidental solitary bone lesion on CT or MRI in adults [[198]](#r198)
 | Metaphysis | Most bone tumors: osteosarcoma, osteochondroma, chondrosarcoma, simple bone cyst |
 | Diaphysis | Ewing sarcoma, eosinophilic granuloma, fibrous dysplasia, adamantinoma (80–85% in tibia), osteoid osteoma |
 
-[[201]](#r201)
+[[203]](#r203)
 
 
 | Periosteal reaction | Pattern | Suggests |
@@ -891,29 +891,29 @@ Incidental solitary bone lesion on CT or MRI in adults [[198]](#r198)
 | Nonaggressive | Thin, solid, thick irregular, septated, shell | Slow process, e.g. osteoid osteoma, chronic osteomyelitis |
 | Aggressive | Onion-skin, hair-on-end, sunburst, Codman triangle, disorganized | Ewing sarcoma, osteosarcoma; infection possible |
 
-With mixed patterns, judge by the most aggressive one [[201]](#r201)
+With mixed patterns, judge by the most aggressive one [[203]](#r203)
 
-- Age: a benign tumor first diagnosed after 40 is rare. [[201]](#r201) Ewing sarcoma favors long-bone diaphysis in the immature skeleton and flat bones after age 20. [[201]](#r201)
-- Fibrous dysplasia: ground-glass density. [[201]](#r201) Chondroid lesion: chondrosarcoma more likely in the pelvis, enchondroma in hands and feet. [[201]](#r201)
-- ACR Bone-RADS (radiographs; separate from the SSR system): malignancy 0–1.2% in category 1, 4.0–9.0% in 2, 18.2–30.3% in 3, 77.7–83.3% in 4, in one single-center validation of osteolytic tumors. [[204]](#r204)
+- Age: a benign tumor first diagnosed after 40 is rare. [[203]](#r203) Ewing sarcoma favors long-bone diaphysis in the immature skeleton and flat bones after age 20. [[203]](#r203)
+- Fibrous dysplasia: ground-glass density. [[203]](#r203) Chondroid lesion: chondrosarcoma more likely in the pelvis, enchondroma in hands and feet. [[203]](#r203)
+- ACR Bone-RADS (radiographs; separate from the SSR system): malignancy 0–1.2% in category 1, 4.0–9.0% in 2, 18.2–30.3% in 3, 77.7–83.3% in 4, in one single-center validation of osteolytic tumors. [[206]](#r206)
 
 ### Infection
 
-- Osteomyelitis: up to 80% of radiographs are normal in the first two weeks. [[205]](#r205)
-- Earliest MRI change is marrow edema, visible 1–2 days after onset; a normal MRI practically excludes osteomyelitis. [[205]](#r205)
-- Sequestrum: necrotic bone fragment. [[205]](#r205) Involucrum: surrounding new bone. [[205]](#r205) Cloaca: cortical opening draining pus. [[205]](#r205)
-- Hematogenous osteomyelitis: metaphysis of long bones in children; can cross the physis to the epiphysis before 18 months; mostly spine in adults. [[205]](#r205)
-- Charcot joint: several periarticular bones. [[205]](#r205) Osteomyelitis: usually one weight-bearing bone with adjacent soft-tissue inflammation. [[205]](#r205)
+- Osteomyelitis: up to 80% of radiographs are normal in the first two weeks. [[207]](#r207)
+- Earliest MRI change is marrow edema, visible 1–2 days after onset; a normal MRI practically excludes osteomyelitis. [[207]](#r207)
+- Sequestrum: necrotic bone fragment. [[207]](#r207) Involucrum: surrounding new bone. [[207]](#r207) Cloaca: cortical opening draining pus. [[207]](#r207)
+- Hematogenous osteomyelitis: metaphysis of long bones in children; can cross the physis to the epiphysis before 18 months; mostly spine in adults. [[207]](#r207)
+- Charcot joint: several periarticular bones. [[207]](#r207) Osteomyelitis: usually one weight-bearing bone with adjacent soft-tissue inflammation. [[207]](#r207)
 
 ### Shoulder and knee
 
-- Goutallier: 5 CT stages of cuff fatty degeneration; infraspinatus degeneration strongly worsens supraspinatus repair results. [[206]](#r206)
-- Infraspinatus degeneration does not recover even after effective repair, so operate before it develops. [[206]](#r206)
-- Rotator cuff report: site, extent, pattern, fatty atrophy, retraction; for partial tears, articular, bursal or intratendinous, with 50% thickness as the divider. [[207]](#r207)
-- Meniscal tear: signal reaching the articular surface on two consecutive sagittal images; on one only, report “possible tear”. [[208]](#r208)
-- Bucket-handle and radial tears need coronal and axial images too; do not miss the posterior root. [[208]](#r208)
-- Complete ACL tear, direct signs: nonvisualization, discontinuity, wavy contour or abnormal orientation. [[209]](#r209)
-- ACL tear, indirect signs: bone contusion of the lateral femoral condyle and posterolateral tibial plateau; Segond fracture and anterior tibial translation on radiographs. [[209]](#r209)
+- Goutallier: 5 CT stages of cuff fatty degeneration; infraspinatus degeneration strongly worsens supraspinatus repair results. [[208]](#r208)
+- Infraspinatus degeneration does not recover even after effective repair, so operate before it develops. [[208]](#r208)
+- Rotator cuff report: site, extent, pattern, fatty atrophy, retraction; for partial tears, articular, bursal or intratendinous, with 50% thickness as the divider. [[209]](#r209)
+- Meniscal tear: signal reaching the articular surface on two consecutive sagittal images; on one only, report “possible tear”. [[210]](#r210)
+- Bucket-handle and radial tears need coronal and axial images too; do not miss the posterior root. [[210]](#r210)
+- Complete ACL tear, direct signs: nonvisualization, discontinuity, wavy contour or abnormal orientation. [[211]](#r211)
+- ACL tear, indirect signs: bone contusion of the lateral femoral condyle and posterolateral tibial plateau; Segond fracture and anterior tibial translation on radiographs. [[211]](#r211)
 
 ### Osteonecrosis and stress injury
 
@@ -926,24 +926,24 @@ With mixed patterns, judge by the most aggressive one [[201]](#r201)
 | IIIB | Depression >2 mm |
 | IV | Osteoarthritis on radiograph |
 
-[[210]](#r210)
+[[212]](#r212)
 
-- “Spontaneous osteonecrosis of the knee” is mostly subchondral insufficiency fracture; systemic osteonecrosis has a well-defined geographic low-signal border. [[211]](#r211)
-- Prognosis of subchondral insufficiency fracture relates to meniscal root tear, extrusion and extent of necrosis. [[211]](#r211)
-- Tibial stress injury progresses from periosteal edema to marrow involvement to cortical fracture; MRI grades it better than bone scan. [[212]](#r212)
+- “Spontaneous osteonecrosis of the knee” is mostly subchondral insufficiency fracture; systemic osteonecrosis has a well-defined geographic low-signal border. [[213]](#r213)
+- Prognosis of subchondral insufficiency fracture relates to meniscal root tear, extrusion and extent of necrosis. [[213]](#r213)
+- Tibial stress injury progresses from periosteal edema to marrow involvement to cortical fracture; MRI grades it better than bone scan. [[214]](#r214)
 
 ### Arthritis
 
-- Gout radiograph: well-defined juxta-articular erosions with sclerotic margins and overhanging edges; early disease may show only soft-tissue swelling. [[213]](#r213)
-- Gout US: double contour sign, aggregates, erosions, tophi. [[213]](#r213) DECT separates and color-codes urate versus calcium. [[213]](#r213)
-- Psoriatic arthritis: DIP involvement, pencil-in-cup, fluffy periosteal new bone, acro-osteolysis; osteolysis and ankylosis may coexist. [[214]](#r214)
-- Psoriatic spondylitis: bulky, asymmetric, sometimes skipping syndesmophytes. [[214]](#r214)
-- ASAS MRI group updated the definitions of sacroiliac joint lesions in spondyloarthritis in 2019. [[215]](#r215)
+- Gout radiograph: well-defined juxta-articular erosions with sclerotic margins and overhanging edges; early disease may show only soft-tissue swelling. [[215]](#r215)
+- Gout US: double contour sign, aggregates, erosions, tophi. [[215]](#r215) DECT separates and color-codes urate versus calcium. [[215]](#r215)
+- Psoriatic arthritis: DIP involvement, pencil-in-cup, fluffy periosteal new bone, acro-osteolysis; osteolysis and ankylosis may coexist. [[216]](#r216)
+- Psoriatic spondylitis: bulky, asymmetric, sometimes skipping syndesmophytes. [[216]](#r216)
+- ASAS MRI group updated the definitions of sacroiliac joint lesions in spondyloarthritis in 2019. [[217]](#r217)
 
 ### Spinal trauma
 
-- TLICS and AOSpine both treat posterior ligamentous complex integrity as critical. [[216]](#r216)
-- CT shows the posterior ligamentous complex only indirectly and misses up to 30% of injuries; MRI is the reference standard. [[216]](#r216)
+- TLICS and AOSpine both treat posterior ligamentous complex integrity as critical. [[218]](#r218)
+- CT shows the posterior ligamentous complex only indirectly and misses up to 30% of injuries; MRI is the reference standard. [[218]](#r218)
 
 <a id="pe"></a>
 
@@ -951,22 +951,22 @@ With mixed patterns, judge by the most aggressive one [[201]](#r201)
 
 ### Newborn
 
-- Respiratory distress syndrome: surfactant deficiency in preterm infants causes alveolar collapse and low lung volumes. [[217]](#r217)
-- Lung US: consolidation, air bronchograms, pleural line abnormality and bilateral white lung (confluent B-lines). [[217]](#r217)
-- Duodenal atresia: double bubble. [[218]](#r218) Acute obstruction from volvulus or Ladd bands gives less duodenal dilatation. [[218]](#r218)
-- Midgut volvulus: corkscrew on upper GI series, whirlpool sign on US; bowel twists clockwise around the SMA. [[218]](#r218)
-- SMV left of or anterior to the SMA raises suspicion of malrotation; normally it lies to the right. [[218]](#r218)
-- The normal duodenojejunal junction lies left of the spine; nasoduodenal tube, gastric overdistention or splenomegaly can displace it. [[218]](#r218)
+- Respiratory distress syndrome: surfactant deficiency in preterm infants causes alveolar collapse and low lung volumes. [[219]](#r219)
+- Lung US: consolidation, air bronchograms, pleural line abnormality and bilateral white lung (confluent B-lines). [[219]](#r219)
+- Duodenal atresia: double bubble. [[220]](#r220) Acute obstruction from volvulus or Ladd bands gives less duodenal dilatation. [[220]](#r220)
+- Midgut volvulus: corkscrew on upper GI series, whirlpool sign on US; bowel twists clockwise around the SMA. [[220]](#r220)
+- SMV left of or anterior to the SMA raises suspicion of malrotation; normally it lies to the right. [[220]](#r220)
+- The normal duodenojejunal junction lies left of the spine; nasoduodenal tube, gastric overdistention or splenomegaly can displace it. [[220]](#r220)
 
 ### Hypoxic-ischemic encephalopathy MRI
 
-- Basal ganglia–thalamus pattern: acute profound hypoxia (abruption, cord prolapse, uterine rupture); predicts severe motor disability. [[219]](#r219)
-- Watershed/white matter pattern: partial, prolonged hypoxia. [[219]](#r219)
-- DWI is most abnormal at days 3–5. [[219]](#r219) It underestimates on day 1 and during pseudonormalization (days 6–8 without cooling, 11–12 with hypothermia). [[219]](#r219)
+- Basal ganglia–thalamus pattern: acute profound hypoxia (abruption, cord prolapse, uterine rupture); predicts severe motor disability. [[221]](#r221)
+- Watershed/white matter pattern: partial, prolonged hypoxia. [[221]](#r221)
+- DWI is most abnormal at days 3–5. [[221]](#r221) It underestimates on day 1 and during pseudonormalization (days 6–8 without cooling, 11–12 with hypothermia). [[221]](#r221)
 
 ### Necrotizing enterocolitis (NEC)
 
-- Affects about 6–10% of very-low-birth-weight infants; perforation most often in distal ileum and proximal colon. [[220]](#r220)
+- Affects about 6–10% of very-low-birth-weight infants; perforation most often in distal ileum and proximal colon. [[222]](#r222)
 
 | Bell stage | Key imaging |
 |---|---|
@@ -974,10 +974,10 @@ With mixed patterns, judge by the most aggressive one [[201]](#r201)
 | II Definite | Pneumatosis intestinalis and/or portal venous gas |
 | III Advanced | Pneumoperitoneum |
 
-[[220]](#r220)
+[[222]](#r222)
 
-- Radiography remains standard and can be repeated every 6 h; pneumatosis is seen in only 55–60%, so absence does not exclude NEC. [[221]](#r221)[[220]](#r220)
-- Radiographic signs of severe disease: fixed bowel loops, pneumatosis, portal venous gas. [[222]](#r222) Large supine pneumoperitoneum: football sign and falciform ligament sign. [[220]](#r220)
+- Radiography remains standard and can be repeated every 6 h; pneumatosis is seen in only 55–60%, so absence does not exclude NEC. [[223]](#r223)[[222]](#r222)
+- Radiographic signs of severe disease: fixed bowel loops, pneumatosis, portal venous gas. [[224]](#r224) Large supine pneumoperitoneum: football sign and falciform ligament sign. [[222]](#r222)
 
 | US finding | Meaning |
 |---|---|
@@ -989,39 +989,39 @@ With mixed patterns, judge by the most aggressive one [[201]](#r201)
 | Moving echogenic foci in portal vein | Portal venous gas |
 | Complex ascites, focal collection, free gas | Poor prognosis |
 
-[[220]](#r220)[[223]](#r223)[[224]](#r224)[[225]](#r225)
+[[222]](#r222)[[225]](#r225)[[226]](#r226)[[227]](#r227)
 
-- US advantages: shows fluid, wall thickness and perfusion; wall thinning with absent perfusion may precede pneumoperitoneum on radiographs. [[226]](#r226)
-- Anechoic free fluid predicted a good outcome; echogenic free fluid or focal collections predicted a poor one. [[225]](#r225)
-- Portal venous gas can be iatrogenic after umbilical venous catheterization. [[220]](#r220)
+- US advantages: shows fluid, wall thickness and perfusion; wall thinning with absent perfusion may precede pneumoperitoneum on radiographs. [[228]](#r228)
+- Anechoic free fluid predicted a good outcome; echogenic free fluid or focal collections predicted a poor one. [[227]](#r227)
+- Portal venous gas can be iatrogenic after umbilical venous catheterization. [[222]](#r222)
 
 ### Abdominal emergencies
 
-- Hypertrophic pyloric stenosis: muscle thickness ≥3 mm is the main criterion; channel length >12 mm is supportive and less reliable. [[227]](#r227)
-- Intussusception: mostly under age 6 and the commonest cause of bowel obstruction at that age; diagnose with US. [[228]](#r228)
-- Biliary atresia: triangular cord sign (echogenic >4 mm anterior to the right portal vein) or abnormal gallbladder — either warrants cholangiography or surgical exploration. [[229]](#r229)
+- Hypertrophic pyloric stenosis: muscle thickness ≥3 mm is the main criterion; channel length >12 mm is supportive and less reliable. [[229]](#r229)
+- Intussusception: mostly under age 6 and the commonest cause of bowel obstruction at that age; diagnose with US. [[230]](#r230)
+- Biliary atresia: triangular cord sign (echogenic >4 mm anterior to the right portal vein) or abnormal gallbladder — either warrants cholangiography or surgical exploration. [[231]](#r231)
 
 ### Urinary tract and hip
 
-- UTD classification, six items: anteroposterior renal pelvic diameter, calyceal dilatation, parenchymal thickness, parenchymal appearance, bladder, ureter. [[230]](#r230)
-- Normal renal US does not exclude high-grade reflux; full assessment needs voiding cystourethrography. [[231]](#r231)
-- DMSA shows cortical defects; done at least 6–12 months after febrile UTI it identifies permanent scars. [[231]](#r231)
-- Graf hip US: α angle >60° normal; femoral head coverage >58% normal, &lt;33% abnormal. [[232]](#r232)
-- The femoral head ossifies at 2–8 months, making US less reliable; then use the acetabular index on radiographs. [[232]](#r232)
-- Graf method pooled sensitivity 93%, specificity 97%. [[233]](#r233)
+- UTD classification, six items: anteroposterior renal pelvic diameter, calyceal dilatation, parenchymal thickness, parenchymal appearance, bladder, ureter. [[232]](#r232)
+- Normal renal US does not exclude high-grade reflux; full assessment needs voiding cystourethrography. [[233]](#r233)
+- DMSA shows cortical defects; done at least 6–12 months after febrile UTI it identifies permanent scars. [[233]](#r233)
+- Graf hip US: α angle >60° normal; femoral head coverage >58% normal, &lt;33% abnormal. [[234]](#r234)
+- The femoral head ossifies at 2–8 months, making US less reliable; then use the acetabular index on radiographs. [[234]](#r234)
+- Graf method pooled sensitivity 93%, specificity 97%. [[235]](#r235)
 
 ### Tumors
 
-- Wilms tumor: about 90% of pediatric renal tumors; 5–7% synchronous bilateral (stage V). [[234]](#r234)
-- Wilms tumor: Doppler US for vessels and to separate bland from tumor thrombus; chest CT before surgery, since effusion and atelectasis can hide metastases. [[234]](#r234)
-- Neuroblastoma INRG staging uses pretreatment imaging: localized disease is split by presence or absence of image-defined risk factors (IDRF). [[235]](#r235)
-- Neuroblastoma: commonest extracranial solid malignancy of childhood; about half metastatic at diagnosis; about 10% are not mIBG avid. [[236]](#r236)
-- Pediatric liver malignancy: PRETEXT group describes intrahepatic extent; annotation factors describe vascular involvement, extrahepatic disease, multifocality, rupture and metastasis. [[237]](#r237)
+- Wilms tumor: about 90% of pediatric renal tumors; 5–7% synchronous bilateral (stage V). [[236]](#r236)
+- Wilms tumor: Doppler US for vessels and to separate bland from tumor thrombus; chest CT before surgery, since effusion and atelectasis can hide metastases. [[236]](#r236)
+- Neuroblastoma INRG staging uses pretreatment imaging: localized disease is split by presence or absence of image-defined risk factors (IDRF). [[237]](#r237)
+- Neuroblastoma: commonest extracranial solid malignancy of childhood; about half metastatic at diagnosis; about 10% are not mIBG avid. [[238]](#r238)
+- Pediatric liver malignancy: PRETEXT group describes intrahepatic extent; annotation factors describe vascular involvement, extrahepatic disease, multifocality, rupture and metastasis. [[239]](#r239)
 
 ### Child abuse
 
-- Suspected abusive head trauma in infants: skeletal survey for all, repeated at about 2 weeks for most. [[238]](#r238)
-- Metaphyseal corner fractures are highly specific; subdural hemorrhage, retinal hemorrhage and bridging vein injury are the main head findings. [[238]](#r238)
+- Suspected abusive head trauma in infants: skeletal survey for all, repeated at about 2 weeks for most. [[240]](#r240)
+- Metaphyseal corner fractures are highly specific; subdural hemorrhage, retinal hemorrhage and bridging vein injury are the main head findings. [[240]](#r240)
 
 <a id="br"></a>
 
@@ -1029,8 +1029,8 @@ With mixed patterns, judge by the most aggressive one [[201]](#r201)
 
 ### Screening and density
 
-- Taiwan: screening since 2004, currently biennial mammography for women aged 40–74. [[239]](#r239)
-- Taiwan data: about 4–5 cancers per 1000 screens; recall rate fell from 9.90% to 8.15%. [[239]](#r239)
+- Taiwan: screening since 2004, currently biennial mammography for women aged 40–74. [[241]](#r241)
+- Taiwan data: about 4–5 cancers per 1000 screens; recall rate fell from 9.90% to 8.15%. [[241]](#r241)
 
 | Density | Description |
 |---|---|
@@ -1039,10 +1039,10 @@ With mixed patterns, judge by the most aggressive one [[201]](#r201)
 | C | Heterogeneously dense, may obscure small masses |
 | D | Extremely dense, lowers sensitivity |
 
-C and D = dense breasts [[240]](#r240)
+C and D = dense breasts [[242]](#r242)
 
-- Supplemental US in dense breasts finds about 1.8–4.6 more cancers per 1000. [[240]](#r240)
-- DBT lowers recall and raises cancer detection, but calcification-only lesions may look less suspicious or be missed. [[241]](#r241)
+- Supplemental US in dense breasts finds about 1.8–4.6 more cancers per 1000. [[242]](#r242)
+- DBT lowers recall and raises cancer detection, but calcification-only lesions may look less suspicious or be missed. [[243]](#r243)
 
 ### BI-RADS and calcifications
 
@@ -1054,13 +1054,13 @@ C and D = dense breasts [[240]](#r240)
 | Fine pleomorphic | \~50% |
 | Fine linear or branching | \~78% |
 
-[[242]](#r242)
+[[244]](#r244)
 
-- Distribution: diffuse, regional, grouped, linear, segmental. [[242]](#r242)
-- BI-RADS 3: malignancy ≤2%, assigned only after diagnostic work-up, never directly from screening. [[243]](#r243)
-- Eligible: circumscribed round or oval noncalcified solid mass, at least 75% of margin visible, no suspicious feature. [[243]](#r243)
-- BI-RADS 3 follow-up at 6 and 12 months from recall, then continue if stable. [[243]](#r243)
-- The 5th edition US lexicon had no “nonmass” term; v2025 adds non-mass lesion, in line with the Japanese guideline. [[5]](#r5)[[244]](#r244)
+- Distribution: diffuse, regional, grouped, linear, segmental. [[244]](#r244)
+- BI-RADS 3: malignancy ≤2%, assigned only after diagnostic work-up, never directly from screening. [[245]](#r245)
+- Eligible: circumscribed round or oval noncalcified solid mass, at least 75% of margin visible, no suspicious feature. [[245]](#r245)
+- BI-RADS 3 follow-up at 6 and 12 months from recall, then continue if stable. [[245]](#r245)
+- The 5th edition US lexicon had no “nonmass” term; v2025 adds non-mass lesion, in line with the Japanese guideline. [[5]](#r5)[[246]](#r246)
 
 ### BI-RADS v2025: what’s new
 
@@ -1077,21 +1077,21 @@ C and D = dense breasts [[240]](#r240)
 
 [[5]](#r5)
 
-- EUSOBI 2026 on contrast-enhanced mammography: strongest evidence for screening recalls and dense breasts; MRI remains better for some indications. [[245]](#r245)
+- EUSOBI 2026 on contrast-enhanced mammography: strongest evidence for screening recalls and dense breasts; MRI remains better for some indications. [[247]](#r247)
 
 ### Breast MRI and CEM
 
-- Premenopausal women: schedule MRI on days 5–12 of the menstrual cycle. [[246]](#r246)
-- Interpret morphology together with kinetics; silicone-specific sequences are the most accurate for implant rupture. [[246]](#r246)
-- CEM: iodinated contrast 1.5 mL/kg; low-energy images resemble standard mammography; high energy about 45 kVp exploits the iodine K-edge. [[247]](#r247)
-- CEM adds the descriptor lesion conspicuity (low, moderate, high), which correlates with malignancy. [[247]](#r247)
+- Premenopausal women: schedule MRI on days 5–12 of the menstrual cycle. [[248]](#r248)
+- Interpret morphology together with kinetics; silicone-specific sequences are the most accurate for implant rupture. [[248]](#r248)
+- CEM: iodinated contrast 1.5 mL/kg; low-energy images resemble standard mammography; high energy about 45 kVp exploits the iodine K-edge. [[249]](#r249)
+- CEM adds the descriptor lesion conspicuity (low, moderate, high), which correlates with malignancy. [[249]](#r249)
 
 ### Male breast and biopsy
 
-- Most male breast masses are benign, chiefly gynecomastia: nodular, dendritic (>1 year, irreversible), diffuse glandular. [[248]](#r248)
-- Male breast cancer risk factors: BRCA2 mutation, Klinefelter syndrome, liver disease, prior radiation. [[248]](#r248)
-- Radiologic–pathologic correlation is mandatory after MRI-guided biopsy. [[249]](#r249)
-- DBT-guided biopsy may succeed more often than stereotactic biopsy, and faster. [[241]](#r241)
+- Most male breast masses are benign, chiefly gynecomastia: nodular, dendritic (>1 year, irreversible), diffuse glandular. [[250]](#r250)
+- Male breast cancer risk factors: BRCA2 mutation, Klinefelter syndrome, liver disease, prior radiation. [[250]](#r250)
+- Radiologic–pathologic correlation is mandatory after MRI-guided biopsy. [[251]](#r251)
+- DBT-guided biopsy may succeed more often than stereotactic biopsy, and faster. [[243]](#r243)
 
 <a id="us"></a>
 
@@ -1099,8 +1099,8 @@ C and D = dense breasts [[240]](#r240)
 
 ### Thyroid: ACR TI-RADS
 
-- Work up incidental nodules only with high-risk imaging features or clinical indicators, using a validated system (ACR TI-RADS or EU-TIRADS) for FNA decisions. [[250]](#r250)
-- Focal thyroid uptake on 1–2.5% of PET/CT; pooled malignancy risk 34.6%. [[250]](#r250)
+- Work up incidental nodules only with high-risk imaging features or clinical indicators, using a validated system (ACR TI-RADS or EU-TIRADS) for FNA decisions. [[252]](#r252)
+- Focal thyroid uptake on 1–2.5% of PET/CT; pooled malignancy risk 34.6%. [[252]](#r252)
 
 | Feature | Points |
 |---|---|
@@ -1110,7 +1110,7 @@ C and D = dense breasts [[240]](#r240)
 | Margin | 0 smooth or ill-defined; 2 lobulated or irregular; 3 extrathyroidal extension |
 | Echogenic foci (additive) | 0 none or large comet tail; 1 macrocalcification; 2 peripheral; 3 punctate |
 
-[[251]](#r251)[[252]](#r252)
+[[253]](#r253)[[254]](#r254)
 
 
 | Level | Points | FNA | Follow-up |
@@ -1121,7 +1121,7 @@ C and D = dense breasts [[240]](#r240)
 | TR4 | 4–6 | ≥1.5 cm | ≥1 cm |
 | TR5 | ≥7 | ≥1 cm | ≥0.5 cm |
 
-[[251]](#r251)[[252]](#r252)
+[[253]](#r253)[[254]](#r254)
 
 
 ### Vascular
@@ -1136,21 +1136,21 @@ C and D = dense breasts [[240]](#r240)
 | Near occlusion | Velocity unreliable | Markedly narrowed lumen |
 | Total occlusion | No flow | No patent lumen |
 
-[[253]](#r253)
+[[255]](#r255)
 
-- If PSV may be unreliable, use the ICA/CCA PSV ratio and end-diastolic velocity. [[253]](#r253)
-- NASCET compares with the distal normal ICA; ECST with the original carotid bulb. [[254]](#r254)
-- DVT: complete duplex from thigh to ankle is recommended over limited compression of thigh and knee. [[255]](#r255)
-- Residual material after the acute phase is “chronic postthrombotic change”, to avoid overtreatment as new thrombus. [[255]](#r255)
+- If PSV may be unreliable, use the ICA/CCA PSV ratio and end-diastolic velocity. [[255]](#r255)
+- NASCET compares with the distal normal ICA; ECST with the original carotid bulb. [[256]](#r256)
+- DVT: complete duplex from thigh to ankle is recommended over limited compression of thigh and knee. [[257]](#r257)
+- Residual material after the acute phase is “chronic postthrombotic change”, to avoid overtreatment as new thrombus. [[257]](#r257)
 
 ### Liver, scrotum and early pregnancy
 
-- Liver elastography (SRU): vendor-neutral “rule of four” for ARFI estimates the likelihood of compensated advanced chronic liver disease. [[256]](#r256)
-- After hepatitis B or C treatment, use the change from the value at viral clearance, not the absolute value. [[256]](#r256)
-- Testicular torsion: Doppler sensitivity about 85–90%, so visible flow does not exclude it. [[257]](#r257)
-- Testicular microlithiasis: diffuse or focal punctate echogenic foci without shadowing. [[257]](#r257)
-- First-trimester lexicon: “early pregnancy loss” replaces “pregnancy failure”; “cardiac activity” is preferred to “heartbeat” or “viable”. [[258]](#r258)
-- Cesarean scar implantation is classified as ectopic. [[258]](#r258) No intrauterine or ectopic pregnancy on transvaginal US = pregnancy of unknown location. [[258]](#r258)
+- Liver elastography (SRU): vendor-neutral “rule of four” for ARFI estimates the likelihood of compensated advanced chronic liver disease. [[258]](#r258)
+- After hepatitis B or C treatment, use the change from the value at viral clearance, not the absolute value. [[258]](#r258)
+- Testicular torsion: Doppler sensitivity about 85–90%, so visible flow does not exclude it. [[259]](#r259)
+- Testicular microlithiasis: diffuse or focal punctate echogenic foci without shadowing. [[259]](#r259)
+- First-trimester lexicon: “early pregnancy loss” replaces “pregnancy failure”; “cardiac activity” is preferred to “heartbeat” or “viable”. [[260]](#r260)
+- Cesarean scar implantation is classified as ectopic. [[260]](#r260) No intrauterine or ectopic pregnancy on transvaginal US = pregnancy of unknown location. [[260]](#r260)
 
 <a id="ir"></a>
 
@@ -1158,10 +1158,10 @@ C and D = dense breasts [[240]](#r240)
 
 ### Preprocedural assessment and safety
 
-- SIR 2019: low and high bleeding risk procedures. [[259]](#r259)[[260]](#r260) Low risk: no routine tests; INR up to about 3.0 acceptable; transfuse platelets if &lt;20,000. [[259]](#r259)[[260]](#r260)
-- Low risk: do not withhold aspirin or clopidogrel; most anticoagulants can restart about 24 h after the procedure. [[259]](#r259)
-- Chronic liver disease, high-risk procedure: INR ≤2.5, platelets if &lt;30,000, fibrinogen >100 mg/dL. [[260]](#r260)
-- SIR adverse event classification standardizes recording and research of complications. [[261]](#r261)
+- SIR 2019: low and high bleeding risk procedures. [[261]](#r261)[[262]](#r262) Low risk: no routine tests; INR up to about 3.0 acceptable; transfuse platelets if &lt;20,000. [[261]](#r261)[[262]](#r262)
+- Low risk: do not withhold aspirin or clopidogrel; most anticoagulants can restart about 24 h after the procedure. [[261]](#r261)
+- Chronic liver disease, high-risk procedure: INR ≤2.5, platelets if &lt;30,000, fibrinogen >100 mg/dL. [[262]](#r262)
+- SIR adverse event classification standardizes recording and research of complications. [[263]](#r263)
 
 ### HCC treatment
 
@@ -1172,27 +1172,27 @@ C and D = dense breasts [[240]](#r240)
 | B | Multinodular beyond stage A, no vascular invasion, PS 0 |
 | C | Vascular invasion or extrahepatic spread, PS ≤2, adequate liver function |
 
-[[262]](#r262)
+[[264]](#r264)
 
-- HCC ≤3 cm: ablation can match resection survival with less invasiveness and cost. [[262]](#r262)
-- TACE works less well for tumors above 8–10 cm. [[262]](#r262) TARE may be considered for a single tumor ≤8 cm. [[262]](#r262)
-- Postembolization syndrome: fever, nausea, fatigue, anorexia, abdominal pain; self-limited, a common cause of prolonged stay after TACE. [[263]](#r263)
+- HCC ≤3 cm: ablation can match resection survival with less invasiveness and cost. [[264]](#r264)
+- TACE works less well for tumors above 8–10 cm. [[264]](#r264) TARE may be considered for a single tumor ≤8 cm. [[264]](#r264)
+- Postembolization syndrome: fever, nausea, fatigue, anorexia, abdominal pain; self-limited, a common cause of prolonged stay after TACE. [[265]](#r265)
 
 ### Portal hypertension: TIPS
 
-- Absolute contraindications: stage C or D heart failure, severe untreated valve disease, moderate–severe pulmonary hypertension, uncontrolled infection, refractory encephalopathy, anatomic barriers (e.g. multiple liver lesions). [[264]](#r264)
-- Cross-sectional imaging and echocardiography are needed beforehand. [[264]](#r264)
-- ePTFE-covered stents beat bare stents for patency, ascites control and prevention of rebleeding. [[264]](#r264)
-- Portosystemic gradient: use free hepatic vein or IVC pressure as the systemic value, not right atrial pressure. [[264]](#r264)
-- Early Doppler after a covered stent is limited by microbubbles and not routinely advised. [[264]](#r264)
+- Absolute contraindications: stage C or D heart failure, severe untreated valve disease, moderate–severe pulmonary hypertension, uncontrolled infection, refractory encephalopathy, anatomic barriers (e.g. multiple liver lesions). [[266]](#r266)
+- Cross-sectional imaging and echocardiography are needed beforehand. [[266]](#r266)
+- ePTFE-covered stents beat bare stents for patency, ascites control and prevention of rebleeding. [[266]](#r266)
+- Portosystemic gradient: use free hepatic vein or IVC pressure as the systemic value, not right atrial pressure. [[266]](#r266)
+- Early Doppler after a covered stent is limited by microbubbles and not routinely advised. [[266]](#r266)
 
 ### Biliary and urinary drainage
 
-- PTBD: significant bleeding about 2–2.5% in most series; risk rises with central puncture, so choose a peripheral duct. [[265]](#r265)
-- Without ductal dilatation, success falls from about 95% to about 65%; 18G needles bleed more than 21–22G. [[265]](#r265)
-- Pullback cholangiogram filling only peripheral ducts (absent central ducts) is an indirect sign of hepatic artery injury. [[265]](#r265)
-- If no arterial source is found, withdraw the drain over a wire and repeat angiography: releasing tamponade can reveal it. [[265]](#r265)
-- Percutaneous nephrostomy began for obstructive hydronephrosis and is now also used in nondilated systems. [[266]](#r266)
+- PTBD: significant bleeding about 2–2.5% in most series; risk rises with central puncture, so choose a peripheral duct. [[267]](#r267)
+- Without ductal dilatation, success falls from about 95% to about 65%; 18G needles bleed more than 21–22G. [[267]](#r267)
+- Pullback cholangiogram filling only peripheral ducts (absent central ducts) is an indirect sign of hepatic artery injury. [[267]](#r267)
+- If no arterial source is found, withdraw the drain over a wire and repeat angiography: releasing tamponade can reveal it. [[267]](#r267)
+- Percutaneous nephrostomy began for obstructive hydronephrosis and is now also used in nondilated systems. [[268]](#r268)
 
 ### Biopsy and embolization
 
@@ -1205,10 +1205,10 @@ C and D = dense breasts [[240]](#r240)
 | Pneumothorax needing intervention | 5.6% | 4.3% |
 | Pulmonary hemorrhage | 18.0% | 6.4% |
 
-[[267]](#r267)
+[[269]](#r269)
 
-- Bronchial artery embolization is the most effective way to stop massive hemoptysis, with >75% immediate control; recurrence is common in progressive lung disease; spinal cord ischemia is rare but serious. [[268]](#r268)
-- Treat type I and III endoleaks promptly; no consensus for type II. [[126]](#r126)
+- Bronchial artery embolization is the most effective way to stop massive hemoptysis, with >75% immediate control; recurrence is common in progressive lung disease; spinal cord ischemia is rare but serious. [[270]](#r270)
+- Treat type I and III endoleaks promptly; no consensus for type II. [[128]](#r128)
 
 <a id="refs"></a>
 
@@ -1244,11 +1244,11 @@ C and D = dense breasts [[240]](#r240)
 28. <a id="r28"></a>[ESR Essentials: assessing the radiological response of liver metastases to systemic therapy-practice recommendations by the European Society of Gastrointestinal and Abdominal Radiology](<https://pubmed.ncbi.nlm.nih.gov/40185923/>). Dioguardi Burgio et al. Eur Radiol 2025;35:6516-6526 [doi:10.1007/s00330-025-11540-1](https://doi.org/10.1007/s00330-025-11540-1)（核對依據：摘要）
 29. <a id="r29"></a>[Imaging in staging, treatment planning, and monitoring of hepatocellular carcinoma for local and locoregional therapies: consensus recommendations from EORTC and ESGAR](<https://pubmed.ncbi.nlm.nih.gov/40410331/>). Öcal et al. Eur Radiol 2026;36:597-606 [doi:10.1007/s00330-025-11699-7](https://doi.org/10.1007/s00330-025-11699-7)（核對依據：全文）
 30. <a id="r30"></a>[Guidelines for Diagnosis, Reporting and Management of Intraductal Papillary Neoplasm of the Bile Duct (IPNB): Recommendations of Bangkok Consensus Meeting](<https://pubmed.ncbi.nlm.nih.gov/43049212/>). Luvira et al. J Hepatobiliary Pancreat Sci 2026;: [doi:10.1002/jhbp.70224](https://doi.org/10.1002/jhbp.70224)（核對依據：摘要）
-31. <a id="r31"></a>[American Cancer Society guideline for the early detection of prostate cancer, 2026](<https://pubmed.ncbi.nlm.nih.gov/43018083/>). Hoffman et al. CA Cancer J Clin 2026;76: [doi:10.3322/caac.70112](https://doi.org/10.3322/caac.70112)（核對依據：摘要）
+31. <a id="r31"></a>[American Cancer Society guideline for the early detection of prostate cancer, 2026](<https://pubmed.ncbi.nlm.nih.gov/43018083/>). Hoffman et al. CA Cancer J Clin 2026;76: [doi:10.3322/caac.70112](https://doi.org/10.3322/caac.70112)（核對依據：全文）
 32. <a id="r32"></a>[Delphi consensus of specialist radiologists on imaging criteria for gadolinium contrast use and whole-body MRI in prostate cancer](<https://pubmed.ncbi.nlm.nih.gov/42681263/>). Onwuharine et al. Insights Imaging 2026;17: [doi:10.1186/s13244-026-02388-0](https://doi.org/10.1186/s13244-026-02388-0)（核對依據：全文）
 33. <a id="r33"></a>[ACR Appropriateness Criteria® Penetrating Trauma-Abdomen and Pelvis: Update 2026](<https://pubmed.ncbi.nlm.nih.gov/41863524/>). Expert Panel on Urologic Imaging et al. J Am Coll Radiol 2026;23:1666-1674 [doi:10.1016/j.jacr.2026.02.022](https://doi.org/10.1016/j.jacr.2026.02.022)（核對依據：摘要）
 34. <a id="r34"></a>[ACR Appropriateness Criteria® Pretreatment Evaluation and Follow-Up of Endometrial Cancer: 2026 Update](<https://pubmed.ncbi.nlm.nih.gov/42955038/>). Expert Panel on GYN and OB Imaging et al. J Am Coll Radiol 2026;23:2396-2412 [doi:10.1016/j.jacr.2026.09.018](https://doi.org/10.1016/j.jacr.2026.09.018)（核對依據：摘要）
-35. <a id="r35"></a>[Diagnosis and management of adenomyosis and its impact on ART-an international expert consensus from GynFoch 2025](<https://pubmed.ncbi.nlm.nih.gov/43102288/>). Vallée et al. Facts Views Vis Obgyn 2026;18:15-35 [doi:10.52054/FVVO.2026.261511](https://doi.org/10.52054/FVVO.2026.261511)（核對依據：摘要）
+35. <a id="r35"></a>[Diagnosis and management of adenomyosis and its impact on ART-an international expert consensus from GynFoch 2025](<https://pubmed.ncbi.nlm.nih.gov/43102288/>). Vallée et al. Facts Views Vis Obgyn 2026;18:15-35 [doi:10.52054/FVVO.2026.261511](https://doi.org/10.52054/FVVO.2026.261511)（核對依據：全文）
 36. <a id="r36"></a>[ACR Appropriateness Criteria® Suspected Osteomyelitis of the Foot in Patients With Diabetes Mellitus: 2025 Update](<https://pubmed.ncbi.nlm.nih.gov/41193054/>). Expert Panel on Musculoskeletal Imaging et al. J Am Coll Radiol 2025;22:S713-S737 [doi:10.1016/j.jacr.2025.08.031](https://doi.org/10.1016/j.jacr.2025.08.031)（核對依據：摘要）
 37. <a id="r37"></a>[Radiological diagnosis of malignant spinal cord compression syndrome: Consensus document from SENR, SERAU, SERME, SERAM](<https://pubmed.ncbi.nlm.nih.gov/40412852/>). Pérez Lara et al. Radiologia (Engl Ed) 2025;67:384-394 [doi:10.1016/j.rxeng.2024.12.001](https://doi.org/10.1016/j.rxeng.2024.12.001)（核對依據：摘要）
 38. <a id="r38"></a>[ESR Essentials: imaging of common paediatric pulmonary diseases-practice recommendations by the European Society of Paediatric Radiology](<https://pubmed.ncbi.nlm.nih.gov/39881039/>). Lovrenski et al. Eur Radiol 2025;35:5037-5052 [doi:10.1007/s00330-024-11268-4](https://doi.org/10.1007/s00330-024-11268-4)（核對依據：全文）
@@ -1297,10 +1297,10 @@ C and D = dense breasts [[240]](#r240)
 81. <a id="r81"></a>[Safety of positive gastrointestinal contrast media. Updated guidelines by the ESUR Contrast Media Safety Committee](<https://pubmed.ncbi.nlm.nih.gov/41817705/>). Sebastià et al. Eur Radiol 2026;36:6007-6013 [doi:10.1007/s00330-026-12399-6](https://doi.org/10.1007/s00330-026-12399-6)（核對依據：全文）
 82. <a id="r82"></a>[A Critical Review of Alberta Stroke Program Early CT Score for Evaluation of Acute Stroke Imaging](<https://pubmed.ncbi.nlm.nih.gov/28127292/>). Schröder et al. Front Neurol 2016;7:245 [doi:10.3389/fneur.2016.00245](https://doi.org/10.3389/fneur.2016.00245)（核對依據：全文）
 83. <a id="r83"></a>[Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct](<https://pubmed.ncbi.nlm.nih.gov/29129157/>). Nogueira et al. N Engl J Med 2018;378:11-21 [doi:10.1056/NEJMoa1706442](https://doi.org/10.1056/NEJMoa1706442)（核對依據：摘要）
-84. <a id="r84"></a>[Thrombectomy for Stroke at 6 to 16 Hours with Selection by Perfusion Imaging](<https://pubmed.ncbi.nlm.nih.gov/29364767/>). Albers et al. N Engl J Med 2018;378:708-718 [doi:10.1056/NEJMoa1713973](https://doi.org/10.1056/NEJMoa1713973)（核對依據：摘要）
+84. <a id="r84"></a>[Thrombectomy for Stroke at 6 to 16 Hours with Selection by Perfusion Imaging](<https://pubmed.ncbi.nlm.nih.gov/29364767/>). Albers et al. N Engl J Med 2018;378:708-718 [doi:10.1056/NEJMoa1713973](https://doi.org/10.1056/NEJMoa1713973)（核對依據：全文）
 85. <a id="r85"></a>[The Scandinavian Neurotrauma Committee 2026 guidelines for initial management of minimal, mild and moderate head injuries in adults: a systematic review, meta-analysis and modified Delphi consensus study](<https://pubmed.ncbi.nlm.nih.gov/43034829/>). Yang et al. Lancet Reg Health Eur 2027;72:101911 [doi:10.1016/j.lanepe.2026.101911](https://doi.org/10.1016/j.lanepe.2026.101911)（核對依據：全文）
-86. <a id="r86"></a>[Susceptibility-weighted imaging in intracranial hemorrhage: not all bleeds are black](<https://pubmed.ncbi.nlm.nih.gov/35766940/>). Weerink et al. Br J Radiol 2023;96:20220304 [doi:10.1259/bjr.20220304](https://doi.org/10.1259/bjr.20220304)（核對依據：摘要與網路摘錄）
-87. <a id="r87"></a>[Neuro-imaging in intracerebral hemorrhage: updates and knowledge gaps](<https://pubmed.ncbi.nlm.nih.gov/38784090/>). Penckofer et al. Front Neurosci 2024;18:1408288 [doi:10.3389/fnins.2024.1408288](https://doi.org/10.3389/fnins.2024.1408288)（核對依據：摘要與網路摘錄）
+86. <a id="r86"></a>[Susceptibility-weighted imaging in intracranial hemorrhage: not all bleeds are black](<https://pubmed.ncbi.nlm.nih.gov/35766940/>). Weerink et al. Br J Radiol 2023;96:20220304 [doi:10.1259/bjr.20220304](https://doi.org/10.1259/bjr.20220304)（核對依據：全文）
+87. <a id="r87"></a>[Neuro-imaging in intracerebral hemorrhage: updates and knowledge gaps](<https://pubmed.ncbi.nlm.nih.gov/38784090/>). Penckofer et al. Front Neurosci 2024;18:1408288 [doi:10.3389/fnins.2024.1408288](https://doi.org/10.3389/fnins.2024.1408288)（核對依據：全文）
 88. <a id="r88"></a>[MRI appearance of intracranial hemorrhage](<https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/1-cns/mri-appearance-of-intracranial-hemorrhage>). University of Washington（核對依據：網頁）
 89. <a id="r89"></a>[Imaging of Spontaneous Intracerebral Hemorrhage](<https://pubmed.ncbi.nlm.nih.gov/33902874/>). Jain et al. Neuroimaging Clin N Am 2021;31:193-203 [doi:10.1016/j.nic.2021.02.003](https://doi.org/10.1016/j.nic.2021.02.003)（核對依據：全文）
 90. <a id="r90"></a>[The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre, retrospective, MRI-neuropathology diagnostic accuracy study](<https://pubmed.ncbi.nlm.nih.gov/35841910/>). Charidimou et al. Lancet Neurol 2022;21:714-725 [doi:10.1016/S1474-4422(22)00208-3](https://doi.org/10.1016/S1474-4422(22)00208-3)（核對依據：全文）
@@ -1318,7 +1318,7 @@ C and D = dense breasts [[240]](#r240)
 102. <a id="r102"></a>[ACR Neck Imaging Reporting and Data Systems (NI-RADS): A White Paper of the ACR NI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/29983244/>). Aiken et al. J Am Coll Radiol 2018;15:1097-1108 [doi:10.1016/j.jacr.2018.05.006](https://doi.org/10.1016/j.jacr.2018.05.006)（核對依據：摘要）
 103. <a id="r103"></a>[ACR Neck Imaging Reporting and Data System for MRI Version 2025](<https://pubmed.ncbi.nlm.nih.gov/40754125/>). Bunch et al. J Am Coll Radiol 2025;22:1325-1336 [doi:10.1016/j.jacr.2025.07.023](https://doi.org/10.1016/j.jacr.2025.07.023)（核對依據：摘要）
 104. <a id="r104"></a>[Lumbar disc nomenclature: version 2.0: Recommendations of the combined task forces of the North American Spine Society, the American Society of Spine Radiology and the American Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/24768732/>). Fardon et al. Spine J 2014;14:2525-45 [doi:10.1016/j.spinee.2014.04.022](https://doi.org/10.1016/j.spinee.2014.04.022)（核對依據：摘要）
-105. <a id="r105"></a>[Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017](<https://pubmed.ncbi.nlm.nih.gov/28240562/>). MacMahon et al. Radiology 2017;284:228-243 [doi:10.1148/radiol.2017161659](https://doi.org/10.1148/radiol.2017161659)（核對依據：摘要與網路摘錄）
+105. <a id="r105"></a>[Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017](<https://pubmed.ncbi.nlm.nih.gov/28240562/>). MacMahon et al. Radiology 2017;284:228-243 [doi:10.1148/radiol.2017161659](https://doi.org/10.1148/radiol.2017161659)（核對依據：摘要；細節由並列來源核對）
 106. <a id="r106"></a>[Fleischner guidelines for pulmonary nodules 2017（整理表）](<https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/4-chest/fleischner-guidelines-for-pulmonary-nodules-2017>). University of Washington（核對依據：網頁）
 107. <a id="r107"></a>[Fleischner Society 2017 Guidelines（整理表）](<https://www.nygh.on.ca/wp-content/uploads/2024/03/3133_Fleischner_Society_2017_Guidelines.pdf>). North York General Hospital（核對依據：網頁）
 108. <a id="r108"></a>[Management of pulmonary nodules](<https://pubmed.ncbi.nlm.nih.gov/33178935/>). McNulty et al. BJR Open 2019;1:20180051 [doi:10.1259/bjro.20180051](https://doi.org/10.1259/bjro.20180051)（核對依據：全文）
@@ -1332,153 +1332,155 @@ C and D = dense breasts [[240]](#r240)
 116. <a id="r116"></a>[Active pulmonary tuberculosis: something old, something new, something borrowed, something blue](<https://pubmed.ncbi.nlm.nih.gov/35001143/>). Wetscherek et al. Insights Imaging 2022;13:3 [doi:10.1186/s13244-021-01138-8](https://doi.org/10.1186/s13244-021-01138-8)（核對依據：全文）
 117. <a id="r117"></a>[Typical and atypical manifestations of intrathoracic sarcoidosis](<https://pubmed.ncbi.nlm.nih.gov/19885319/>). Park et al. Korean J Radiol 2009;10:623-31 [doi:10.3348/kjr.2009.10.6.623](https://doi.org/10.3348/kjr.2009.10.6.623)（核對依據：全文）
 118. <a id="r118"></a>[ITMIG Classification of Mediastinal Compartments and Multidisciplinary Approach to Mediastinal Masses](<https://pubmed.ncbi.nlm.nih.gov/28129068/>). Carter et al. Radiographics 2017;37:413-436 [doi:10.1148/rg.2017160095](https://doi.org/10.1148/rg.2017160095)（核對依據：摘要）
-119. <a id="r119"></a>[CAD-RADS™ 2.0 - 2022 Coronary Artery Disease - Reporting and Data System An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the American College of Radiology (ACR) and the North America Society of Cardiovascular Imaging (NASCI)](<https://pubmed.ncbi.nlm.nih.gov/36339062/>). Cury et al. Radiol Cardiothorac Imaging 2022;4:e220183 [doi:10.1148/ryct.220183](https://doi.org/10.1148/ryct.220183)（核對依據：摘要與網路摘錄）
-120. <a id="r120"></a>[Prognostic Value of Coronary CTA in Stable Chest Pain: CAD-RADS, CAC, and Cardiovascular Events in PROMISE](<https://pubmed.ncbi.nlm.nih.gov/31734213/>). Bittner et al. JACC Cardiovasc Imaging 2020;13:1534-1545 [doi:10.1016/j.jcmg.2019.09.012](https://doi.org/10.1016/j.jcmg.2019.09.012)（核對依據：摘要與網路摘錄）
-121. <a id="r121"></a>[CAD-RADS 初版與 2.0 版比較表](<https://doi.org/10.3348/jksr.2025.0122>). J Korean Soc Radiol，doi 10.3348/jksr.2025.0122（核對依據：網頁）
-122. <a id="r122"></a>[Quantification of coronary artery calcium using ultrafast computed tomography](<https://pubmed.ncbi.nlm.nih.gov/2407762/>). Agatston et al. J Am Coll Cardiol 1990;15:827-32 [doi:10.1016/0735-1097(90)90282-t](https://doi.org/10.1016/0735-1097(90)90282-t)（核對依據：摘要）
-123. <a id="r123"></a>[The role of multidetector-row CT in the diagnosis, classification and management of acute aortic syndrome](<https://pubmed.ncbi.nlm.nih.gov/25083552/>). Abbas et al. Br J Radiol 2014;87:20140354 [doi:10.1259/bjr.20140354](https://doi.org/10.1259/bjr.20140354)（核對依據：摘要）
-124. <a id="r124"></a>[Emerging Concepts in Intramural Hematoma Imaging](<https://pubmed.ncbi.nlm.nih.gov/27163587/>). Gutschow et al. Radiographics 2016;36:660-74 [doi:10.1148/rg.2016150094](https://doi.org/10.1148/rg.2016150094)（核對依據：摘要與網路摘錄）
-125. <a id="r125"></a>[Multi-detector computed tomography in the diagnosis and management of acute aortic syndromes](<https://pubmed.ncbi.nlm.nih.gov/24976936/>). Hallinan et al. World J Radiol 2014;6:355-65 [doi:10.4329/wjr.v6.i6.355](https://doi.org/10.4329/wjr.v6.i6.355)（核對依據：摘要）
-126. <a id="r126"></a>[Imaging modalities for endoleak surveillance](<https://pubmed.ncbi.nlm.nih.gov/34145780/>). Williams et al. J Med Radiat Sci 2021;68:446-452 [doi:10.1002/jmrs.522](https://doi.org/10.1002/jmrs.522)（核對依據：全文）
-127. <a id="r127"></a>[Updates on Cardiac MRI and PET Imaging for the Diagnosis and Monitoring of Cardiac Sarcoidosis](<https://pubmed.ncbi.nlm.nih.gov/40873372/>). Oyama-Manabe et al. Korean J Radiol 2025;26:804-816 [doi:10.3348/kjr.2025.0148](https://doi.org/10.3348/kjr.2025.0148)（核對依據：全文）
-128. <a id="r128"></a>[Cardiovascular Magnetic Resonance in Nonischemic Myocardial Inflammation: Expert Recommendations](<https://pubmed.ncbi.nlm.nih.gov/30545455/>). Ferreira et al. J Am Coll Cardiol 2018;72:3158-3176 [doi:10.1016/j.jacc.2018.09.072](https://doi.org/10.1016/j.jacc.2018.09.072)（核對依據：摘要）
-129. <a id="r129"></a>[Utilities and Limitations of Cardiac Magnetic Resonance Imaging in Dilated Cardiomyopathy](<https://pubmed.ncbi.nlm.nih.gov/38016680/>). Cha et al. Korean J Radiol 2023;24:1200-1220 [doi:10.3348/kjr.2023.0531](https://doi.org/10.3348/kjr.2023.0531)（核對依據：全文）
-130. <a id="r130"></a>[Phenotypes of hypertrophic cardiomyopathy. An illustrative review of MRI findings](<https://pubmed.ncbi.nlm.nih.gov/30350182/>). Soler et al. Insights Imaging 2018;9:1007-1020 [doi:10.1007/s13244-018-0656-8](https://doi.org/10.1007/s13244-018-0656-8)（核對依據：全文）
-131. <a id="r131"></a>[2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](<https://pubmed.ncbi.nlm.nih.gov/43186068/>). Ommen et al. Circulation 2026;: [doi:10.1161/CIR.0000000000001499](https://doi.org/10.1161/CIR.0000000000001499)（核對依據：摘要與網路摘錄）
-132. <a id="r132"></a>[ACC/AHA Reaffirms HCM Guideline With One Addition](<https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/14/17/03/ACC-AHA-Reaffirms-HCM-Guideline-With-One-Addition>). American College of Cardiology，2026 年 12 月 14 日（核對依據：網頁）
-133. <a id="r133"></a>[Segmental approach to imaging of congenital heart disease](<https://pubmed.ncbi.nlm.nih.gov/20228325/>). Lapierre et al. Radiographics 2010;30:397-411 [doi:10.1148/rg.302095112](https://doi.org/10.1148/rg.302095112)（核對依據：摘要）
-134. <a id="r134"></a>[Describing congenital heart disease by using three-part segmental notation](<https://pubmed.ncbi.nlm.nih.gov/23479719/>). Schallert et al. Radiographics 2013;33:E33-46 [doi:10.1148/rg.332125086](https://doi.org/10.1148/rg.332125086)（核對依據：摘要）
-135. <a id="r135"></a>[Classic imaging signs of congenital cardiovascular abnormalities](<https://pubmed.ncbi.nlm.nih.gov/17848694/>). Ferguson et al. Radiographics 2007;27:1323-34 [doi:10.1148/rg.275065148](https://doi.org/10.1148/rg.275065148)（核對依據：摘要）
-136. <a id="r136"></a>[Chest Radiography Pearls in Select Adult Congenital Heart Disease](<https://pubmed.ncbi.nlm.nih.gov/38673024/>). Schiavone et al. J Pers Med 2024;14: [doi:10.3390/jpm14040397](https://doi.org/10.3390/jpm14040397)（核對依據：全文）
-137. <a id="r137"></a>[Multimodality Imaging Approach in Diagnosis and Follow-Up of Aortic Coarctation in Adulthood](<https://pubmed.ncbi.nlm.nih.gov/41682631/>). La Mura et al. J Clin Med 2026;15: [doi:10.3390/jcm15030949](https://doi.org/10.3390/jcm15030949)（核對依據：摘要）
-138. <a id="r138"></a>[Congenital Variants and Anomalies of the Aortic Arch](<https://pubmed.ncbi.nlm.nih.gov/27860551/>). Hanneman et al. Radiographics 2017;37:32-51 [doi:10.1148/rg.2017160033](https://doi.org/10.1148/rg.2017160033)（核對依據：摘要）
-139. <a id="r139"></a>[Multimodality Imaging of Transposition of the Great Arteries](<https://pubmed.ncbi.nlm.nih.gov/33481689/>). Canan et al. Radiographics 2021;41:338-360 [doi:10.1148/rg.2021200069](https://doi.org/10.1148/rg.2021200069)（核對依據：摘要）
-140. <a id="r140"></a>[Cardiovascular MR imaging of conotruncal anomalies](<https://pubmed.ncbi.nlm.nih.gov/20631369/>). Frank et al. Radiographics 2010;30:1069-94 [doi:10.1148/rg.304095158](https://doi.org/10.1148/rg.304095158)（核對依據：摘要）
-141. <a id="r141"></a>[Role of CT in the Pre- and Postoperative Assessment of Conotruncal Anomalies](<https://pubmed.ncbi.nlm.nih.gov/35923747/>). Kumar et al. Radiol Cardiothorac Imaging 2022;4:e210089 [doi:10.1148/ryct.210089](https://doi.org/10.1148/ryct.210089)（核對依據：摘要）
-142. <a id="r142"></a>[CT and MRI for Repaired Complex Adult Congenital Heart Diseases](<https://pubmed.ncbi.nlm.nih.gov/33289363/>). Siripornpitak et al. Korean J Radiol 2021;22:308-323 [doi:10.3348/kjr.2020.0895](https://doi.org/10.3348/kjr.2020.0895)（核對依據：全文）
-143. <a id="r143"></a>[Cardiac MR imaging assessment following tetralogy of fallot repair](<https://pubmed.ncbi.nlm.nih.gov/16418252/>). Norton et al. Radiographics 2006;26:197-211 [doi:10.1148/rg.261055064](https://doi.org/10.1148/rg.261055064)（核對依據：摘要）
-144. <a id="r144"></a>[Palliative Procedures for Congenital Heart Disease: Imaging Findings and Complications](<https://pubmed.ncbi.nlm.nih.gov/36952254/>). Rajiah et al. Radiographics 2023;43:e220049 [doi:10.1148/rg.220049](https://doi.org/10.1148/rg.220049)（核對依據：摘要）
-145. <a id="r145"></a>[Imaging congenital heart disease in adults](<https://pubmed.ncbi.nlm.nih.gov/22723533/>). Kilner Br J Radiol 2011;84 Spec No 3:S258-68 [doi:10.1259/bjr/74240815](https://doi.org/10.1259/bjr/74240815)（核對依據：摘要）
-146. <a id="r146"></a>[Multimodality Imaging in Presurgical Evaluation of Total Anomalous Pulmonary Venous Connection: Single-Center Practice Variability and a Systematic Review of Diagnostic Error](<https://pubmed.ncbi.nlm.nih.gov/40490224/>). Stanley et al. J Am Soc Echocardiogr 2025;38:924-931 [doi:10.1016/j.echo.2025.05.020](https://doi.org/10.1016/j.echo.2025.05.020)（核對依據：摘要）
-147. <a id="r147"></a>[LI-RADS v2017 for liver nodules: how we read and report](<https://pubmed.ncbi.nlm.nih.gov/29690933/>). Schima et al. Cancer Imaging 2018;18:14 [doi:10.1186/s40644-018-0149-5](https://doi.org/10.1186/s40644-018-0149-5)（核對依據：全文）
-148. <a id="r148"></a>[LI-RADS 綜論（納入與排除條件表）](<https://www.thieme-connect.de/products/ejournals/html/10.1055/s-0043-1774305>). Thieme，doi 10.1055/s-0043-1774305（核對依據：網頁）
-149. <a id="r149"></a>[CT/MRI LI-RADS v2018 Core](<https://acr.org/-/media/ACR/Files/RADS/LI-RADS/LI-RADS-2018-Core>). American College of Radiology（核對依據：網頁）
-150. <a id="r150"></a>[Liver Imaging Reporting and Data System (LI-RADS) Version 2018: Imaging of Hepatocellular Carcinoma in At-Risk Patients](<https://pubmed.ncbi.nlm.nih.gov/30251931/>). Chernyak et al. Radiology 2018;289:816-830 [doi:10.1148/radiol.2018181494](https://doi.org/10.1148/radiol.2018181494)（核對依據：摘要與網路摘錄）
-151. <a id="r151"></a>[The 2024 LI-RADS treatment response update: practical reporting after non-radiation and radiation locoregional therapies for hepatocellular carcinoma](<https://pubmed.ncbi.nlm.nih.gov/42045702/>). Lučev Insights Imaging 2026;17: [doi:10.1186/s13244-026-02290-9](https://doi.org/10.1186/s13244-026-02290-9)（核對依據：全文）
-152. <a id="r152"></a>[Spectrum of liver lesions hyperintense on hepatobiliary phase: an approach by clinical setting](<https://pubmed.ncbi.nlm.nih.gov/33432491/>). Vernuccio et al. Insights Imaging 2021;12:8 [doi:10.1186/s13244-020-00928-w](https://doi.org/10.1186/s13244-020-00928-w)（核對依據：全文）
-153. <a id="r153"></a>[Genotype-phenotype correlations in hepatocellular adenoma: an update of MRI findings](<https://pubmed.ncbi.nlm.nih.gov/24509184/>). Thomeer et al. Diagn Interv Radiol 2014;20:193-9 [doi:10.5152/dir.2013.13315](https://doi.org/10.5152/dir.2013.13315)（核對依據：摘要）
-154. <a id="r154"></a>[Imaging features and management of focal liver lesions](<https://pubmed.ncbi.nlm.nih.gov/38983841/>). Kahraman et al. World J Radiol 2024;16:139-167 [doi:10.4329/wjr.v16.i6.139](https://doi.org/10.4329/wjr.v16.i6.139)（核對依據：全文）
-155. <a id="r155"></a>[Liver fat quantification: where do we stand?](<https://pubmed.ncbi.nlm.nih.gov/33025153/>). Starekova et al. Abdom Radiol (NY) 2020;45:3386-3399 [doi:10.1007/s00261-020-02783-1](https://doi.org/10.1007/s00261-020-02783-1)（核對依據：全文）
-156. <a id="r156"></a>[Management of Incidentally Detected Gallbladder Polyps: Society of Radiologists in Ultrasound Consensus Conference Recommendations](<https://pubmed.ncbi.nlm.nih.gov/35787200/>). Kamaya et al. Radiology 2022;305:277-289 [doi:10.1148/radiol.213079](https://doi.org/10.1148/radiol.213079)（核對依據：摘要）
-157. <a id="r157"></a>[Gallbladder polyps and adenomyomatosis](<https://pubmed.ncbi.nlm.nih.gov/35731858/>). Riddell et al. Br J Radiol 2023;96:20220115 [doi:10.1259/bjr.20220115](https://doi.org/10.1259/bjr.20220115)（核對依據：全文）
-158. <a id="r158"></a>[Gallbladder adenomyomatosis: imaging findings, tricks and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/28127678/>). Bonatti et al. Insights Imaging 2017;8:243-253 [doi:10.1007/s13244-017-0544-7](https://doi.org/10.1007/s13244-017-0544-7)（核對依據：摘要）
-159. <a id="r159"></a>[Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis (with videos)](<https://pubmed.ncbi.nlm.nih.gov/29032636/>). Yokoe et al. J Hepatobiliary Pancreat Sci 2018;25:41-54 [doi:10.1002/jhbp.515](https://doi.org/10.1002/jhbp.515)（核對依據：摘要）
-160. <a id="r160"></a>[Imaging lexicon for acute pancreatitis: 2012 Atlanta Classification revisited](<https://pubmed.ncbi.nlm.nih.gov/26224684/>). Sureka et al. Gastroenterol Rep (Oxf) 2016;4:16-23 [doi:10.1093/gastro/gov036](https://doi.org/10.1093/gastro/gov036)（核對依據：全文）
-161. <a id="r161"></a>[Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus](<https://pubmed.ncbi.nlm.nih.gov/23100216/>). Banks et al. Gut 2013;62:102-11 [doi:10.1136/gutjnl-2012-302779](https://doi.org/10.1136/gutjnl-2012-302779)（核對依據：摘要）
-162. <a id="r162"></a>[Severity assessment of acute pancreatitis using CT severity index and modified CT severity index: Correlation with clinical outcomes and severity grading as per the Revised Atlanta Classification](<https://pubmed.ncbi.nlm.nih.gov/28744075/>). Sahu et al. Indian J Radiol Imaging 2017;27:152-160 [doi:10.4103/ijri.IJRI_300_16](https://doi.org/10.4103/ijri.IJRI_300_16)（核對依據：全文）
-163. <a id="r163"></a>[Cystic pancreatic lesions: MR imaging findings and management](<https://pubmed.ncbi.nlm.nih.gov/34374885/>). Morana et al. Insights Imaging 2021;12:115 [doi:10.1186/s13244-021-01060-z](https://doi.org/10.1186/s13244-021-01060-z)（核對依據：摘要）
-164. <a id="r164"></a>[The utilization of imaging features in the management of intraductal papillary mucinous neoplasms](<https://pubmed.ncbi.nlm.nih.gov/25202326/>). Palmucci et al. Gastroenterol Res Pract 2014;2014:765451 [doi:10.1155/2014/765451](https://doi.org/10.1155/2014/765451)（核對依據：摘要）
-165. <a id="r165"></a>[International evidence-based Kyoto guidelines for the management of intraductal papillary mucinous neoplasm of the pancreas](<https://pubmed.ncbi.nlm.nih.gov/38182527/>). Ohtsuka et al. Pancreatology 2024;24:255-270 [doi:10.1016/j.pan.2023.12.009](https://doi.org/10.1016/j.pan.2023.12.009)（核對依據：摘要）
-166. <a id="r166"></a>[Pancreatic ductal adenocarcinoma radiology reporting template: consensus statement of the Society of Abdominal Radiology and the American Pancreatic Association](<https://pubmed.ncbi.nlm.nih.gov/24354378/>). Al-Hawary et al. Radiology 2014;270:248-60 [doi:10.1148/radiol.13131184](https://doi.org/10.1148/radiol.13131184)（核對依據：摘要）
-167. <a id="r167"></a>[Updates on Imaging Assessment of Pancreatic Cancer for Determining Anatomic and Biologic Resectability](<https://pubmed.ncbi.nlm.nih.gov/42252995/>). Lee et al. Korean J Radiol 2026;27:634-651 [doi:10.3348/kjr.2026.0341](https://doi.org/10.3348/kjr.2026.0341)（核對依據：全文）
-168. <a id="r168"></a>[Imaging diagnosis and staging of pancreatic ductal adenocarcinoma: a comprehensive review](<https://pubmed.ncbi.nlm.nih.gov/32335790/>). Elbanna et al. Insights Imaging 2020;11:58 [doi:10.1186/s13244-020-00861-y](https://doi.org/10.1186/s13244-020-00861-y)（核對依據：全文）
-169. <a id="r169"></a>[Applicability of current NCCN Guidelines for pancreatic adenocarcinoma resectability: analysis and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/29392370/>). Garces-Descovich et al. Abdom Radiol (NY) 2018;43:314-322 [doi:10.1007/s00261-018-1459-6](https://doi.org/10.1007/s00261-018-1459-6)（核對依據：摘要）
-170. <a id="r170"></a>[Many faces of acute bowel ischemia: overview of radiologic staging](<https://pubmed.ncbi.nlm.nih.gov/33914188/>). Davarpanah et al. Insights Imaging 2021;12:56 [doi:10.1186/s13244-021-00985-9](https://doi.org/10.1186/s13244-021-00985-9)（核對依據：全文）
-171. <a id="r171"></a>[Diagnosis of colonic volvulus: findings on multidetector CT with three-dimensional reconstructions](<https://pubmed.ncbi.nlm.nih.gov/20965909/>). Vandendries et al. Br J Radiol 2010;83:983-90 [doi:10.1259/bjr/35714052](https://doi.org/10.1259/bjr/35714052)（核對依據：摘要）
-172. <a id="r172"></a>[SAR Consensus Recommendations for Defining Small Bowel Crohn Disease Strictures at CT and MR Enterography](<https://pubmed.ncbi.nlm.nih.gov/40662968/>). Dane et al. Radiology 2025;316:e243123 [doi:10.1148/radiol.243123](https://doi.org/10.1148/radiol.243123)（核對依據：摘要）
-173. <a id="r173"></a>[Small Bowel Crohn Disease at CT and MR Enterography: Imaging Atlas and Glossary of Terms](<https://pubmed.ncbi.nlm.nih.gov/31951512/>). Guglielmo et al. Radiographics 2020;40:354-375 [doi:10.1148/rg.2020190091](https://doi.org/10.1148/rg.2020190091)（核對依據：摘要）
-174. <a id="r174"></a>[CT Colonography Reporting and Data System (C-RADS): Version 2023 Update](<https://pubmed.ncbi.nlm.nih.gov/38289209/>). Yee et al. Radiology 2024;310:e232007 [doi:10.1148/radiol.232007](https://doi.org/10.1148/radiol.232007)（核對依據：摘要）
-175. <a id="r175"></a>[MRI of rectal cancer-relevant anatomy and staging key points](<https://pubmed.ncbi.nlm.nih.gov/32880782/>). Santiago et al. Insights Imaging 2020;11:100 [doi:10.1186/s13244-020-00890-7](https://doi.org/10.1186/s13244-020-00890-7)（核對依據：全文）
-176. <a id="r176"></a>[Bosniak Classification of Cystic Renal Masses, Version 2019: An Update Proposal and Needs Assessment](<https://pubmed.ncbi.nlm.nih.gov/31210616/>). Silverman et al. Radiology 2019;292:475-488 [doi:10.1148/radiol.2019182646](https://doi.org/10.1148/radiol.2019182646)（核對依據：摘要與網路摘錄）
-177. <a id="r177"></a>[Bosniak Classification of Cystic Renal Masses, Version 2019: A Pictorial Guide to Clinical Use](<https://pubmed.ncbi.nlm.nih.gov/33861647/>). Schieda et al. Radiographics 2021;41:814-828 [doi:10.1148/rg.2021200160](https://doi.org/10.1148/rg.2021200160)（核對依據：摘要與網路摘錄）
-178. <a id="r178"></a>[Diagnostic performance of the Bosniak classification, version 2019 for cystic renal masses: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/36330503/>). Zhang et al. Front Oncol 2022;12:931592 [doi:10.3389/fonc.2022.931592](https://doi.org/10.3389/fonc.2022.931592)（核對依據：全文）
+119. <a id="r119"></a>[(Plaque characterization and individualized risk assessment)](<https://pubmed.ncbi.nlm.nih.gov/39532741/>). Brendel et al. Radiologie (Heidelb) 2024;64:946-955 [doi:10.1007/s00117-024-01385-y](https://doi.org/10.1007/s00117-024-01385-y)（核對依據：全文）
+120. <a id="r120"></a>[Coronary computed tomography angiography for clinical practice](<https://pubmed.ncbi.nlm.nih.gov/38453814/>). Yoshida et al. Jpn J Radiol 2024;42:555-580 [doi:10.1007/s11604-024-01543-1](https://doi.org/10.1007/s11604-024-01543-1)（核對依據：全文）
+121. <a id="r121"></a>[CAD-RADS™ 2.0 - 2022 Coronary Artery Disease - Reporting and Data System An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the American College of Radiology (ACR) and the North America Society of Cardiovascular Imaging (NASCI)](<https://pubmed.ncbi.nlm.nih.gov/36339062/>). Cury et al. Radiol Cardiothorac Imaging 2022;4:e220183 [doi:10.1148/ryct.220183](https://doi.org/10.1148/ryct.220183)（核對依據：摘要與網路摘錄）
+122. <a id="r122"></a>[CAD-RADS 2.0 分級與修飾詞](<https://doi.org/10.3348/jksr.2025.0122>). J Korean Soc Radiol，doi 10.3348/jksr.2025.0122（核對依據：網頁）
+123. <a id="r123"></a>[Quantification of coronary artery calcium using ultrafast computed tomography](<https://pubmed.ncbi.nlm.nih.gov/2407762/>). Agatston et al. J Am Coll Cardiol 1990;15:827-32 [doi:10.1016/0735-1097(90)90282-t](https://doi.org/10.1016/0735-1097(90)90282-t)（核對依據：摘要）
+124. <a id="r124"></a>[The role of multidetector-row CT in the diagnosis, classification and management of acute aortic syndrome](<https://pubmed.ncbi.nlm.nih.gov/25083552/>). Abbas et al. Br J Radiol 2014;87:20140354 [doi:10.1259/bjr.20140354](https://doi.org/10.1259/bjr.20140354)（核對依據：摘要）
+125. <a id="r125"></a>[Modernizing Aortic Dissection Classification in the Era of Endovascular and Hybrid Repair: Implications for Radiology Reporting](<https://pubmed.ncbi.nlm.nih.gov/42225572/>). Soon et al. Korean J Radiol 2026;27:518-531 [doi:10.3348/kjr.2025.1511](https://doi.org/10.3348/kjr.2025.1511)（核對依據：全文）
+126. <a id="r126"></a>[Emerging Concepts in Intramural Hematoma Imaging](<https://pubmed.ncbi.nlm.nih.gov/27163587/>). Gutschow et al. Radiographics 2016;36:660-74 [doi:10.1148/rg.2016150094](https://doi.org/10.1148/rg.2016150094)（核對依據：摘要與網路摘錄）
+127. <a id="r127"></a>[Multi-detector computed tomography in the diagnosis and management of acute aortic syndromes](<https://pubmed.ncbi.nlm.nih.gov/24976936/>). Hallinan et al. World J Radiol 2014;6:355-65 [doi:10.4329/wjr.v6.i6.355](https://doi.org/10.4329/wjr.v6.i6.355)（核對依據：摘要）
+128. <a id="r128"></a>[Imaging modalities for endoleak surveillance](<https://pubmed.ncbi.nlm.nih.gov/34145780/>). Williams et al. J Med Radiat Sci 2021;68:446-452 [doi:10.1002/jmrs.522](https://doi.org/10.1002/jmrs.522)（核對依據：全文）
+129. <a id="r129"></a>[Updates on Cardiac MRI and PET Imaging for the Diagnosis and Monitoring of Cardiac Sarcoidosis](<https://pubmed.ncbi.nlm.nih.gov/40873372/>). Oyama-Manabe et al. Korean J Radiol 2025;26:804-816 [doi:10.3348/kjr.2025.0148](https://doi.org/10.3348/kjr.2025.0148)（核對依據：全文）
+130. <a id="r130"></a>[Cardiovascular Magnetic Resonance in Nonischemic Myocardial Inflammation: Expert Recommendations](<https://pubmed.ncbi.nlm.nih.gov/30545455/>). Ferreira et al. J Am Coll Cardiol 2018;72:3158-3176 [doi:10.1016/j.jacc.2018.09.072](https://doi.org/10.1016/j.jacc.2018.09.072)（核對依據：摘要）
+131. <a id="r131"></a>[Utilities and Limitations of Cardiac Magnetic Resonance Imaging in Dilated Cardiomyopathy](<https://pubmed.ncbi.nlm.nih.gov/38016680/>). Cha et al. Korean J Radiol 2023;24:1200-1220 [doi:10.3348/kjr.2023.0531](https://doi.org/10.3348/kjr.2023.0531)（核對依據：全文）
+132. <a id="r132"></a>[Phenotypes of hypertrophic cardiomyopathy. An illustrative review of MRI findings](<https://pubmed.ncbi.nlm.nih.gov/30350182/>). Soler et al. Insights Imaging 2018;9:1007-1020 [doi:10.1007/s13244-018-0656-8](https://doi.org/10.1007/s13244-018-0656-8)（核對依據：全文）
+133. <a id="r133"></a>[ACC/AHA Reaffirms HCM Guideline With One Addition](<https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/14/17/03/ACC-AHA-Reaffirms-HCM-Guideline-With-One-Addition>). American College of Cardiology，2026 年 12 月 14 日（核對依據：網頁）
+134. <a id="r134"></a>[2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](<https://pubmed.ncbi.nlm.nih.gov/43186068/>). Ommen et al. Circulation 2026;: [doi:10.1161/CIR.0000000000001499](https://doi.org/10.1161/CIR.0000000000001499)（核對依據：摘要與網路摘錄）
+135. <a id="r135"></a>[Hypertrophic Cardiomyopathy guideline summary（6.3 CMR Imaging）](<https://www.guidelinecentral.com/guideline/309715/>). Guideline Central，AHA/ACC 指引建議摘要（核對依據：網頁）
+136. <a id="r136"></a>[Segmental approach to imaging of congenital heart disease](<https://pubmed.ncbi.nlm.nih.gov/20228325/>). Lapierre et al. Radiographics 2010;30:397-411 [doi:10.1148/rg.302095112](https://doi.org/10.1148/rg.302095112)（核對依據：摘要）
+137. <a id="r137"></a>[Describing congenital heart disease by using three-part segmental notation](<https://pubmed.ncbi.nlm.nih.gov/23479719/>). Schallert et al. Radiographics 2013;33:E33-46 [doi:10.1148/rg.332125086](https://doi.org/10.1148/rg.332125086)（核對依據：摘要）
+138. <a id="r138"></a>[Classic imaging signs of congenital cardiovascular abnormalities](<https://pubmed.ncbi.nlm.nih.gov/17848694/>). Ferguson et al. Radiographics 2007;27:1323-34 [doi:10.1148/rg.275065148](https://doi.org/10.1148/rg.275065148)（核對依據：摘要）
+139. <a id="r139"></a>[Chest Radiography Pearls in Select Adult Congenital Heart Disease](<https://pubmed.ncbi.nlm.nih.gov/38673024/>). Schiavone et al. J Pers Med 2024;14: [doi:10.3390/jpm14040397](https://doi.org/10.3390/jpm14040397)（核對依據：全文）
+140. <a id="r140"></a>[Multimodality Imaging Approach in Diagnosis and Follow-Up of Aortic Coarctation in Adulthood](<https://pubmed.ncbi.nlm.nih.gov/41682631/>). La Mura et al. J Clin Med 2026;15: [doi:10.3390/jcm15030949](https://doi.org/10.3390/jcm15030949)（核對依據：全文）
+141. <a id="r141"></a>[Congenital Variants and Anomalies of the Aortic Arch](<https://pubmed.ncbi.nlm.nih.gov/27860551/>). Hanneman et al. Radiographics 2017;37:32-51 [doi:10.1148/rg.2017160033](https://doi.org/10.1148/rg.2017160033)（核對依據：摘要）
+142. <a id="r142"></a>[Multimodality Imaging of Transposition of the Great Arteries](<https://pubmed.ncbi.nlm.nih.gov/33481689/>). Canan et al. Radiographics 2021;41:338-360 [doi:10.1148/rg.2021200069](https://doi.org/10.1148/rg.2021200069)（核對依據：摘要）
+143. <a id="r143"></a>[Cardiovascular MR imaging of conotruncal anomalies](<https://pubmed.ncbi.nlm.nih.gov/20631369/>). Frank et al. Radiographics 2010;30:1069-94 [doi:10.1148/rg.304095158](https://doi.org/10.1148/rg.304095158)（核對依據：摘要）
+144. <a id="r144"></a>[Role of CT in the Pre- and Postoperative Assessment of Conotruncal Anomalies](<https://pubmed.ncbi.nlm.nih.gov/35923747/>). Kumar et al. Radiol Cardiothorac Imaging 2022;4:e210089 [doi:10.1148/ryct.210089](https://doi.org/10.1148/ryct.210089)（核對依據：摘要）
+145. <a id="r145"></a>[CT and MRI for Repaired Complex Adult Congenital Heart Diseases](<https://pubmed.ncbi.nlm.nih.gov/33289363/>). Siripornpitak et al. Korean J Radiol 2021;22:308-323 [doi:10.3348/kjr.2020.0895](https://doi.org/10.3348/kjr.2020.0895)（核對依據：全文）
+146. <a id="r146"></a>[Cardiac MR imaging assessment following tetralogy of fallot repair](<https://pubmed.ncbi.nlm.nih.gov/16418252/>). Norton et al. Radiographics 2006;26:197-211 [doi:10.1148/rg.261055064](https://doi.org/10.1148/rg.261055064)（核對依據：摘要）
+147. <a id="r147"></a>[Palliative Procedures for Congenital Heart Disease: Imaging Findings and Complications](<https://pubmed.ncbi.nlm.nih.gov/36952254/>). Rajiah et al. Radiographics 2023;43:e220049 [doi:10.1148/rg.220049](https://doi.org/10.1148/rg.220049)（核對依據：摘要）
+148. <a id="r148"></a>[Imaging congenital heart disease in adults](<https://pubmed.ncbi.nlm.nih.gov/22723533/>). Kilner Br J Radiol 2011;84 Spec No 3:S258-68 [doi:10.1259/bjr/74240815](https://doi.org/10.1259/bjr/74240815)（核對依據：摘要）
+149. <a id="r149"></a>[Multimodality Imaging in Presurgical Evaluation of Total Anomalous Pulmonary Venous Connection: Single-Center Practice Variability and a Systematic Review of Diagnostic Error](<https://pubmed.ncbi.nlm.nih.gov/40490224/>). Stanley et al. J Am Soc Echocardiogr 2025;38:924-931 [doi:10.1016/j.echo.2025.05.020](https://doi.org/10.1016/j.echo.2025.05.020)（核對依據：全文）
+150. <a id="r150"></a>[LI-RADS v2017 for liver nodules: how we read and report](<https://pubmed.ncbi.nlm.nih.gov/29690933/>). Schima et al. Cancer Imaging 2018;18:14 [doi:10.1186/s40644-018-0149-5](https://doi.org/10.1186/s40644-018-0149-5)（核對依據：全文）
+151. <a id="r151"></a>[LI-RADS 綜論（納入與排除條件表）](<https://www.thieme-connect.de/products/ejournals/html/10.1055/s-0043-1774305>). Thieme，doi 10.1055/s-0043-1774305（核對依據：網頁）
+152. <a id="r152"></a>[CT/MRI LI-RADS v2018 Core](<https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/LI-RADS/LI-RADS-CT-MRI-2018-Core.pdf>). American College of Radiology（核對依據：網頁）
+153. <a id="r153"></a>[Liver Imaging Reporting and Data System (LI-RADS) Version 2018: Imaging of Hepatocellular Carcinoma in At-Risk Patients](<https://pubmed.ncbi.nlm.nih.gov/30251931/>). Chernyak et al. Radiology 2018;289:816-830 [doi:10.1148/radiol.2018181494](https://doi.org/10.1148/radiol.2018181494)（核對依據：全文）
+154. <a id="r154"></a>[The 2024 LI-RADS treatment response update: practical reporting after non-radiation and radiation locoregional therapies for hepatocellular carcinoma](<https://pubmed.ncbi.nlm.nih.gov/42045702/>). Lučev Insights Imaging 2026;17: [doi:10.1186/s13244-026-02290-9](https://doi.org/10.1186/s13244-026-02290-9)（核對依據：全文）
+155. <a id="r155"></a>[Spectrum of liver lesions hyperintense on hepatobiliary phase: an approach by clinical setting](<https://pubmed.ncbi.nlm.nih.gov/33432491/>). Vernuccio et al. Insights Imaging 2021;12:8 [doi:10.1186/s13244-020-00928-w](https://doi.org/10.1186/s13244-020-00928-w)（核對依據：全文）
+156. <a id="r156"></a>[Genotype-phenotype correlations in hepatocellular adenoma: an update of MRI findings](<https://pubmed.ncbi.nlm.nih.gov/24509184/>). Thomeer et al. Diagn Interv Radiol 2014;20:193-9 [doi:10.5152/dir.2013.13315](https://doi.org/10.5152/dir.2013.13315)（核對依據：摘要）
+157. <a id="r157"></a>[Imaging features and management of focal liver lesions](<https://pubmed.ncbi.nlm.nih.gov/38983841/>). Kahraman et al. World J Radiol 2024;16:139-167 [doi:10.4329/wjr.v16.i6.139](https://doi.org/10.4329/wjr.v16.i6.139)（核對依據：全文）
+158. <a id="r158"></a>[Liver fat quantification: where do we stand?](<https://pubmed.ncbi.nlm.nih.gov/33025153/>). Starekova et al. Abdom Radiol (NY) 2020;45:3386-3399 [doi:10.1007/s00261-020-02783-1](https://doi.org/10.1007/s00261-020-02783-1)（核對依據：全文）
+159. <a id="r159"></a>[Management of Incidentally Detected Gallbladder Polyps: Society of Radiologists in Ultrasound Consensus Conference Recommendations](<https://pubmed.ncbi.nlm.nih.gov/35787200/>). Kamaya et al. Radiology 2022;305:277-289 [doi:10.1148/radiol.213079](https://doi.org/10.1148/radiol.213079)（核對依據：摘要）
+160. <a id="r160"></a>[Gallbladder polyps and adenomyomatosis](<https://pubmed.ncbi.nlm.nih.gov/35731858/>). Riddell et al. Br J Radiol 2023;96:20220115 [doi:10.1259/bjr.20220115](https://doi.org/10.1259/bjr.20220115)（核對依據：全文）
+161. <a id="r161"></a>[Gallbladder adenomyomatosis: imaging findings, tricks and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/28127678/>). Bonatti et al. Insights Imaging 2017;8:243-253 [doi:10.1007/s13244-017-0544-7](https://doi.org/10.1007/s13244-017-0544-7)（核對依據：全文）
+162. <a id="r162"></a>[Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis (with videos)](<https://pubmed.ncbi.nlm.nih.gov/29032636/>). Yokoe et al. J Hepatobiliary Pancreat Sci 2018;25:41-54 [doi:10.1002/jhbp.515](https://doi.org/10.1002/jhbp.515)（核對依據：摘要）
+163. <a id="r163"></a>[Imaging lexicon for acute pancreatitis: 2012 Atlanta Classification revisited](<https://pubmed.ncbi.nlm.nih.gov/26224684/>). Sureka et al. Gastroenterol Rep (Oxf) 2016;4:16-23 [doi:10.1093/gastro/gov036](https://doi.org/10.1093/gastro/gov036)（核對依據：全文）
+164. <a id="r164"></a>[Classification of acute pancreatitis--2012: revision of the Atlanta classification and definitions by international consensus](<https://pubmed.ncbi.nlm.nih.gov/23100216/>). Banks et al. Gut 2013;62:102-11 [doi:10.1136/gutjnl-2012-302779](https://doi.org/10.1136/gutjnl-2012-302779)（核對依據：摘要；細節由並列來源核對）
+165. <a id="r165"></a>[Severity assessment of acute pancreatitis using CT severity index and modified CT severity index: Correlation with clinical outcomes and severity grading as per the Revised Atlanta Classification](<https://pubmed.ncbi.nlm.nih.gov/28744075/>). Sahu et al. Indian J Radiol Imaging 2017;27:152-160 [doi:10.4103/ijri.IJRI_300_16](https://doi.org/10.4103/ijri.IJRI_300_16)（核對依據：全文）
+166. <a id="r166"></a>[Cystic pancreatic lesions: MR imaging findings and management](<https://pubmed.ncbi.nlm.nih.gov/34374885/>). Morana et al. Insights Imaging 2021;12:115 [doi:10.1186/s13244-021-01060-z](https://doi.org/10.1186/s13244-021-01060-z)（核對依據：全文）
+167. <a id="r167"></a>[The utilization of imaging features in the management of intraductal papillary mucinous neoplasms](<https://pubmed.ncbi.nlm.nih.gov/25202326/>). Palmucci et al. Gastroenterol Res Pract 2014;2014:765451 [doi:10.1155/2014/765451](https://doi.org/10.1155/2014/765451)（核對依據：全文）
+168. <a id="r168"></a>[International evidence-based Kyoto guidelines for the management of intraductal papillary mucinous neoplasm of the pancreas](<https://pubmed.ncbi.nlm.nih.gov/38182527/>). Ohtsuka et al. Pancreatology 2024;24:255-270 [doi:10.1016/j.pan.2023.12.009](https://doi.org/10.1016/j.pan.2023.12.009)（核對依據：摘要）
+169. <a id="r169"></a>[Pancreatic ductal adenocarcinoma radiology reporting template: consensus statement of the Society of Abdominal Radiology and the American Pancreatic Association](<https://pubmed.ncbi.nlm.nih.gov/24354378/>). Al-Hawary et al. Radiology 2014;270:248-60 [doi:10.1148/radiol.13131184](https://doi.org/10.1148/radiol.13131184)（核對依據：摘要）
+170. <a id="r170"></a>[Updates on Imaging Assessment of Pancreatic Cancer for Determining Anatomic and Biologic Resectability](<https://pubmed.ncbi.nlm.nih.gov/42252995/>). Lee et al. Korean J Radiol 2026;27:634-651 [doi:10.3348/kjr.2026.0341](https://doi.org/10.3348/kjr.2026.0341)（核對依據：全文）
+171. <a id="r171"></a>[Imaging diagnosis and staging of pancreatic ductal adenocarcinoma: a comprehensive review](<https://pubmed.ncbi.nlm.nih.gov/32335790/>). Elbanna et al. Insights Imaging 2020;11:58 [doi:10.1186/s13244-020-00861-y](https://doi.org/10.1186/s13244-020-00861-y)（核對依據：全文）
+172. <a id="r172"></a>[Applicability of current NCCN Guidelines for pancreatic adenocarcinoma resectability: analysis and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/29392370/>). Garces-Descovich et al. Abdom Radiol (NY) 2018;43:314-322 [doi:10.1007/s00261-018-1459-6](https://doi.org/10.1007/s00261-018-1459-6)（核對依據：摘要）
+173. <a id="r173"></a>[Many faces of acute bowel ischemia: overview of radiologic staging](<https://pubmed.ncbi.nlm.nih.gov/33914188/>). Davarpanah et al. Insights Imaging 2021;12:56 [doi:10.1186/s13244-021-00985-9](https://doi.org/10.1186/s13244-021-00985-9)（核對依據：全文）
+174. <a id="r174"></a>[Diagnosis of colonic volvulus: findings on multidetector CT with three-dimensional reconstructions](<https://pubmed.ncbi.nlm.nih.gov/20965909/>). Vandendries et al. Br J Radiol 2010;83:983-90 [doi:10.1259/bjr/35714052](https://doi.org/10.1259/bjr/35714052)（核對依據：摘要）
+175. <a id="r175"></a>[SAR Consensus Recommendations for Defining Small Bowel Crohn Disease Strictures at CT and MR Enterography](<https://pubmed.ncbi.nlm.nih.gov/40662968/>). Dane et al. Radiology 2025;316:e243123 [doi:10.1148/radiol.243123](https://doi.org/10.1148/radiol.243123)（核對依據：摘要）
+176. <a id="r176"></a>[Small Bowel Crohn Disease at CT and MR Enterography: Imaging Atlas and Glossary of Terms](<https://pubmed.ncbi.nlm.nih.gov/31951512/>). Guglielmo et al. Radiographics 2020;40:354-375 [doi:10.1148/rg.2020190091](https://doi.org/10.1148/rg.2020190091)（核對依據：摘要）
+177. <a id="r177"></a>[CT Colonography Reporting and Data System (C-RADS): Version 2023 Update](<https://pubmed.ncbi.nlm.nih.gov/38289209/>). Yee et al. Radiology 2024;310:e232007 [doi:10.1148/radiol.232007](https://doi.org/10.1148/radiol.232007)（核對依據：摘要）
+178. <a id="r178"></a>[MRI of rectal cancer-relevant anatomy and staging key points](<https://pubmed.ncbi.nlm.nih.gov/32880782/>). Santiago et al. Insights Imaging 2020;11:100 [doi:10.1186/s13244-020-00890-7](https://doi.org/10.1186/s13244-020-00890-7)（核對依據：全文）
 179. <a id="r179"></a>[Bosniak Classification 2019](<https://radiologyassistant.nl/abdomen/kidney/bozniak-2019>). The Radiology Assistant（核對依據：網頁）
-180. <a id="r180"></a>[Renal cell carcinoma: histological classification and correlation with imaging findings](<https://pubmed.ncbi.nlm.nih.gov/26185343/>). Muglia et al. Radiol Bras 2015;48:166-74 [doi:10.1590/0100-3984.2013.1927](https://doi.org/10.1590/0100-3984.2013.1927)（核對依據：全文）
-181. <a id="r181"></a>[Renal trauma imaging: Diagnosis and management. A pictorial review](<https://pubmed.ncbi.nlm.nih.gov/24505221/>). Szmigielski et al. Pol J Radiol 2013;78:27-35 [doi:10.12659/PJR.889780](https://doi.org/10.12659/PJR.889780)（核對依據：摘要）
-182. <a id="r182"></a>[Imaging in Suspected Renal Colic: Systematic Review of the Literature and Multispecialty Consensus](<https://pubmed.ncbi.nlm.nih.gov/31402153/>). Moore et al. Ann Emerg Med 2019;74:391-399 [doi:10.1016/j.annemergmed.2019.04.021](https://doi.org/10.1016/j.annemergmed.2019.04.021)（核對依據：全文）
-183. <a id="r183"></a>[European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors](<https://pubmed.ncbi.nlm.nih.gov/37318239/>). Fassnacht et al. Eur J Endocrinol 2023;189:G1-G42 [doi:10.1093/ejendo/lvad066](https://doi.org/10.1093/ejendo/lvad066)（核對依據：摘要）
-184. <a id="r184"></a>[Washed up: the end of an era for adrenal incidentaloma CT](<https://pubmed.ncbi.nlm.nih.gov/40579670/>). Seow et al. Insights Imaging 2025;16:136 [doi:10.1186/s13244-025-02015-4](https://doi.org/10.1186/s13244-025-02015-4)（核對依據：全文）
-185. <a id="r185"></a>[Prostate Imaging Reporting and Data System Version 2.1: 2019 Update of Prostate Imaging Reporting and Data System Version 2](<https://pubmed.ncbi.nlm.nih.gov/30898406/>). Turkbey et al. Eur Urol 2019;76:340-351 [doi:10.1016/j.eururo.2019.02.033](https://doi.org/10.1016/j.eururo.2019.02.033)（核對依據：摘要）
-186. <a id="r186"></a>[(Prostate Imaging Reporting and Data System (PI-RADS) v 2.1: Overview and Critical Points)](<https://pubmed.ncbi.nlm.nih.gov/36818694/>). Kim J Korean Soc Radiol 2023;84:75-91 [doi:10.3348/jksr.2022.0169](https://doi.org/10.3348/jksr.2022.0169)（核對依據：全文）
-187. <a id="r187"></a>[Multiparametric Magnetic Resonance Imaging for Bladder Cancer: Development of VI-RADS (Vesical Imaging-Reporting And Data System)](<https://pubmed.ncbi.nlm.nih.gov/29755006/>). Panebianco et al. Eur Urol 2018;74:294-306 [doi:10.1016/j.eururo.2018.04.029](https://doi.org/10.1016/j.eururo.2018.04.029)（核對依據：全文）
-188. <a id="r188"></a>[O-RADS US v2022: An Update from the American College of Radiology's Ovarian-Adnexal Reporting and Data System US Committee](<https://pubmed.ncbi.nlm.nih.gov/37698472/>). Strachowski et al. Radiology 2023;308:e230685 [doi:10.1148/radiol.230685](https://doi.org/10.1148/radiol.230685)（核對依據：摘要）
-189. <a id="r189"></a>[O-RADS MRI Risk Stratification System: Guide for Assessing Adnexal Lesions from the ACR O-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/35040672/>). Sadowski et al. Radiology 2022;303:35-47 [doi:10.1148/radiol.204371](https://doi.org/10.1148/radiol.204371)（核對依據：摘要）
-190. <a id="r190"></a>[Cross-sectional imaging of acute gynaecologic disorders: CT and MRI findings with differential diagnosis-part I: corpus luteum and haemorrhagic ovarian cysts, genital causes of haemoperitoneum and adnexal torsion](<https://pubmed.ncbi.nlm.nih.gov/31853900/>). Tonolini et al. Insights Imaging 2019;10:119 [doi:10.1186/s13244-019-0808-5](https://doi.org/10.1186/s13244-019-0808-5)（核對依據：全文）
-191. <a id="r191"></a>[MRI for adenomyosis: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/28980163/>). Agostinho et al. Insights Imaging 2017;8:549-556 [doi:10.1007/s13244-017-0576-z](https://doi.org/10.1007/s13244-017-0576-z)（核對依據：全文）
-192. <a id="r192"></a>[Endometriosis: clinical features, MR imaging findings and pathologic correlation](<https://pubmed.ncbi.nlm.nih.gov/29450853/>). Foti et al. Insights Imaging 2018;9:149-172 [doi:10.1007/s13244-017-0591-0](https://doi.org/10.1007/s13244-017-0591-0)（核對依據：全文）
-193. <a id="r193"></a>[European society of urogenital radiology (ESUR) guidelines: MR imaging of pelvic endometriosis](<https://pubmed.ncbi.nlm.nih.gov/27921160/>). Bazot et al. Eur Radiol 2017;27:2765-2775 [doi:10.1007/s00330-016-4673-z](https://doi.org/10.1007/s00330-016-4673-z)（核對依據：全文）
-194. <a id="r194"></a>[FIGO staging of endometrial cancer: 2023](<https://pubmed.ncbi.nlm.nih.gov/37337978/>). Berek et al. Int J Gynaecol Obstet 2023;162:383-394 [doi:10.1002/ijgo.14923](https://doi.org/10.1002/ijgo.14923)（核對依據：摘要）
-195. <a id="r195"></a>[Endometrial Cancer: 2023 Revised FIGO Staging System and the Role of Imaging](<https://pubmed.ncbi.nlm.nih.gov/38791948/>). Menendez-Santos et al. Cancers (Basel) 2024;16: [doi:10.3390/cancers16101869](https://doi.org/10.3390/cancers16101869)（核對依據：全文）
-196. <a id="r196"></a>[Revised FIGO staging for carcinoma of the cervix uteri](<https://pubmed.ncbi.nlm.nih.gov/30656645/>). Bhatla et al. Int J Gynaecol Obstet 2019;145:129-135 [doi:10.1002/ijgo.12749](https://doi.org/10.1002/ijgo.12749)（核對依據：摘要）
-197. <a id="r197"></a>[Magnetic Resonance Imaging of Placenta Accreta Spectrum: A Step-by-Step Approach](<https://pubmed.ncbi.nlm.nih.gov/33169550/>). Srisajjakul et al. Korean J Radiol 2021;22:198-212 [doi:10.3348/kjr.2020.0580](https://doi.org/10.3348/kjr.2020.0580)（核對依據：全文）
-198. <a id="r198"></a>[Society of Skeletal Radiology- white paper. Guidelines for the diagnostic management of incidental solitary bone lesions on CT and MRI in adults: bone reporting and data system (Bone-RADS)](<https://pubmed.ncbi.nlm.nih.gov/35344076/>). Chang et al. Skeletal Radiol 2022;51:1743-1764 [doi:10.1007/s00256-022-04022-8](https://doi.org/10.1007/s00256-022-04022-8)（核對依據：全文）
-199. <a id="r199"></a>[Multi-modality imaging approach to bone tumors - State-of-the art](<https://pubmed.ncbi.nlm.nih.gov/31316240/>). Goyal et al. J Clin Orthop Trauma 2019;10:687-701 [doi:10.1016/j.jcot.2019.05.022](https://doi.org/10.1016/j.jcot.2019.05.022)（核對依據：摘要）
-200. <a id="r200"></a>[Bone tumors and tumorlike conditions: analysis with conventional radiography](<https://pubmed.ncbi.nlm.nih.gov/18223119/>). Miller Radiology 2008;246:662-74 [doi:10.1148/radiol.2463061038](https://doi.org/10.1148/radiol.2463061038)（核對依據：摘要）
-201. <a id="r201"></a>[Conventional radiography for the assessment of focal bone lesions of the appendicular skeleton: fundamental concepts in the modern imaging era](<https://pubmed.ncbi.nlm.nih.gov/39718620/>). Matcuk et al. Skeletal Radiol 2025;54:1391-1406 [doi:10.1007/s00256-024-04854-6](https://doi.org/10.1007/s00256-024-04854-6)（核對依據：全文）
-202. <a id="r202"></a>[A Modified Lodwick-Madewell Grading System for the Evaluation of Lytic Bone Lesions](<https://pubmed.ncbi.nlm.nih.gov/27070373/>). Caracciolo et al. AJR Am J Roentgenol 2016;207:150-6 [doi:10.2214/AJR.15.14368](https://doi.org/10.2214/AJR.15.14368)（核對依據：摘要）
-203. <a id="r203"></a>[The Lodwick classification for grading growth rate of lytic bone tumors: a decision tree approach](<https://pubmed.ncbi.nlm.nih.gov/34302499/>). Benndorf et al. Skeletal Radiol 2022;51:737-745 [doi:10.1007/s00256-021-03868-8](https://doi.org/10.1007/s00256-021-03868-8)（核對依據：全文）
-204. <a id="r204"></a>[Validation of the American College of Radiology Bone Reporting and Data System™ (ACR Bone-RADS™) for classifying osteolytic bone tumors](<https://pubmed.ncbi.nlm.nih.gov/39894855/>). Kim et al. Skeletal Radiol 2025;54:1841-1850 [doi:10.1007/s00256-025-04881-x](https://doi.org/10.1007/s00256-025-04881-x)（核對依據：摘要）
-205. <a id="r205"></a>[The imaging of osteomyelitis（Lee 2016, Quant Imaging Med Surg 6:184）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/>). PubMed Central（核對依據：網頁）
-206. <a id="r206"></a>[Fatty muscle degeneration in cuff ruptures. Pre- and postoperative evaluation by CT scan](<https://pubmed.ncbi.nlm.nih.gov/8020238/>). Goutallier et al. Clin Orthop Relat Res 1994;:78-83（核對依據：摘要）
-207. <a id="r207"></a>[Rotator cuff tear patterns: MRI appearance and its surgical relevance](<https://pubmed.ncbi.nlm.nih.gov/38411840/>). Yubran et al. Insights Imaging 2024;15:61 [doi:10.1186/s13244-024-01607-w](https://doi.org/10.1186/s13244-024-01607-w)（核對依據：全文）
-208. <a id="r208"></a>[Reporting knee meniscal tears: technical aspects, typical pitfalls and how to avoid them](<https://pubmed.ncbi.nlm.nih.gov/26883139/>). Bolog et al. Insights Imaging 2016;7:385-98 [doi:10.1007/s13244-016-0472-y](https://doi.org/10.1007/s13244-016-0472-y)（核對依據：全文）
-209. <a id="r209"></a>[Magnetic Resonance Imaging of Anterior Cruciate Ligament Injury](<https://pubmed.ncbi.nlm.nih.gov/39385973/>). Al Mohammad et al. Orthop Res Rev 2024;16:233-242 [doi:10.2147/ORR.S450336](https://doi.org/10.2147/ORR.S450336)（核對依據：全文）
-210. <a id="r210"></a>[Osteonecrosis of the Femoral Head: an Updated Review of ARCO on Pathogenesis, Staging and Treatment](<https://pubmed.ncbi.nlm.nih.gov/34155839/>). Hines et al. J Korean Med Sci 2021;36:e177 [doi:10.3346/jkms.2021.36.e177](https://doi.org/10.3346/jkms.2021.36.e177)（核對依據：全文）
-211. <a id="r211"></a>[Subchondral insufficiency fractures, subchondral insufficiency fractures with osteonecrosis, and other apparently spontaneous subchondral bone lesions of the knee-pathogenesis and diagnosis at imaging](<https://pubmed.ncbi.nlm.nih.gov/37782395/>). Malghem et al. Insights Imaging 2023;14:164 [doi:10.1186/s13244-023-01495-6](https://doi.org/10.1186/s13244-023-01495-6)（核對依據：全文）
-212. <a id="r212"></a>[Tibial stress reaction in runners. Correlation of clinical symptoms and scintigraphy with a new magnetic resonance imaging grading system](<https://pubmed.ncbi.nlm.nih.gov/7573660/>). Fredericson et al. Am J Sports Med 1995;23:472-81 [doi:10.1177/036354659502300418](https://doi.org/10.1177/036354659502300418)（核對依據：摘要）
-213. <a id="r213"></a>[Imaging of gout: an atlas](<https://pubmed.ncbi.nlm.nih.gov/40475075/>). Wali et al. Rheumatol Adv Pract 2025;9:rkaf051 [doi:10.1093/rap/rkaf051](https://doi.org/10.1093/rap/rkaf051)（核對依據：全文）
-214. <a id="r214"></a>[Role of diagnostic imaging in psoriatic arthritis: how, when, and why](<https://pubmed.ncbi.nlm.nih.gov/34432145/>). Crespo-Rodríguez et al. Insights Imaging 2021;12:121 [doi:10.1186/s13244-021-01035-0](https://doi.org/10.1186/s13244-021-01035-0)（核對依據：全文）
-215. <a id="r215"></a>[MRI lesions in the sacroiliac joints of patients with spondyloarthritis: an update of definitions and validation by the ASAS MRI working group](<https://pubmed.ncbi.nlm.nih.gov/31422357/>). Maksymowych et al. Ann Rheum Dis 2019;78:1550-1558 [doi:10.1136/annrheumdis-2019-215589](https://doi.org/10.1136/annrheumdis-2019-215589)（核對依據：摘要）
-216. <a id="r216"></a>[Towards a standardized reporting of the impact of magnetic resonance imaging on the decision-making of thoracolumbar fractures without neurological deficit: Conceptual framework and proposed methodology](<https://pubmed.ncbi.nlm.nih.gov/38590587/>). Aly et al. Brain Spine 2024;4:102787 [doi:10.1016/j.bas.2024.102787](https://doi.org/10.1016/j.bas.2024.102787)（核對依據：全文）
-217. <a id="r217"></a>[Current Trends in the Imaging Diagnosis of Neonatal Respiratory Distress Syndrome (NRDS): Chest X-ray Versus Lung Ultrasound](<https://pubmed.ncbi.nlm.nih.gov/39429372/>). Popa et al. Cureus 2024;16:e69787 [doi:10.7759/cureus.69787](https://doi.org/10.7759/cureus.69787)（核對依據：全文）
-218. <a id="r218"></a>[(Malrotation and Midgut Volvulus in Children: Diagnostic Approach, Imaging Findings, and Pitfalls)](<https://pubmed.ncbi.nlm.nih.gov/38362395/>). Kim et al. J Korean Soc Radiol 2024;85:124-137 [doi:10.3348/jksr.2023.0002](https://doi.org/10.3348/jksr.2023.0002)（核對依據：全文）
-219. <a id="r219"></a>[Magnetic Resonance Imaging in (Near-)Term Infants with Hypoxic-Ischemic Encephalopathy](<https://pubmed.ncbi.nlm.nih.gov/35328199/>). Parmentier et al. Diagnostics (Basel) 2022;12: [doi:10.3390/diagnostics12030645](https://doi.org/10.3390/diagnostics12030645)（核對依據：全文）
-220. <a id="r220"></a>[Imaging for Diagnosis and Assessment of Necrotizing Enterocolitis](<https://pubmed.ncbi.nlm.nih.gov/36864828/>). Mishra et al. Newborn (Clarksville) 2022;1:182-189 [doi:10.5005/jp-journals-11002-0002](https://doi.org/10.5005/jp-journals-11002-0002)（核對依據：全文）
-221. <a id="r221"></a>[Diagnostic imaging features of necrotizing enterocolitis: a narrative review](<https://pubmed.ncbi.nlm.nih.gov/28812000/>). Esposito et al. Quant Imaging Med Surg 2017;7:336-344 [doi:10.21037/qims.2017.03.01](https://doi.org/10.21037/qims.2017.03.01)（核對依據：摘要）
-222. <a id="r222"></a>[Radiographic predictors of disease severity in neonates and infants with necrotizing enterocolitis](<https://pubmed.ncbi.nlm.nih.gov/19843760/>). Coursey et al. AJR Am J Roentgenol 2009;193:1408-13 [doi:10.2214/AJR.08.2306](https://doi.org/10.2214/AJR.08.2306)（核對依據：摘要）
-223. <a id="r223"></a>[Point-of-care Ultrasound to Diagnose and Monitor the Course of Necrotizing Enterocolitis](<https://pubmed.ncbi.nlm.nih.gov/37974931/>). Chetan et al. Newborn (Clarksville) 2023;2:203-213 [doi:10.5005/jp-journals-11002-0070](https://doi.org/10.5005/jp-journals-11002-0070)（核對依據：全文）
-224. <a id="r224"></a>[Necrotizing enterocolitis: assessment of bowel viability with color doppler US](<https://pubmed.ncbi.nlm.nih.gov/15858098/>). Faingold et al. Radiology 2005;235:587-94 [doi:10.1148/radiol.2352031718](https://doi.org/10.1148/radiol.2352031718)（核對依據：摘要）
-225. <a id="r225"></a>[Sonographic and radiographic imaging features of the neonate with necrotizing enterocolitis: correlating findings with outcomes](<https://pubmed.ncbi.nlm.nih.gov/23771727/>). Muchantef et al. Pediatr Radiol 2013;43:1444-52 [doi:10.1007/s00247-013-2725-y](https://doi.org/10.1007/s00247-013-2725-y)（核對依據：摘要）
-226. <a id="r226"></a>[Necrotizing enterocolitis: review of state-of-the-art imaging findings with pathologic correlation](<https://pubmed.ncbi.nlm.nih.gov/17374854/>). Epelman et al. Radiographics 2007;27:285-305 [doi:10.1148/rg.272055098](https://doi.org/10.1148/rg.272055098)（核對依據：摘要）
-227. <a id="r227"></a>[Hypertrophic pyloric stenosis: tips and tricks for ultrasound diagnosis](<https://pubmed.ncbi.nlm.nih.gov/22696086/>). Costa Dias et al. Insights Imaging 2012;3:247-50 [doi:10.1007/s13244-012-0168-x](https://doi.org/10.1007/s13244-012-0168-x)（核對依據：全文）
-228. <a id="r228"></a>[Diagnostic Accuracy of Ultrasonography for Detection of Intussusception in Children; a Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/36919137/>). Rahmani et al. Arch Acad Emerg Med 2023;11:e24 [doi:10.22037/aaem.v11i1.1914](https://doi.org/10.22037/aaem.v11i1.1914)（核對依據：全文）
-229. <a id="r229"></a>[Ultrasound for the Diagnosis of Biliary Atresia: From Conventional Ultrasound to Artificial Intelligence](<https://pubmed.ncbi.nlm.nih.gov/35054217/>). Zhou et al. Diagnostics (Basel) 2021;12: [doi:10.3390/diagnostics12010051](https://doi.org/10.3390/diagnostics12010051)（核對依據：全文）
-230. <a id="r230"></a>[Multidisciplinary consensus on the classification of prenatal and postnatal urinary tract dilation (UTD classification system)](<https://pubmed.ncbi.nlm.nih.gov/25435247/>). Nguyen et al. J Pediatr Urol 2014;10:982-98 [doi:10.1016/j.jpurol.2014.10.002](https://doi.org/10.1016/j.jpurol.2014.10.002)（核對依據：摘要）
-231. <a id="r231"></a>[Imaging studies and biomarkers to detect clinically meaningful vesicoureteral reflux](<https://pubmed.ncbi.nlm.nih.gov/28612057/>). Prasad et al. Investig Clin Urol 2017;58:S23-S31 [doi:10.4111/icu.2017.58.S1.S23](https://doi.org/10.4111/icu.2017.58.S1.S23)（核對依據：全文）
-232. <a id="r232"></a>[Correlation between ultrasonic and radiographic imaging of developmental dysplasia of the hip](<https://pubmed.ncbi.nlm.nih.gov/30996739/>). Spaans et al. J Child Orthop 2019;13:155-160 [doi:10.1302/1863-2548.13.180165](https://doi.org/10.1302/1863-2548.13.180165)（核對依據：全文）
-233. <a id="r233"></a>[Diagnostic Accuracy of Ultrasonography Method of Graf in the detection of Developmental Dysplasia of the Hip: A Meta-Analysis and Systematic Review](<https://pubmed.ncbi.nlm.nih.gov/34239956/>). Chavoshi et al. Arch Bone Jt Surg 2021;9:297-305 [doi:10.22038/abjs.2021.55292.2755](https://doi.org/10.22038/abjs.2021.55292.2755)（核對依據：摘要）
-234. <a id="r234"></a>[Imaging of pediatric renal tumors: A COG Diagnostic Imaging Committee/SPR Oncology Committee White Paper focused on Wilms tumor and nephrogenic rests](<https://pubmed.ncbi.nlm.nih.gov/36308415/>). Artunduaga et al. Pediatr Blood Cancer 2023;70 Suppl 4:e30004 [doi:10.1002/pbc.30004](https://doi.org/10.1002/pbc.30004)（核對依據：全文）
-235. <a id="r235"></a>[Guidelines for imaging and staging of neuroblastic tumors: consensus report from the International Neuroblastoma Risk Group Project](<https://pubmed.ncbi.nlm.nih.gov/21586679/>). Brisse et al. Radiology 2011;261:243-57 [doi:10.1148/radiol.11101352](https://doi.org/10.1148/radiol.11101352)（核對依據：摘要）
-236. <a id="r236"></a>[Nuclear Medicine Imaging in Neuroblastoma: Current Status and New Developments](<https://pubmed.ncbi.nlm.nih.gov/33916640/>). Samim et al. J Pers Med 2021;11: [doi:10.3390/jpm11040270](https://doi.org/10.3390/jpm11040270)（核對依據：摘要）
-237. <a id="r237"></a>[2017 PRETEXT: radiologic staging system for primary hepatic malignancies of childhood revised for the Paediatric Hepatic International Tumour Trial (PHITT)](<https://pubmed.ncbi.nlm.nih.gov/29427028/>). Towbin et al. Pediatr Radiol 2018;48:536-554 [doi:10.1007/s00247-018-4078-z](https://doi.org/10.1007/s00247-018-4078-z)（核對依據：摘要）
-238. <a id="r238"></a>[Imaging of Abusive Head Trauma : A Radiologists' Perspective](<https://pubmed.ncbi.nlm.nih.gov/35483021/>). Cheon et al. J Korean Neurosurg Soc 2022;65:397-407 [doi:10.3340/jkns.2021.0297](https://doi.org/10.3340/jkns.2021.0297)（核對依據：全文）
-239. <a id="r239"></a>[Breast Cancer Screening in Asian Countries: Epidemiology, Screening Practices, Outcomes, Challenges, and Future Directions](<https://pubmed.ncbi.nlm.nih.gov/40736408/>). Chotai et al. Korean J Radiol 2025;26:743-758 [doi:10.3348/kjr.2025.0338](https://doi.org/10.3348/kjr.2025.0338)（核對依據：全文）
-240. <a id="r240"></a>[Breast density implications and supplemental screening](<https://pubmed.ncbi.nlm.nih.gov/30255244/>). Vourtsis et al. Eur Radiol 2019;29:1762-1777 [doi:10.1007/s00330-018-5668-8](https://doi.org/10.1007/s00330-018-5668-8)（核對依據：全文）
-241. <a id="r241"></a>[Calcifications at Digital Breast Tomosynthesis: Imaging Features and Biopsy Techniques](<https://pubmed.ncbi.nlm.nih.gov/30681901/>). Horvat et al. Radiographics 2019;39:307-318 [doi:10.1148/rg.2019180124](https://doi.org/10.1148/rg.2019180124)（核對依據：摘要）
-242. <a id="r242"></a>[Breast microcalcifications: Past, present and future (Review)](<https://pubmed.ncbi.nlm.nih.gov/35251632/>). Logullo et al. Mol Clin Oncol 2022;16:81 [doi:10.3892/mco.2022.2514](https://doi.org/10.3892/mco.2022.2514)（核對依據：全文）
-243. <a id="r243"></a>[BI-RADS 3: Current and Future Use of Probably Benign](<https://pubmed.ncbi.nlm.nih.gov/29399419/>). Lee et al. Curr Radiol Rep 2018;6:5 [doi:10.1007/s40134-018-0266-8](https://doi.org/10.1007/s40134-018-0266-8)（核對依據：全文）
-244. <a id="r244"></a>[Beyond BI-RADS: Nonmass Abnormalities on Breast Ultrasound](<https://pubmed.ncbi.nlm.nih.gov/38238012/>). Tsunoda et al. Korean J Radiol 2024;25:134-145 [doi:10.3348/kjr.2023.0769](https://doi.org/10.3348/kjr.2023.0769)（核對依據：摘要）
-245. <a id="r245"></a>[Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)](<https://pubmed.ncbi.nlm.nih.gov/43137774/>). van Nijnatten et al. Eur Radiol 2026;: [doi:10.1007/s00330-026-13054-w](https://doi.org/10.1007/s00330-026-13054-w)（核對依據：摘要）
-246. <a id="r246"></a>[Breast MRI: guidelines from the European Society of Breast Imaging](<https://pubmed.ncbi.nlm.nih.gov/18389253/>). Mann et al. Eur Radiol 2008;18:1307-18 [doi:10.1007/s00330-008-0863-7](https://doi.org/10.1007/s00330-008-0863-7)（核對依據：全文）
-247. <a id="r247"></a>[Contrast-enhanced mammography BI-RADS: a case-based approach to radiology reporting](<https://pubmed.ncbi.nlm.nih.gov/38332410/>). Nicosia et al. Insights Imaging 2024;15:37 [doi:10.1186/s13244-024-01612-z](https://doi.org/10.1186/s13244-024-01612-z)（核對依據：全文）
-248. <a id="r248"></a>[Imaging findings and classification of the common and uncommon male breast diseases](<https://pubmed.ncbi.nlm.nih.gov/32072386/>). Önder et al. Insights Imaging 2020;11:27 [doi:10.1186/s13244-019-0834-3](https://doi.org/10.1186/s13244-019-0834-3)（核對依據：全文）
-249. <a id="r249"></a>[MRI-guided Breast Biopsy Case-based Review: Essential Techniques and Approaches to Challenging Cases](<https://pubmed.ncbi.nlm.nih.gov/35119965/>). Adrada et al. Radiographics 2022;42:E46-E47 [doi:10.1148/rg.210126](https://doi.org/10.1148/rg.210126)（核對依據：摘要）
-250. <a id="r250"></a>[ESR Essentials: thyroid imaging-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41258456/>). Vassallo et al. Eur Radiol 2026;36:3788-3796 [doi:10.1007/s00330-025-12101-2](https://doi.org/10.1007/s00330-025-12101-2)（核對依據：全文）
-251. <a id="r251"></a>[Visualizing thyroid health: a pictorial journey through 2017 ACR TI-RADS and common thyroid pathologies](<https://pubmed.ncbi.nlm.nih.gov/39239024/>). Dahal et al. Ann Med Surg (Lond) 2024;86:5377-5388 [doi:10.1097/MS9.0000000000002398](https://doi.org/10.1097/MS9.0000000000002398)（核對依據：全文）
-252. <a id="r252"></a>[ACR Thyroid Imaging, Reporting and Data System (TI-RADS): White Paper of the ACR TI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/28372962/>). Tessler et al. J Am Coll Radiol 2017;14:587-595 [doi:10.1016/j.jacr.2017.01.046](https://doi.org/10.1016/j.jacr.2017.01.046)（核對依據：摘要）
-253. <a id="r253"></a>[Carotid artery stenosis: gray-scale and Doppler US diagnosis--Society of Radiologists in Ultrasound Consensus Conference](<https://pubmed.ncbi.nlm.nih.gov/14500855/>). Grant et al. Radiology 2003;229:340-6 [doi:10.1148/radiol.2292030516](https://doi.org/10.1148/radiol.2292030516)（核對依據：摘要）
-254. <a id="r254"></a>[Imaging of Carotid Stenosis: Where Are We Standing? Comparison of Multiparametric Ultrasound, CT Angiography, and MRI Angiography, with Recent Developments](<https://pubmed.ncbi.nlm.nih.gov/39202195/>). David et al. Diagnostics (Basel) 2024;14: [doi:10.3390/diagnostics14161708](https://doi.org/10.3390/diagnostics14161708)（核對依據：全文）
-255. <a id="r255"></a>[Ultrasound for Lower Extremity Deep Venous Thrombosis: Multidisciplinary Recommendations From the Society of Radiologists in Ultrasound Consensus Conference](<https://pubmed.ncbi.nlm.nih.gov/29610129/>). Needleman et al. Circulation 2018;137:1505-1515 [doi:10.1161/CIRCULATIONAHA.117.030687](https://doi.org/10.1161/CIRCULATIONAHA.117.030687)（核對依據：摘要）
-256. <a id="r256"></a>[Update to the Society of Radiologists in Ultrasound Liver Elastography Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/32515681/>). Barr et al. Radiology 2020;296:263-274 [doi:10.1148/radiol.2020192437](https://doi.org/10.1148/radiol.2020192437)（核對依據：摘要）
-257. <a id="r257"></a>[Scrotal imaging](<https://pubmed.ncbi.nlm.nih.gov/26674847/>). Studniarek et al. J Ultrason 2015;15:245-58 [doi:10.15557/JoU.2015.0021](https://doi.org/10.15557/JoU.2015.0021)（核對依據：全文）
-258. <a id="r258"></a>[A Lexicon for First-Trimester US: Society of Radiologists in Ultrasound Consensus Conference Recommendations](<https://pubmed.ncbi.nlm.nih.gov/39189906/>). Rodgers et al. Radiology 2024;312:e240122 [doi:10.1148/radiol.240122](https://doi.org/10.1148/radiol.240122)（核對依據：摘要）
-259. <a id="r259"></a>[Anticoagulation for IR Procedures（依 2019 SIR 共識）](<https://vimbook.vumc.org/radiology/anticoagulation-ir-procedures>). Vanderbilt University Medical Center（核對依據：網頁）
-260. <a id="r260"></a>[Periprocedural Anticoagulation Recommendations – 2019 SIR Guideline Update](<https://www.haltonhealthcare.on.ca/site_files/content/services/pdf/diagnostic_imaging/angiography/preprocedure-anticoagulation-management-guidelines.pdf>). Halton Healthcare（核對依據：網頁）
-261. <a id="r261"></a>[Proposal of a New Adverse Event Classification by the Society of Interventional Radiology Standards of Practice Committee](<https://pubmed.ncbi.nlm.nih.gov/28757285/>). Khalilzadeh et al. J Vasc Interv Radiol 2017;28:1432-1437.e3 [doi:10.1016/j.jvir.2017.06.019](https://doi.org/10.1016/j.jvir.2017.06.019)（核對依據：摘要）
-262. <a id="r262"></a>[BCLC strategy for prognosis prediction and treatment recommendation: The 2022 update](<https://pubmed.ncbi.nlm.nih.gov/34801630/>). Reig et al. J Hepatol 2022;76:681-693 [doi:10.1016/j.jhep.2021.11.018](https://doi.org/10.1016/j.jhep.2021.11.018)（核對依據：全文）
-263. <a id="r263"></a>[Hepatic transcatheter arterial chemoembolization complicated by postembolization syndrome](<https://pubmed.ncbi.nlm.nih.gov/22654264/>). Dhand et al. Semin Intervent Radiol 2011;28:207-11 [doi:10.1055/s-0031-1280666](https://doi.org/10.1055/s-0031-1280666)（核對依據：摘要）
-264. <a id="r264"></a>[North American Practice-Based Recommendations for Transjugular Intrahepatic Portosystemic Shunts in Portal Hypertension](<https://pubmed.ncbi.nlm.nih.gov/34274511/>). Boike et al. Clin Gastroenterol Hepatol 2022;20:1636-1662.e36 [doi:10.1016/j.cgh.2021.07.018](https://doi.org/10.1016/j.cgh.2021.07.018)（核對依據：全文）
-265. <a id="r265"></a>[Bleeding after Percutaneous Transhepatic Biliary Drainage: Incidence, Causes and Treatments](<https://pubmed.ncbi.nlm.nih.gov/29723964/>). Quencer et al. J Clin Med 2018;7: [doi:10.3390/jcm7050094](https://doi.org/10.3390/jcm7050094)（核對依據：全文）
-266. <a id="r266"></a>[Percutaneous nephrostomy: technical aspects and indications](<https://pubmed.ncbi.nlm.nih.gov/23204641/>). Dagli et al. Semin Intervent Radiol 2011;28:424-37 [doi:10.1055/s-0031-1296085](https://doi.org/10.1055/s-0031-1296085)（核對依據：摘要）
-267. <a id="r267"></a>[Complication rates of CT-guided transthoracic lung biopsy: meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/27108299/>). Heerink et al. Eur Radiol 2017;27:138-148 [doi:10.1007/s00330-016-4357-8](https://doi.org/10.1007/s00330-016-4357-8)（核對依據：全文）
-268. <a id="r268"></a>[Bronchial artery embolization](<https://pubmed.ncbi.nlm.nih.gov/19853230/>). Kalva Tech Vasc Interv Radiol 2009;12:130-8 [doi:10.1053/j.tvir.2009.08.006](https://doi.org/10.1053/j.tvir.2009.08.006)（核對依據：摘要）
+180. <a id="r180"></a>[Diagnostic performance of the Bosniak classification, version 2019 for cystic renal masses: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/36330503/>). Zhang et al. Front Oncol 2022;12:931592 [doi:10.3389/fonc.2022.931592](https://doi.org/10.3389/fonc.2022.931592)（核對依據：全文）
+181. <a id="r181"></a>[Bosniak Classification of Cystic Renal Masses, Version 2019: An Update Proposal and Needs Assessment](<https://pubmed.ncbi.nlm.nih.gov/31210616/>). Silverman et al. Radiology 2019;292:475-488 [doi:10.1148/radiol.2019182646](https://doi.org/10.1148/radiol.2019182646)（核對依據：摘要；細節由並列來源核對）
+182. <a id="r182"></a>[Renal cell carcinoma: histological classification and correlation with imaging findings](<https://pubmed.ncbi.nlm.nih.gov/26185343/>). Muglia et al. Radiol Bras 2015;48:166-74 [doi:10.1590/0100-3984.2013.1927](https://doi.org/10.1590/0100-3984.2013.1927)（核對依據：全文）
+183. <a id="r183"></a>[Renal trauma imaging: Diagnosis and management. A pictorial review](<https://pubmed.ncbi.nlm.nih.gov/24505221/>). Szmigielski et al. Pol J Radiol 2013;78:27-35 [doi:10.12659/PJR.889780](https://doi.org/10.12659/PJR.889780)（核對依據：全文）
+184. <a id="r184"></a>[Imaging in Suspected Renal Colic: Systematic Review of the Literature and Multispecialty Consensus](<https://pubmed.ncbi.nlm.nih.gov/31402153/>). Moore et al. Ann Emerg Med 2019;74:391-399 [doi:10.1016/j.annemergmed.2019.04.021](https://doi.org/10.1016/j.annemergmed.2019.04.021)（核對依據：全文）
+185. <a id="r185"></a>[European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors](<https://pubmed.ncbi.nlm.nih.gov/37318239/>). Fassnacht et al. Eur J Endocrinol 2023;189:G1-G42 [doi:10.1093/ejendo/lvad066](https://doi.org/10.1093/ejendo/lvad066)（核對依據：摘要）
+186. <a id="r186"></a>[Washed up: the end of an era for adrenal incidentaloma CT](<https://pubmed.ncbi.nlm.nih.gov/40579670/>). Seow et al. Insights Imaging 2025;16:136 [doi:10.1186/s13244-025-02015-4](https://doi.org/10.1186/s13244-025-02015-4)（核對依據：全文）
+187. <a id="r187"></a>[Prostate Imaging Reporting and Data System Version 2.1: 2019 Update of Prostate Imaging Reporting and Data System Version 2](<https://pubmed.ncbi.nlm.nih.gov/30898406/>). Turkbey et al. Eur Urol 2019;76:340-351 [doi:10.1016/j.eururo.2019.02.033](https://doi.org/10.1016/j.eururo.2019.02.033)（核對依據：摘要）
+188. <a id="r188"></a>[(Prostate Imaging Reporting and Data System (PI-RADS) v 2.1: Overview and Critical Points)](<https://pubmed.ncbi.nlm.nih.gov/36818694/>). Kim J Korean Soc Radiol 2023;84:75-91 [doi:10.3348/jksr.2022.0169](https://doi.org/10.3348/jksr.2022.0169)（核對依據：全文）
+189. <a id="r189"></a>[Multiparametric Magnetic Resonance Imaging for Bladder Cancer: Development of VI-RADS (Vesical Imaging-Reporting And Data System)](<https://pubmed.ncbi.nlm.nih.gov/29755006/>). Panebianco et al. Eur Urol 2018;74:294-306 [doi:10.1016/j.eururo.2018.04.029](https://doi.org/10.1016/j.eururo.2018.04.029)（核對依據：全文）
+190. <a id="r190"></a>[O-RADS US v2022: An Update from the American College of Radiology's Ovarian-Adnexal Reporting and Data System US Committee](<https://pubmed.ncbi.nlm.nih.gov/37698472/>). Strachowski et al. Radiology 2023;308:e230685 [doi:10.1148/radiol.230685](https://doi.org/10.1148/radiol.230685)（核對依據：摘要）
+191. <a id="r191"></a>[O-RADS MRI Risk Stratification System: Guide for Assessing Adnexal Lesions from the ACR O-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/35040672/>). Sadowski et al. Radiology 2022;303:35-47 [doi:10.1148/radiol.204371](https://doi.org/10.1148/radiol.204371)（核對依據：摘要）
+192. <a id="r192"></a>[Cross-sectional imaging of acute gynaecologic disorders: CT and MRI findings with differential diagnosis-part I: corpus luteum and haemorrhagic ovarian cysts, genital causes of haemoperitoneum and adnexal torsion](<https://pubmed.ncbi.nlm.nih.gov/31853900/>). Tonolini et al. Insights Imaging 2019;10:119 [doi:10.1186/s13244-019-0808-5](https://doi.org/10.1186/s13244-019-0808-5)（核對依據：全文）
+193. <a id="r193"></a>[MRI for adenomyosis: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/28980163/>). Agostinho et al. Insights Imaging 2017;8:549-556 [doi:10.1007/s13244-017-0576-z](https://doi.org/10.1007/s13244-017-0576-z)（核對依據：全文）
+194. <a id="r194"></a>[Endometriosis: clinical features, MR imaging findings and pathologic correlation](<https://pubmed.ncbi.nlm.nih.gov/29450853/>). Foti et al. Insights Imaging 2018;9:149-172 [doi:10.1007/s13244-017-0591-0](https://doi.org/10.1007/s13244-017-0591-0)（核對依據：全文）
+195. <a id="r195"></a>[European society of urogenital radiology (ESUR) guidelines: MR imaging of pelvic endometriosis](<https://pubmed.ncbi.nlm.nih.gov/27921160/>). Bazot et al. Eur Radiol 2017;27:2765-2775 [doi:10.1007/s00330-016-4673-z](https://doi.org/10.1007/s00330-016-4673-z)（核對依據：全文）
+196. <a id="r196"></a>[FIGO staging of endometrial cancer: 2023](<https://pubmed.ncbi.nlm.nih.gov/37337978/>). Berek et al. Int J Gynaecol Obstet 2023;162:383-394 [doi:10.1002/ijgo.14923](https://doi.org/10.1002/ijgo.14923)（核對依據：摘要）
+197. <a id="r197"></a>[Endometrial Cancer: 2023 Revised FIGO Staging System and the Role of Imaging](<https://pubmed.ncbi.nlm.nih.gov/38791948/>). Menendez-Santos et al. Cancers (Basel) 2024;16: [doi:10.3390/cancers16101869](https://doi.org/10.3390/cancers16101869)（核對依據：全文）
+198. <a id="r198"></a>[Revised FIGO staging for carcinoma of the cervix uteri](<https://pubmed.ncbi.nlm.nih.gov/30656645/>). Bhatla et al. Int J Gynaecol Obstet 2019;145:129-135 [doi:10.1002/ijgo.12749](https://doi.org/10.1002/ijgo.12749)（核對依據：摘要）
+199. <a id="r199"></a>[Magnetic Resonance Imaging of Placenta Accreta Spectrum: A Step-by-Step Approach](<https://pubmed.ncbi.nlm.nih.gov/33169550/>). Srisajjakul et al. Korean J Radiol 2021;22:198-212 [doi:10.3348/kjr.2020.0580](https://doi.org/10.3348/kjr.2020.0580)（核對依據：全文）
+200. <a id="r200"></a>[Society of Skeletal Radiology- white paper. Guidelines for the diagnostic management of incidental solitary bone lesions on CT and MRI in adults: bone reporting and data system (Bone-RADS)](<https://pubmed.ncbi.nlm.nih.gov/35344076/>). Chang et al. Skeletal Radiol 2022;51:1743-1764 [doi:10.1007/s00256-022-04022-8](https://doi.org/10.1007/s00256-022-04022-8)（核對依據：全文）
+201. <a id="r201"></a>[Multi-modality imaging approach to bone tumors - State-of-the art](<https://pubmed.ncbi.nlm.nih.gov/31316240/>). Goyal et al. J Clin Orthop Trauma 2019;10:687-701 [doi:10.1016/j.jcot.2019.05.022](https://doi.org/10.1016/j.jcot.2019.05.022)（核對依據：摘要）
+202. <a id="r202"></a>[Bone tumors and tumorlike conditions: analysis with conventional radiography](<https://pubmed.ncbi.nlm.nih.gov/18223119/>). Miller Radiology 2008;246:662-74 [doi:10.1148/radiol.2463061038](https://doi.org/10.1148/radiol.2463061038)（核對依據：摘要）
+203. <a id="r203"></a>[Conventional radiography for the assessment of focal bone lesions of the appendicular skeleton: fundamental concepts in the modern imaging era](<https://pubmed.ncbi.nlm.nih.gov/39718620/>). Matcuk et al. Skeletal Radiol 2025;54:1391-1406 [doi:10.1007/s00256-024-04854-6](https://doi.org/10.1007/s00256-024-04854-6)（核對依據：全文）
+204. <a id="r204"></a>[A Modified Lodwick-Madewell Grading System for the Evaluation of Lytic Bone Lesions](<https://pubmed.ncbi.nlm.nih.gov/27070373/>). Caracciolo et al. AJR Am J Roentgenol 2016;207:150-6 [doi:10.2214/AJR.15.14368](https://doi.org/10.2214/AJR.15.14368)（核對依據：摘要）
+205. <a id="r205"></a>[The Lodwick classification for grading growth rate of lytic bone tumors: a decision tree approach](<https://pubmed.ncbi.nlm.nih.gov/34302499/>). Benndorf et al. Skeletal Radiol 2022;51:737-745 [doi:10.1007/s00256-021-03868-8](https://doi.org/10.1007/s00256-021-03868-8)（核對依據：全文）
+206. <a id="r206"></a>[Validation of the American College of Radiology Bone Reporting and Data System™ (ACR Bone-RADS™) for classifying osteolytic bone tumors](<https://pubmed.ncbi.nlm.nih.gov/39894855/>). Kim et al. Skeletal Radiol 2025;54:1841-1850 [doi:10.1007/s00256-025-04881-x](https://doi.org/10.1007/s00256-025-04881-x)（核對依據：摘要）
+207. <a id="r207"></a>[The imaging of osteomyelitis（Lee 2016, Quant Imaging Med Surg 6:184）](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/>). PubMed Central（核對依據：網頁）
+208. <a id="r208"></a>[Fatty muscle degeneration in cuff ruptures. Pre- and postoperative evaluation by CT scan](<https://pubmed.ncbi.nlm.nih.gov/8020238/>). Goutallier et al. Clin Orthop Relat Res 1994;:78-83（核對依據：摘要）
+209. <a id="r209"></a>[Rotator cuff tear patterns: MRI appearance and its surgical relevance](<https://pubmed.ncbi.nlm.nih.gov/38411840/>). Yubran et al. Insights Imaging 2024;15:61 [doi:10.1186/s13244-024-01607-w](https://doi.org/10.1186/s13244-024-01607-w)（核對依據：全文）
+210. <a id="r210"></a>[Reporting knee meniscal tears: technical aspects, typical pitfalls and how to avoid them](<https://pubmed.ncbi.nlm.nih.gov/26883139/>). Bolog et al. Insights Imaging 2016;7:385-98 [doi:10.1007/s13244-016-0472-y](https://doi.org/10.1007/s13244-016-0472-y)（核對依據：全文）
+211. <a id="r211"></a>[Magnetic Resonance Imaging of Anterior Cruciate Ligament Injury](<https://pubmed.ncbi.nlm.nih.gov/39385973/>). Al Mohammad et al. Orthop Res Rev 2024;16:233-242 [doi:10.2147/ORR.S450336](https://doi.org/10.2147/ORR.S450336)（核對依據：全文）
+212. <a id="r212"></a>[Osteonecrosis of the Femoral Head: an Updated Review of ARCO on Pathogenesis, Staging and Treatment](<https://pubmed.ncbi.nlm.nih.gov/34155839/>). Hines et al. J Korean Med Sci 2021;36:e177 [doi:10.3346/jkms.2021.36.e177](https://doi.org/10.3346/jkms.2021.36.e177)（核對依據：全文）
+213. <a id="r213"></a>[Subchondral insufficiency fractures, subchondral insufficiency fractures with osteonecrosis, and other apparently spontaneous subchondral bone lesions of the knee-pathogenesis and diagnosis at imaging](<https://pubmed.ncbi.nlm.nih.gov/37782395/>). Malghem et al. Insights Imaging 2023;14:164 [doi:10.1186/s13244-023-01495-6](https://doi.org/10.1186/s13244-023-01495-6)（核對依據：全文）
+214. <a id="r214"></a>[Tibial stress reaction in runners. Correlation of clinical symptoms and scintigraphy with a new magnetic resonance imaging grading system](<https://pubmed.ncbi.nlm.nih.gov/7573660/>). Fredericson et al. Am J Sports Med 1995;23:472-81 [doi:10.1177/036354659502300418](https://doi.org/10.1177/036354659502300418)（核對依據：摘要）
+215. <a id="r215"></a>[Imaging of gout: an atlas](<https://pubmed.ncbi.nlm.nih.gov/40475075/>). Wali et al. Rheumatol Adv Pract 2025;9:rkaf051 [doi:10.1093/rap/rkaf051](https://doi.org/10.1093/rap/rkaf051)（核對依據：全文）
+216. <a id="r216"></a>[Role of diagnostic imaging in psoriatic arthritis: how, when, and why](<https://pubmed.ncbi.nlm.nih.gov/34432145/>). Crespo-Rodríguez et al. Insights Imaging 2021;12:121 [doi:10.1186/s13244-021-01035-0](https://doi.org/10.1186/s13244-021-01035-0)（核對依據：全文）
+217. <a id="r217"></a>[MRI lesions in the sacroiliac joints of patients with spondyloarthritis: an update of definitions and validation by the ASAS MRI working group](<https://pubmed.ncbi.nlm.nih.gov/31422357/>). Maksymowych et al. Ann Rheum Dis 2019;78:1550-1558 [doi:10.1136/annrheumdis-2019-215589](https://doi.org/10.1136/annrheumdis-2019-215589)（核對依據：摘要）
+218. <a id="r218"></a>[Towards a standardized reporting of the impact of magnetic resonance imaging on the decision-making of thoracolumbar fractures without neurological deficit: Conceptual framework and proposed methodology](<https://pubmed.ncbi.nlm.nih.gov/38590587/>). Aly et al. Brain Spine 2024;4:102787 [doi:10.1016/j.bas.2024.102787](https://doi.org/10.1016/j.bas.2024.102787)（核對依據：全文）
+219. <a id="r219"></a>[Current Trends in the Imaging Diagnosis of Neonatal Respiratory Distress Syndrome (NRDS): Chest X-ray Versus Lung Ultrasound](<https://pubmed.ncbi.nlm.nih.gov/39429372/>). Popa et al. Cureus 2024;16:e69787 [doi:10.7759/cureus.69787](https://doi.org/10.7759/cureus.69787)（核對依據：全文）
+220. <a id="r220"></a>[(Malrotation and Midgut Volvulus in Children: Diagnostic Approach, Imaging Findings, and Pitfalls)](<https://pubmed.ncbi.nlm.nih.gov/38362395/>). Kim et al. J Korean Soc Radiol 2024;85:124-137 [doi:10.3348/jksr.2023.0002](https://doi.org/10.3348/jksr.2023.0002)（核對依據：全文）
+221. <a id="r221"></a>[Magnetic Resonance Imaging in (Near-)Term Infants with Hypoxic-Ischemic Encephalopathy](<https://pubmed.ncbi.nlm.nih.gov/35328199/>). Parmentier et al. Diagnostics (Basel) 2022;12: [doi:10.3390/diagnostics12030645](https://doi.org/10.3390/diagnostics12030645)（核對依據：全文）
+222. <a id="r222"></a>[Imaging for Diagnosis and Assessment of Necrotizing Enterocolitis](<https://pubmed.ncbi.nlm.nih.gov/36864828/>). Mishra et al. Newborn (Clarksville) 2022;1:182-189 [doi:10.5005/jp-journals-11002-0002](https://doi.org/10.5005/jp-journals-11002-0002)（核對依據：全文）
+223. <a id="r223"></a>[Diagnostic imaging features of necrotizing enterocolitis: a narrative review](<https://pubmed.ncbi.nlm.nih.gov/28812000/>). Esposito et al. Quant Imaging Med Surg 2017;7:336-344 [doi:10.21037/qims.2017.03.01](https://doi.org/10.21037/qims.2017.03.01)（核對依據：摘要）
+224. <a id="r224"></a>[Radiographic predictors of disease severity in neonates and infants with necrotizing enterocolitis](<https://pubmed.ncbi.nlm.nih.gov/19843760/>). Coursey et al. AJR Am J Roentgenol 2009;193:1408-13 [doi:10.2214/AJR.08.2306](https://doi.org/10.2214/AJR.08.2306)（核對依據：摘要）
+225. <a id="r225"></a>[Point-of-care Ultrasound to Diagnose and Monitor the Course of Necrotizing Enterocolitis](<https://pubmed.ncbi.nlm.nih.gov/37974931/>). Chetan et al. Newborn (Clarksville) 2023;2:203-213 [doi:10.5005/jp-journals-11002-0070](https://doi.org/10.5005/jp-journals-11002-0070)（核對依據：全文）
+226. <a id="r226"></a>[Necrotizing enterocolitis: assessment of bowel viability with color doppler US](<https://pubmed.ncbi.nlm.nih.gov/15858098/>). Faingold et al. Radiology 2005;235:587-94 [doi:10.1148/radiol.2352031718](https://doi.org/10.1148/radiol.2352031718)（核對依據：摘要）
+227. <a id="r227"></a>[Sonographic and radiographic imaging features of the neonate with necrotizing enterocolitis: correlating findings with outcomes](<https://pubmed.ncbi.nlm.nih.gov/23771727/>). Muchantef et al. Pediatr Radiol 2013;43:1444-52 [doi:10.1007/s00247-013-2725-y](https://doi.org/10.1007/s00247-013-2725-y)（核對依據：摘要）
+228. <a id="r228"></a>[Necrotizing enterocolitis: review of state-of-the-art imaging findings with pathologic correlation](<https://pubmed.ncbi.nlm.nih.gov/17374854/>). Epelman et al. Radiographics 2007;27:285-305 [doi:10.1148/rg.272055098](https://doi.org/10.1148/rg.272055098)（核對依據：摘要）
+229. <a id="r229"></a>[Hypertrophic pyloric stenosis: tips and tricks for ultrasound diagnosis](<https://pubmed.ncbi.nlm.nih.gov/22696086/>). Costa Dias et al. Insights Imaging 2012;3:247-50 [doi:10.1007/s13244-012-0168-x](https://doi.org/10.1007/s13244-012-0168-x)（核對依據：全文）
+230. <a id="r230"></a>[Diagnostic Accuracy of Ultrasonography for Detection of Intussusception in Children; a Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/36919137/>). Rahmani et al. Arch Acad Emerg Med 2023;11:e24 [doi:10.22037/aaem.v11i1.1914](https://doi.org/10.22037/aaem.v11i1.1914)（核對依據：全文）
+231. <a id="r231"></a>[Ultrasound for the Diagnosis of Biliary Atresia: From Conventional Ultrasound to Artificial Intelligence](<https://pubmed.ncbi.nlm.nih.gov/35054217/>). Zhou et al. Diagnostics (Basel) 2021;12: [doi:10.3390/diagnostics12010051](https://doi.org/10.3390/diagnostics12010051)（核對依據：全文）
+232. <a id="r232"></a>[Multidisciplinary consensus on the classification of prenatal and postnatal urinary tract dilation (UTD classification system)](<https://pubmed.ncbi.nlm.nih.gov/25435247/>). Nguyen et al. J Pediatr Urol 2014;10:982-98 [doi:10.1016/j.jpurol.2014.10.002](https://doi.org/10.1016/j.jpurol.2014.10.002)（核對依據：摘要）
+233. <a id="r233"></a>[Imaging studies and biomarkers to detect clinically meaningful vesicoureteral reflux](<https://pubmed.ncbi.nlm.nih.gov/28612057/>). Prasad et al. Investig Clin Urol 2017;58:S23-S31 [doi:10.4111/icu.2017.58.S1.S23](https://doi.org/10.4111/icu.2017.58.S1.S23)（核對依據：全文）
+234. <a id="r234"></a>[Correlation between ultrasonic and radiographic imaging of developmental dysplasia of the hip](<https://pubmed.ncbi.nlm.nih.gov/30996739/>). Spaans et al. J Child Orthop 2019;13:155-160 [doi:10.1302/1863-2548.13.180165](https://doi.org/10.1302/1863-2548.13.180165)（核對依據：全文）
+235. <a id="r235"></a>[Diagnostic Accuracy of Ultrasonography Method of Graf in the detection of Developmental Dysplasia of the Hip: A Meta-Analysis and Systematic Review](<https://pubmed.ncbi.nlm.nih.gov/34239956/>). Chavoshi et al. Arch Bone Jt Surg 2021;9:297-305 [doi:10.22038/abjs.2021.55292.2755](https://doi.org/10.22038/abjs.2021.55292.2755)（核對依據：摘要）
+236. <a id="r236"></a>[Imaging of pediatric renal tumors: A COG Diagnostic Imaging Committee/SPR Oncology Committee White Paper focused on Wilms tumor and nephrogenic rests](<https://pubmed.ncbi.nlm.nih.gov/36308415/>). Artunduaga et al. Pediatr Blood Cancer 2023;70 Suppl 4:e30004 [doi:10.1002/pbc.30004](https://doi.org/10.1002/pbc.30004)（核對依據：全文）
+237. <a id="r237"></a>[Guidelines for imaging and staging of neuroblastic tumors: consensus report from the International Neuroblastoma Risk Group Project](<https://pubmed.ncbi.nlm.nih.gov/21586679/>). Brisse et al. Radiology 2011;261:243-57 [doi:10.1148/radiol.11101352](https://doi.org/10.1148/radiol.11101352)（核對依據：摘要）
+238. <a id="r238"></a>[Nuclear Medicine Imaging in Neuroblastoma: Current Status and New Developments](<https://pubmed.ncbi.nlm.nih.gov/33916640/>). Samim et al. J Pers Med 2021;11: [doi:10.3390/jpm11040270](https://doi.org/10.3390/jpm11040270)（核對依據：全文）
+239. <a id="r239"></a>[2017 PRETEXT: radiologic staging system for primary hepatic malignancies of childhood revised for the Paediatric Hepatic International Tumour Trial (PHITT)](<https://pubmed.ncbi.nlm.nih.gov/29427028/>). Towbin et al. Pediatr Radiol 2018;48:536-554 [doi:10.1007/s00247-018-4078-z](https://doi.org/10.1007/s00247-018-4078-z)（核對依據：摘要）
+240. <a id="r240"></a>[Imaging of Abusive Head Trauma : A Radiologists' Perspective](<https://pubmed.ncbi.nlm.nih.gov/35483021/>). Cheon et al. J Korean Neurosurg Soc 2022;65:397-407 [doi:10.3340/jkns.2021.0297](https://doi.org/10.3340/jkns.2021.0297)（核對依據：全文）
+241. <a id="r241"></a>[Breast Cancer Screening in Asian Countries: Epidemiology, Screening Practices, Outcomes, Challenges, and Future Directions](<https://pubmed.ncbi.nlm.nih.gov/40736408/>). Chotai et al. Korean J Radiol 2025;26:743-758 [doi:10.3348/kjr.2025.0338](https://doi.org/10.3348/kjr.2025.0338)（核對依據：全文）
+242. <a id="r242"></a>[Breast density implications and supplemental screening](<https://pubmed.ncbi.nlm.nih.gov/30255244/>). Vourtsis et al. Eur Radiol 2019;29:1762-1777 [doi:10.1007/s00330-018-5668-8](https://doi.org/10.1007/s00330-018-5668-8)（核對依據：全文）
+243. <a id="r243"></a>[Calcifications at Digital Breast Tomosynthesis: Imaging Features and Biopsy Techniques](<https://pubmed.ncbi.nlm.nih.gov/30681901/>). Horvat et al. Radiographics 2019;39:307-318 [doi:10.1148/rg.2019180124](https://doi.org/10.1148/rg.2019180124)（核對依據：摘要）
+244. <a id="r244"></a>[Breast microcalcifications: Past, present and future (Review)](<https://pubmed.ncbi.nlm.nih.gov/35251632/>). Logullo et al. Mol Clin Oncol 2022;16:81 [doi:10.3892/mco.2022.2514](https://doi.org/10.3892/mco.2022.2514)（核對依據：全文）
+245. <a id="r245"></a>[BI-RADS 3: Current and Future Use of Probably Benign](<https://pubmed.ncbi.nlm.nih.gov/29399419/>). Lee et al. Curr Radiol Rep 2018;6:5 [doi:10.1007/s40134-018-0266-8](https://doi.org/10.1007/s40134-018-0266-8)（核對依據：全文）
+246. <a id="r246"></a>[Beyond BI-RADS: Nonmass Abnormalities on Breast Ultrasound](<https://pubmed.ncbi.nlm.nih.gov/38238012/>). Tsunoda et al. Korean J Radiol 2024;25:134-145 [doi:10.3348/kjr.2023.0769](https://doi.org/10.3348/kjr.2023.0769)（核對依據：全文）
+247. <a id="r247"></a>[Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)](<https://pubmed.ncbi.nlm.nih.gov/43137774/>). van Nijnatten et al. Eur Radiol 2026;: [doi:10.1007/s00330-026-13054-w](https://doi.org/10.1007/s00330-026-13054-w)（核對依據：摘要）
+248. <a id="r248"></a>[Breast MRI: guidelines from the European Society of Breast Imaging](<https://pubmed.ncbi.nlm.nih.gov/18389253/>). Mann et al. Eur Radiol 2008;18:1307-18 [doi:10.1007/s00330-008-0863-7](https://doi.org/10.1007/s00330-008-0863-7)（核對依據：全文）
+249. <a id="r249"></a>[Contrast-enhanced mammography BI-RADS: a case-based approach to radiology reporting](<https://pubmed.ncbi.nlm.nih.gov/38332410/>). Nicosia et al. Insights Imaging 2024;15:37 [doi:10.1186/s13244-024-01612-z](https://doi.org/10.1186/s13244-024-01612-z)（核對依據：全文）
+250. <a id="r250"></a>[Imaging findings and classification of the common and uncommon male breast diseases](<https://pubmed.ncbi.nlm.nih.gov/32072386/>). Önder et al. Insights Imaging 2020;11:27 [doi:10.1186/s13244-019-0834-3](https://doi.org/10.1186/s13244-019-0834-3)（核對依據：全文）
+251. <a id="r251"></a>[MRI-guided Breast Biopsy Case-based Review: Essential Techniques and Approaches to Challenging Cases](<https://pubmed.ncbi.nlm.nih.gov/35119965/>). Adrada et al. Radiographics 2022;42:E46-E47 [doi:10.1148/rg.210126](https://doi.org/10.1148/rg.210126)（核對依據：摘要）
+252. <a id="r252"></a>[ESR Essentials: thyroid imaging-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41258456/>). Vassallo et al. Eur Radiol 2026;36:3788-3796 [doi:10.1007/s00330-025-12101-2](https://doi.org/10.1007/s00330-025-12101-2)（核對依據：全文）
+253. <a id="r253"></a>[Visualizing thyroid health: a pictorial journey through 2017 ACR TI-RADS and common thyroid pathologies](<https://pubmed.ncbi.nlm.nih.gov/39239024/>). Dahal et al. Ann Med Surg (Lond) 2024;86:5377-5388 [doi:10.1097/MS9.0000000000002398](https://doi.org/10.1097/MS9.0000000000002398)（核對依據：全文）
+254. <a id="r254"></a>[ACR Thyroid Imaging, Reporting and Data System (TI-RADS): White Paper of the ACR TI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/28372962/>). Tessler et al. J Am Coll Radiol 2017;14:587-595 [doi:10.1016/j.jacr.2017.01.046](https://doi.org/10.1016/j.jacr.2017.01.046)（核對依據：摘要；細節由並列來源核對）
+255. <a id="r255"></a>[Carotid artery stenosis: gray-scale and Doppler US diagnosis--Society of Radiologists in Ultrasound Consensus Conference](<https://pubmed.ncbi.nlm.nih.gov/14500855/>). Grant et al. Radiology 2003;229:340-6 [doi:10.1148/radiol.2292030516](https://doi.org/10.1148/radiol.2292030516)（核對依據：摘要）
+256. <a id="r256"></a>[Imaging of Carotid Stenosis: Where Are We Standing? Comparison of Multiparametric Ultrasound, CT Angiography, and MRI Angiography, with Recent Developments](<https://pubmed.ncbi.nlm.nih.gov/39202195/>). David et al. Diagnostics (Basel) 2024;14: [doi:10.3390/diagnostics14161708](https://doi.org/10.3390/diagnostics14161708)（核對依據：全文）
+257. <a id="r257"></a>[Ultrasound for Lower Extremity Deep Venous Thrombosis: Multidisciplinary Recommendations From the Society of Radiologists in Ultrasound Consensus Conference](<https://pubmed.ncbi.nlm.nih.gov/29610129/>). Needleman et al. Circulation 2018;137:1505-1515 [doi:10.1161/CIRCULATIONAHA.117.030687](https://doi.org/10.1161/CIRCULATIONAHA.117.030687)（核對依據：摘要）
+258. <a id="r258"></a>[Update to the Society of Radiologists in Ultrasound Liver Elastography Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/32515681/>). Barr et al. Radiology 2020;296:263-274 [doi:10.1148/radiol.2020192437](https://doi.org/10.1148/radiol.2020192437)（核對依據：摘要）
+259. <a id="r259"></a>[Scrotal imaging](<https://pubmed.ncbi.nlm.nih.gov/26674847/>). Studniarek et al. J Ultrason 2015;15:245-58 [doi:10.15557/JoU.2015.0021](https://doi.org/10.15557/JoU.2015.0021)（核對依據：全文）
+260. <a id="r260"></a>[A Lexicon for First-Trimester US: Society of Radiologists in Ultrasound Consensus Conference Recommendations](<https://pubmed.ncbi.nlm.nih.gov/39189906/>). Rodgers et al. Radiology 2024;312:e240122 [doi:10.1148/radiol.240122](https://doi.org/10.1148/radiol.240122)（核對依據：摘要）
+261. <a id="r261"></a>[Anticoagulation for IR Procedures（依 2019 SIR 共識）](<https://vimbook.vumc.org/radiology/anticoagulation-ir-procedures>). Vanderbilt University Medical Center（核對依據：網頁）
+262. <a id="r262"></a>[Periprocedural Anticoagulation Recommendations – 2019 SIR Guideline Update](<https://www.haltonhealthcare.on.ca/site_files/content/services/pdf/diagnostic_imaging/angiography/preprocedure-anticoagulation-management-guidelines.pdf>). Halton Healthcare（核對依據：網頁）
+263. <a id="r263"></a>[Proposal of a New Adverse Event Classification by the Society of Interventional Radiology Standards of Practice Committee](<https://pubmed.ncbi.nlm.nih.gov/28757285/>). Khalilzadeh et al. J Vasc Interv Radiol 2017;28:1432-1437.e3 [doi:10.1016/j.jvir.2017.06.019](https://doi.org/10.1016/j.jvir.2017.06.019)（核對依據：摘要）
+264. <a id="r264"></a>[BCLC strategy for prognosis prediction and treatment recommendation: The 2022 update](<https://pubmed.ncbi.nlm.nih.gov/34801630/>). Reig et al. J Hepatol 2022;76:681-693 [doi:10.1016/j.jhep.2021.11.018](https://doi.org/10.1016/j.jhep.2021.11.018)（核對依據：全文）
+265. <a id="r265"></a>[Hepatic transcatheter arterial chemoembolization complicated by postembolization syndrome](<https://pubmed.ncbi.nlm.nih.gov/22654264/>). Dhand et al. Semin Intervent Radiol 2011;28:207-11 [doi:10.1055/s-0031-1280666](https://doi.org/10.1055/s-0031-1280666)（核對依據：摘要）
+266. <a id="r266"></a>[North American Practice-Based Recommendations for Transjugular Intrahepatic Portosystemic Shunts in Portal Hypertension](<https://pubmed.ncbi.nlm.nih.gov/34274511/>). Boike et al. Clin Gastroenterol Hepatol 2022;20:1636-1662.e36 [doi:10.1016/j.cgh.2021.07.018](https://doi.org/10.1016/j.cgh.2021.07.018)（核對依據：全文）
+267. <a id="r267"></a>[Bleeding after Percutaneous Transhepatic Biliary Drainage: Incidence, Causes and Treatments](<https://pubmed.ncbi.nlm.nih.gov/29723964/>). Quencer et al. J Clin Med 2018;7: [doi:10.3390/jcm7050094](https://doi.org/10.3390/jcm7050094)（核對依據：全文）
+268. <a id="r268"></a>[Percutaneous nephrostomy: technical aspects and indications](<https://pubmed.ncbi.nlm.nih.gov/23204641/>). Dagli et al. Semin Intervent Radiol 2011;28:424-37 [doi:10.1055/s-0031-1296085](https://doi.org/10.1055/s-0031-1296085)（核對依據：摘要）
+269. <a id="r269"></a>[Complication rates of CT-guided transthoracic lung biopsy: meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/27108299/>). Heerink et al. Eur Radiol 2017;27:138-148 [doi:10.1007/s00330-016-4357-8](https://doi.org/10.1007/s00330-016-4357-8)（核對依據：全文）
+270. <a id="r270"></a>[Bronchial artery embolization](<https://pubmed.ncbi.nlm.nih.gov/19853230/>). Kalva Tech Vasc Interv Radiol 2009;12:130-8 [doi:10.1053/j.tvir.2009.08.006](https://doi.org/10.1053/j.tvir.2009.08.006)（核對依據：摘要）

@@ -25,13 +25,22 @@ a{color:var(--acc)}
 .top a{color:#8fd3c1}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:9px 20px;display:flex;gap:10px;align-items:center}
 .bar input[type=search]{flex:1;min-width:0;font:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
-.bar select{display:none;font:inherit;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);max-width:42%}
 .bar label{display:flex;gap:6px;align-items:center;font-size:14.5px;white-space:nowrap;color:var(--mut)}
 input[type=checkbox]{accent-color:var(--acc);width:18px;height:18px;margin:0}
 .wrap{display:grid;grid-template-columns:236px minmax(0,1fr);gap:28px;max-width:1120px;margin:0 auto;padding:20px}
 nav{position:sticky;top:70px;align-self:start;max-height:calc(100vh - 84px);overflow:auto;font-size:14.5px}
 nav a{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-radius:7px;color:var(--ink);text-decoration:none}
-nav a:hover{background:var(--soft)}
+nav summary{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:7px;cursor:pointer;list-style:none}
+nav summary::-webkit-details-marker{display:none}
+nav summary::before{content:"";flex:none;width:6px;height:6px;border:solid var(--mut);border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);transition:transform .15s}
+nav details[open]>summary::before{transform:rotate(45deg)}
+nav summary span{flex:1}
+nav details>a{margin-left:12px;padding:5px 10px;border-left:2px solid var(--line);border-radius:0 7px 7px 0;color:var(--mut)}
+nav details.cur>summary{font-weight:600;color:var(--acc)}
+nav a.cur{border-left-color:var(--acc);background:var(--soft);color:var(--ink);font-weight:500}
+nav a:hover,nav summary:hover{background:var(--soft)}
+#toc{display:none;font:inherit;font-weight:600;align-items:center;gap:7px;min-width:0;flex:1;padding:7px 12px;border:1px solid var(--acc);border-radius:8px;background:var(--panel);color:var(--acc);cursor:pointer;text-align:left}
+#toc b{flex:none}#here{font-weight:400;font-size:14px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 nav i{font-style:normal;color:var(--mut);font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ch{margin:0 0 40px}
 .ch>header{border-bottom:2px solid var(--acc);padding-bottom:6px;margin-bottom:12px}
@@ -63,18 +72,20 @@ mark{background:var(--mark);color:inherit;border-radius:2px}
 #none{padding:24px 0;color:var(--mut)}
 .refs{padding-left:2.4em;margin:0;font-size:14px;line-height:1.55;list-style:decimal}
 .refs li{padding:6px 0;overflow-wrap:anywhere}.refs b{font-weight:500;display:block}.refs span{display:block;color:var(--mut)}
+.hint{display:flex;gap:10px;align-items:flex-start;margin:0 0 16px;padding:11px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-size:14.5px;line-height:1.55}
+.hint input{margin-top:3px;flex:none}
 footer{max-width:1120px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:14px}
-@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);padding:16px 14px}nav{display:none}.bar{padding:9px 14px;flex-wrap:wrap}.bar select{display:block}.bar input[type=search]{flex:1 1 100%;order:3}.bar label{margin-left:auto}.top{padding:18px 14px}.sec{padding:12px 12px 4px}html{scroll-padding-top:122px}.ck{padding-top:4px}table{font-size:13px}th,td{min-width:3em;padding:6px 7px 6px 0;hyphens:auto;overflow-wrap:break-word}.tb{gap:8px}}
-@media print{.bar,nav,.ck{display:none!important}.wrap{display:block}.it{display:block}.sec{break-inside:auto;border:0;padding:0}.top{background:none;color:#000;padding:0}.top p{color:#333}}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);padding:16px 14px}nav{display:none;position:fixed;top:var(--bh,112px);left:0;right:0;bottom:0;z-index:4;max-height:none;align-self:stretch;padding:8px 14px 40px;background:var(--bg);font-size:16px;overscroll-behavior:contain}nav summary,nav a{padding:11px 10px}nav details>a{padding:10px}.open nav{display:block}.open{overflow:hidden}.bar{padding:9px 14px;flex-wrap:wrap}#toc{display:flex}.bar input[type=search]{flex:1 1 100%;order:3}.bar label{margin-left:auto}.top{padding:18px 14px}.sec{padding:12px 12px 4px}html{scroll-padding-top:122px}.ck{padding-top:4px}table{font-size:13px}th,td{min-width:3em;padding:6px 7px 6px 0;hyphens:auto;overflow-wrap:break-word}.tb{gap:8px}}
+@media print{.bar,nav,.ck,.hint{display:none!important}.wrap{display:block}.it{display:block}.sec{break-inside:auto;border:0;padding:0}.top{background:none;color:#000;padding:0}.top p{color:#333}}
 </style>
 </head>
 <body>
 <div class="top"><h1>放射影像重點筆記</h1>
-<p>個人整理，僅供參考，非任何學會或醫院的官方文件。依次專科分章，共 {{NI}} 條重點、{{NR}} 筆來源。醫學內容以英文書寫並沿用原文獻術語；台灣法規保留中文。點條文後的數字即可看出處；勾選代表已熟悉，進度只存在這台裝置。制度與考試相關事項請自行查閱<a href="https://www.rsroc.org.tw/" target="_blank" rel="noopener">中華民國放射線醫學會</a>最新簡章。</p>
+<p>個人整理，僅供參考，非任何學會或醫院的官方文件。依次專科分章，共 {{NI}} 條重點、{{NR}} 筆來源。醫學內容以英文書寫並沿用原文獻術語；台灣法規保留中文。點條文後的數字即可看出處。制度與考試相關事項請自行查閱<a href="https://www.rsroc.org.tw/" target="_blank" rel="noopener">中華民國放射線醫學會</a>最新簡章。</p>
 <p><a href="../">回 Rad Board</a></p></div>
-<div class="bar"><select id="jump" aria-label="跳到章節"></select><label><input type="checkbox" id="todo">只看未熟悉</label><input type="search" id="q" placeholder="搜尋，例如 LI-RADS、metformin、eGFR" aria-label="搜尋筆記"></div>
-<div class="wrap"><nav aria-label="章節">{{NAV}}<a href="#refs"><span>參考文獻</span><i>{{NR}}</i></a></nav>
-<main>{{BODY}}<p id="none" class="hide">找不到符合的條目，換個關鍵字或取消「只看未熟悉」。</p>
+<div class="bar"><button id="toc" type="button" aria-expanded="false" aria-controls="nav"><b>☰ 目錄</b><span id="here"></span></button><label title="隱藏已勾選（已熟悉）的條目"><input type="checkbox" id="todo">隱藏已熟悉</label><input type="search" id="q" placeholder="搜尋，例如 LI-RADS、metformin、eGFR" aria-label="搜尋筆記"></div>
+<div class="wrap"><nav id="nav" aria-label="目錄">{{NAV}}<a href="#refs"><span>參考文獻</span><i>{{NR}}</i></a></nav>
+<main><p class="hint"><input type="checkbox" checked disabled aria-hidden="true"><span><b>條目前的方框：讀熟了就打勾。</b>開啟上方「隱藏已熟悉」，就只留下還要複習的條目。目錄右側數字是「已熟悉／總數」。勾選紀錄只存在這台裝置的瀏覽器，不會上傳。</span></p>{{BODY}}<p id="none" class="hide">找不到符合的條目，換個關鍵字或取消「隱藏已熟悉」。</p>
 <section class="ch" id="refs"><header><h2>參考文獻</h2><p class="ex">「核對依據」表示撰寫時實際讀到的範圍：全文、摘要或網頁。只讀到摘要的條目，引用前請自行查閱原文。</p></header><ol class="refs">{{REFS}}</ol></section></main></div>
 <footer>更新：{{UPD}}。個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻；藥物劑量與處置請以現行指引為準。文獻資料取自 PubMed。製作：JH CHIU MD，以 Claude 協助整理。</footer>
 <script>
@@ -103,9 +114,21 @@ function filter(){const q=$("#q").value.trim().toLowerCase(),t=$("#todo").checke
   $$("main>.ch:not(#refs)").forEach(s=>s.classList.toggle("hide",!$(".sec:not(.hide)",s)));
   $("#refs").classList.toggle("hide",!!q||t);$("#none").classList.toggle("hide",n>0)}
 let h;$("#q").addEventListener("input",()=>{clearTimeout(h);h=setTimeout(filter,120)});$("#todo").addEventListener("change",filter);
-// 手機章節選單
-const j=$("#jump");$$("nav a").forEach(a=>j.add(new Option($("span",a).textContent,a.getAttribute("href"))));
-j.addEventListener("change",()=>{if($("#q").value||$("#todo").checked){$("#q").value="";$("#todo").checked=false;filter()}location.hash=j.value;$(j.value).scrollIntoView()});
+// 目錄
+const root=document.documentElement,bar=$(".bar"),toc=$("#toc"),nav=$("#nav"),secs=$$(".sec");
+function open(v){if(v&&bar.getBoundingClientRect().top>0)scrollTo({top:bar.offsetTop,behavior:"instant"});root.style.setProperty("--bh",bar.offsetHeight+"px");root.classList.toggle("open",v);toc.setAttribute("aria-expanded",v);$("b",toc).textContent=v?"✕ 關閉":"☰ 目錄";if(v){const c=$(".cur",nav);if(c)c.scrollIntoView({block:"start",behavior:"instant"})}}
+toc.addEventListener("click",()=>open(!root.classList.contains("open")));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")open(false)});
+$("#q").addEventListener("focus",()=>open(false));$("#todo").addEventListener("change",()=>open(false));
+nav.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;e.preventDefault();open(false);
+  if($("#q").value||$("#todo").checked){$("#q").value="";$("#todo").checked=false;filter()}
+  history.replaceState(null,"",a.getAttribute("href"));$(a.getAttribute("href")).scrollIntoView({behavior:"instant"})});
+let last="",tk=0;
+function spy(){tk=0;const y=bar.getBoundingClientRect().bottom+40;let c=null;for(const x of secs){if(x.classList.contains("hide"))continue;if(x.getBoundingClientRect().top<=y)c=x;else break}
+  const id=c?c.id:"";if(id===last)return;last=id;$$(".cur",nav).forEach(x=>x.classList.remove("cur"));
+  if(!c){$("#here").textContent="";return}
+  const a=$('a[href="#'+id+'"]',nav),d=a.parentNode;a.classList.add("cur");d.classList.add("cur");$$("details",nav).forEach(x=>x.open=x===d);$("#here").textContent=a.textContent}
+addEventListener("scroll",()=>{if(!tk)tk=requestAnimationFrame(spy)},{passive:true});spy();
 })();
 </script>
 </body>
