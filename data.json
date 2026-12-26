@@ -225,96 +225,6 @@
   },
   {
    "grp": "dx",
-   "id": "msk",
-   "name": "Musculoskeletal",
-   "q": "(musculoskeletal OR bone OR joint OR knee OR shoulder OR hip OR ankle OR tendon OR cartilage)",
-   "j": [
-    "Skeletal Radiol",
-    "Semin Musculoskelet Radiol"
-   ],
-   "g": [
-    {
-     "w": "2026-12-19",
-     "d": "2026-11",
-     "k": "RADS",
-     "o": "Eur J Radiol",
-     "t": "Muscle-Injury Reporting and Data System (Muscle-RADS): A concept for standardized MR-imaging and reporting of muscle injury",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43198429/",
-     "p": "提出 Muscle-RADS 1.0：依受傷的最高層級結構（肌肉、深筋膜、結締組織、肌腱）分 0–6 級，再依截面受累比例細分 a–c，並訂出最低 MRI 掃描要求與固定報告句式。"
-    },
-    {
-     "w": "2026-12-14",
-     "d": "2026-12",
-     "k": "Consensus",
-     "o": "SSR · Skeletal Radiol",
-     "t": "Standardized reporting of the rotator cuff (Society of Skeletal Radiology sponsored consensus paper)",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43158863/",
-     "p": "SSR 共識：定義旋轉肌袖正常 MRI 解剖與足印區，並提出撕裂描述、分級與結構化報告的標準用語。",
-     "f": "2.2",
-     "fy": "2024"
-    },
-    {
-     "w": "2026-12-07",
-     "d": "2026-12",
-     "k": "Guideline",
-     "o": "ACR AC · JACR",
-     "t": "ACR Appropriateness Criteria® Delayed Fracture Healing",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43142325/",
-     "p": "ACR 適當性準則新主題：骨折延遲癒合／不癒合的影像評估，建議結合時間、臨床與影像條件判定，涵蓋 X 光、CT 等選擇。",
-     "f": "5.3",
-     "fy": "2025"
-    },
-    {
-     "w": "2026-11-30",
-     "d": "2026-11",
-     "k": "Consensus",
-     "o": "Multisociety · Arch Osteoporos",
-     "t": "Standardized framework for periprosthetic DXA in hip and knee arthroplasty: multisociety RAND/UCLA consensus recommendations",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43071296/",
-     "p": "多學會 RAND/UCLA 共識：統一髖、膝關節置換後假體周圍 DXA 的擷取、ROI、LSC 判讀與結構化報告，但不建議常規篩檢。"
-    },
-    {
-     "w": "2026-11-30",
-     "d": "2026-11",
-     "k": "Consensus",
-     "o": "SSR · Skeletal Radiol",
-     "t": "SSR AI committee position statement: top 10 high-impact AI applications and value propositions for musculoskeletal radiologists",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43073385/",
-     "p": "SSR AI 委員會調查百餘位會員，列出對骨骼肌肉放射科最有價值的 10 大 AI 應用與價值主張。",
-     "f": "2.2",
-     "fy": "2024"
-    },
-    {
-     "w": "2026-11-19",
-     "d": "2026-04",
-     "o": "ACR AC",
-     "t": "Chronic Foot Pain: Update 2025",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/41701128/",
-     "p": "JACR 2026;23(4):681-699。",
-     "k": "Guideline"
-    },
-    {
-     "w": "2026-11-19",
-     "d": "2026-03",
-     "o": "ACR AC",
-     "t": "Chronic Ankle Pain: Update 2025",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/41817475/",
-     "p": "ACR 適當性準則 2025 更新：慢性踝關節痛先以 X 光為初始檢查，再依懷疑病因（骨軟骨病灶、肌腱韌帶、夾擠、跗骨聯合等）選擇 MRI、CT 或超音波。",
-     "k": "Guideline"
-    },
-    {
-     "w": "2026-11-19",
-     "d": "2025-11",
-     "o": "ACR AC",
-     "t": "Suspected Osteomyelitis of the Foot in Patients With DM: 2025 Update",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/41193054/",
-     "p": "X 光為首選；陰性／不確定時下一步多為 MRI。",
-     "k": "Guideline"
-    }
-   ]
-  },
-  {
-   "grp": "dx",
    "id": "chest",
    "name": "Thoracic",
    "q": "(thoracic OR chest OR lung OR pulmonary OR pleura*)",
@@ -1065,6 +975,96 @@
    ],
    "par": "Abdominal",
    "sub": "GYN"
+  },
+  {
+   "grp": "dx",
+   "id": "msk",
+   "name": "Musculoskeletal",
+   "q": "(musculoskeletal OR bone OR joint OR knee OR shoulder OR hip OR ankle OR tendon OR cartilage)",
+   "j": [
+    "Skeletal Radiol",
+    "Semin Musculoskelet Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-19",
+     "d": "2026-11",
+     "k": "RADS",
+     "o": "Eur J Radiol",
+     "t": "Muscle-Injury Reporting and Data System (Muscle-RADS): A concept for standardized MR-imaging and reporting of muscle injury",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43198429/",
+     "p": "提出 Muscle-RADS 1.0：依受傷的最高層級結構（肌肉、深筋膜、結締組織、肌腱）分 0–6 級，再依截面受累比例細分 a–c，並訂出最低 MRI 掃描要求與固定報告句式。"
+    },
+    {
+     "w": "2026-12-14",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "SSR · Skeletal Radiol",
+     "t": "Standardized reporting of the rotator cuff (Society of Skeletal Radiology sponsored consensus paper)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43158863/",
+     "p": "SSR 共識：定義旋轉肌袖正常 MRI 解剖與足印區，並提出撕裂描述、分級與結構化報告的標準用語。",
+     "f": "2.2",
+     "fy": "2024"
+    },
+    {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ACR AC · JACR",
+     "t": "ACR Appropriateness Criteria® Delayed Fracture Healing",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43142325/",
+     "p": "ACR 適當性準則新主題：骨折延遲癒合／不癒合的影像評估，建議結合時間、臨床與影像條件判定，涵蓋 X 光、CT 等選擇。",
+     "f": "5.3",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "Multisociety · Arch Osteoporos",
+     "t": "Standardized framework for periprosthetic DXA in hip and knee arthroplasty: multisociety RAND/UCLA consensus recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43071296/",
+     "p": "多學會 RAND/UCLA 共識：統一髖、膝關節置換後假體周圍 DXA 的擷取、ROI、LSC 判讀與結構化報告，但不建議常規篩檢。"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "SSR · Skeletal Radiol",
+     "t": "SSR AI committee position statement: top 10 high-impact AI applications and value propositions for musculoskeletal radiologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43073385/",
+     "p": "SSR AI 委員會調查百餘位會員，列出對骨骼肌肉放射科最有價值的 10 大 AI 應用與價值主張。",
+     "f": "2.2",
+     "fy": "2024"
+    },
+    {
+     "w": "2026-11-19",
+     "d": "2026-04",
+     "o": "ACR AC",
+     "t": "Chronic Foot Pain: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41701128/",
+     "p": "JACR 2026;23(4):681-699。",
+     "k": "Guideline"
+    },
+    {
+     "w": "2026-11-19",
+     "d": "2026-03",
+     "o": "ACR AC",
+     "t": "Chronic Ankle Pain: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41817475/",
+     "p": "ACR 適當性準則 2025 更新：慢性踝關節痛先以 X 光為初始檢查，再依懷疑病因（骨軟骨病灶、肌腱韌帶、夾擠、跗骨聯合等）選擇 MRI、CT 或超音波。",
+     "k": "Guideline"
+    },
+    {
+     "w": "2026-11-19",
+     "d": "2025-11",
+     "o": "ACR AC",
+     "t": "Suspected Osteomyelitis of the Foot in Patients With DM: 2025 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41193054/",
+     "p": "X 光為首選；陰性／不確定時下一步多為 MRI。",
+     "k": "Guideline"
+    }
+   ]
   },
   {
    "grp": "dx",
