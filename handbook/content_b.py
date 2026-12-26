@@ -92,6 +92,33 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
   ("Hypodense splenic lesion: hemangioma is the commonest benign tumor, lymphoma the commonest malignant one. Heterogeneous enhancement in the arterial phase is normal.", "23208585"),
   ("Splenic torsion: whorled pedicle. Subcapsular hematoma is linked to delayed rupture.", "26883137"),
  ]),
+ ("Liver and spleen trauma: AAST 2018 CT criteria", [
+  T(["Grade", "Liver", "Spleen"], [["I", "Subcapsular hematoma <10%; laceration <1 cm deep", "Subcapsular hematoma <10%; laceration <1 cm deep; capsular tear"], ["II", "Subcapsular 10–50%; intraparenchymal hematoma <10 cm; laceration 1–3 cm deep and ≤10 cm long", "Subcapsular 10–50%; intraparenchymal hematoma <5 cm; laceration 1–3 cm deep"], ["III", "Subcapsular >50% or ruptured hematoma; intraparenchymal >10 cm; laceration >3 cm; vascular injury or active bleeding contained within the liver", "Subcapsular >50%; ruptured or intraparenchymal hematoma ≥5 cm; laceration >3 cm"], ["IV", "Disruption of 25–75% of a lobe; active bleeding into the peritoneum", "Vascular injury or active bleeding confined within the capsule; segmental or hilar vessel laceration with >25% devascularization"], ["V", "Disruption of >75% of a lobe; juxtahepatic venous injury", "Active bleeding into the peritoneum; shattered spleen; hilar injury that devascularizes the spleen"]], "W_aast", "AAST organ injury scale, 2018 revision (imaging criteria)"),
+  ("A contained vascular injury is at least grade III in the liver but grade IV in the spleen.", "W_aast"),
+  ("Vascular injury (pseudoaneurysm or AV fistula) fades on the delayed phase; active bleeding increases in size or attenuation.", "W_aast"),
+  ("Scan in arterial and portal venous phases to detect vascular injury.", "W_aast"),
+  ("Multiple grade I or II injuries: advance one grade, up to grade III.", "W_aast"),
+  ("WSES adds hemodynamic status: any AAST grade in an unstable patient is WSES IV.", "27766112"),
+  ("Splenic embolization: contrast extravasation or vascular injury on admission CT, and AAST IV–V even without extravasation (WSES 2022).", "36224617"),
+ ]),
+ ("Sclerosing cholangitis", [
+  ("PSC: multifocal short strictures alternating with normal or mildly dilated ducts give a beaded appearance on MRCP.", "26798213 36063181"),
+  ("Late PSC: caudate and left lateral hypertrophy with right atrophy gives a rounded liver, although morphology varies.", "36063181"),
+  ("Avoid the term “dominant stricture” when only MRCP is available.", "36063181"),
+  ("IgG4-related: long, symmetric, circumferential wall thickening with delayed enhancement, most often in the intrapancreatic common bile duct.", "26798213"),
+  ("Recurrent pyogenic cholangitis: intrahepatic pigment stones, dilated central ducts and rapid peripheral tapering (arrowhead appearance).", "26798213"),
+  ("PSC carries a 10–15% risk of cholangiocarcinoma.", "26798213"),
+ ]),
+ ("Incidental pancreatic cysts: consensus points", [
+  ("MRI assesses communication with the main pancreatic duct as well as EUS does.", "30887737"),
+  ("Growth of more than 2 mm/year or 5 mm in 2 years needs further work-up to exclude malignancy (Korean consensus 2017).", "30887737"),
+ ]),
+ ("Stomach: cancer staging and postoperative findings", [
+  ("T-staging accuracy: EUS about 75% pooled; CT 77.1–88.9% across studies.", "30789792"),
+  ("CT misses most peritoneal metastases in one series (sensitivity 28.3%, specificity 98.9%). Staging laparoscopy has a sensitivity of 64.3–94%.", "30789792"),
+  ("Internal hernia after Roux-en-Y: mesenteric vessel whirl sign is the most sensitive finding. Check the jejunojejunostomy mesenteric defect and Petersen’s space behind the Roux limb.", "32524781"),
+  ("Suspected anastomotic leak: contrast swallow first. A track-like or cavity-like contrast collection at the anastomosis suggests a leak.", "32524781"),
+ ]),
 ])
 
 chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
@@ -163,6 +190,28 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
  ("Pelvic floor", [
   ("MRI of prolapse (ESUR/ESGAR): measure from the pubococcygeal line, drawn from the inferior pubic symphysis to the last coccygeal joint. Grade by the “rule of three”; rectocele and anorectal junction descent have their own scales.", "27488850"),
  ]),
+ ("Urinary stones", [
+  ("Non-contrast CT is the most accurate test, with a sensitivity of about 95%.", "27578040"),
+  ("CT shows uric acid, xanthine and cystine stones that are radiolucent on radiographs. Exceptions: pure matrix and indinavir stones (15–30 HU).", "26166961"),
+  ("Secondary signs of a ureteral stone: perinephric fat stranding, periureteral edema, hydroureter and hydronephrosis.", "26166961"),
+  ("Radiographs are best for following growth of known stones and less useful for acute stones.", "27578040"),
+  ("Identify uric acid stones, because they can be dissolved with oral medication.", "26166961"),
+ ]),
+ ("Retroperitoneal sarcoma", [
+  ("Liposarcoma (40–70%) and leiomyosarcoma (27%) are the most common types. First look for abnormal macroscopic fat.", "37296946"),
+  ("Leiomyosarcoma tends to invade vessels or arise from the IVC.", "37296946"),
+  ("Pitfalls: underestimating the well-differentiated part of a liposarcoma, and missing extension through the inguinal ligament or other abdominal wall openings.", "37296946"),
+  ("Confirm with image-guided coaxial core needle biopsy; it may underestimate grade.", "37296946"),
+ ]),
+ ("Pelvic inflammatory disease and postpartum hemorrhage", [
+  ("Spectrum: cervicitis, endometritis, salpingitis, pyosalpinx, tubo-ovarian abscess. A dilated fallopian tube separates tubo-ovarian abscess from a complex adnexal tumor.", "31858287"),
+  ("Early postpartum hemorrhage: atony, trauma, placenta accreta spectrum or coagulopathy. Late: more often retained products or placental-site subinvolution, rarely a high-flow vascular lesion.", "34902107"),
+ ]),
+ ("Fetal MRI: when to use", [
+  ("Second-line study after ultrasound.", "37558926"),
+  ("CNS indications: ventriculomegaly, midline and posterior fossa malformation, ischemic or hemorrhagic lesion, infection and neural tube defect.", "37558926"),
+  ("Body indications: congenital diaphragmatic hernia, neck mass or airway obstruction, lung malformation, sacrococcygeal teratoma and lower urinary tract obstruction.", "37558926"),
+ ]),
 ])
 
 chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
@@ -231,6 +280,40 @@ chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
   ("Osteomalacia: pseudofractures of pelvis, scapula and ribs. Rickets: wide physis with irregular, splayed metaphysis.", "28685007"),
   ("Pelvic ring fractures (Young–Burgess): lateral compression 50–70%, anteroposterior compression 20–30%, vertical shear about 14%.", "35204475"),
   ("Arterial pelvic bleeding: aorta-dense extravasation that enlarges on later phases. A CT blush has 80–90% sensitivity; early embolization has high success.", "35204475 | 30225676"),
+ ]),
+ ("Upper limb fractures and dislocation", [
+  ("Scaphoid: radiographs detect no more than 70%. If they are negative and suspicion remains, do MRI (or CT) within 3–5 days.", "32175096"),
+  ("Scaphoid: CT with coronal and sagittal reconstructions is best for classification, displacement and union.", "32175096"),
+  ("Scaphoid: the proximal pole has a single vascular supply, which carries 70–80% of the intraosseous flow. Proximal fractures should generally be treated with internal fixation.", "32175096"),
+  ("Distal radius: report radial inclination, volar or dorsal tilt, intra-articular step or gap, and ulnar variance or radial shortening.", "26568715"),
+  ("Anterior shoulder dislocation: Hill-Sachs lesion is a posterosuperior humeral head compression fracture; Bankart lesion is an inferior labral avulsion from the glenoid rim.", "28932699"),
+  ("Glenoid bone loss of 20–25% of the inferior width usually needs bony repair. CT measures the fragment best.", "28932699"),
+  ("Posterior shoulder dislocation is missed in about 50%: the AP view may look nearly normal. Look for a reverse (anterior) Hill-Sachs lesion and get an axillary or scapular Y view.", "28932699"),
+  ("TFCC: blood supply is concentrated at the peripheral insertions and the central disc is relatively avascular, which affects healing.", "42002607"),
+ ]),
+ ("Hip, ankle and foot fractures", [
+  T(["Garden type", "Femoral neck fracture on AP view"], [["I", "Incomplete or valgus-impacted"], ["II", "Complete, nondisplaced"], ["III", "Complete, partially displaced"], ["IV", "Complete, fully displaced"]], "32244621 35078436", "Garden classification"),
+  T(["Weber type", "Fibular fracture level", "Main Lauge-Hansen pattern"], [["A", "Below the syndesmosis", "Supination-adduction"], ["B", "At the syndesmosis", "Supination-external rotation, some pronation-abduction"], ["C", "Above the syndesmosis", "Pronation-external rotation, some pronation-abduction"]], "32376947", "Danis-Weber classification"),
+  ("Easily missed at the ankle: posterior malleolar, high fibular and Tillaux fractures.", "32376947"),
+  ("Maisonneuve fracture: proximal fibular fracture, AO type C3.", "29367914"),
+  ("Lisfranc injury: use weight-bearing radiographs. Look for diastasis between the medial cuneiform and second metatarsal, a fleck sign, and a second metatarsal that no longer lines up with the middle cuneiform.", "41522288"),
+  ("Syndesmotic injury makes up to 12% of ankle sprains; it is less common than lateral ligament injury but more debilitating.", "33101556"),
+ ]),
+ ("CPPD", [
+  ("Chondrocalcinosis: punctate and linear densities, typically in the triangular fibrocartilage, pubic symphysis and knee menisci.", "25761927"),
+  ("Radiographs detect only about 40% of clinically important CPPD.", "25761927"),
+  ("Compared with osteoarthritis, it more often affects the glenohumeral joint, wrist and second and third MCP joints, with large subchondral cysts.", "25761927"),
+ ]),
+ ("Bone metastasis", [
+  ("Radiographs need more than 50–70% bone destruction to show a lesion reliably.", "26339464"),
+  ("Kidney, thyroid and lung metastases are mainly lytic; prostate metastases are usually sclerotic.", "26339464"),
+  ("Reported sensitivity and specificity: MRI 95% and 90%; bone scintigraphy 78% and 48%; CT 74% and 56%.", "26339464"),
+ ]),
+ ("Joint replacement", [
+  ("Loosening: lucency >2 mm around the implant or progressive lucency. Compare serial radiographs; stable lucency can be normal.", "34777990"),
+  ("Infection: radiographs change late. Fluid collection, synovitis and sinus tract are more sensitive and specific CT signs than bone changes; lamellated hyperintense synovitis is specific on MRI.", "34777990"),
+  ("Particle disease: wear debris causes synovitis and geographic osteolysis; MRI is most sensitive.", "34777990"),
+  ("MRI near metal: use fast spin echo and STIR or Dixon, avoid gradient echo; SEMAC and MAVRIC reduce artifact but take longer.", "34777990"),
  ]),
 ])
 
@@ -303,6 +386,39 @@ chap("pe", "小兒影像 Pediatric", "", [
   ("Juvenile idiopathic arthritis: MRI is the method of choice for early temporomandibular joint inflammation.", "27679727"),
   ("Achondroplasia: narrow foramen magnum and short clivus predispose to craniocervical stenosis.", "33914619"),
  ]),
+ ("Neonatal respiratory distress", [
+  T(["Disease", "Typical infant", "Chest radiograph"], [["Transient tachypnea", "Term or late preterm; lasts 24–72 h", "Streaky interstitial markings, fluid in the interlobar fissure"], ["Respiratory distress syndrome", "Mostly premature; first hours of life", "Diffuse bilateral ground glass with air bronchograms"], ["Meconium aspiration", "Term or post-term; from birth", "Streaky then patchy infiltrates with hyperinflation"], ["Neonatal pneumonia", "Prolonged membrane rupture, maternal infection, prematurity", "Bilateral opacities, air bronchograms, possible effusion"]], "25274969", "Respiratory distress in the newborn"),
+  ("Bronchopulmonary dysplasia: coarse interstitial markings, atelectasis and areas of hyperexpansion.", "28725645"),
+ ]),
+ ("Congenital diaphragmatic hernia", [
+  ("About 85% are left-sided. Bowel, stomach or liver may herniate.", "35623622"),
+  ("Poor prenatal signs: liver herniation, low observed/expected lung-to-head ratio, and MRI observed/expected total fetal lung volume <25%.", "35623622"),
+ ]),
+ ("Choledochal cyst", [
+  ("Todani type II: true diverticulum of the extrahepatic duct. Type III: choledochocele within the duodenal wall. Type IVA: extra- and intrahepatic. Type IVB: multiple extrahepatic dilatations.", "19182506"),
+  ("Look for an anomalous pancreaticobiliary union. Complications include stones, cholangitis, pancreatitis and cholangiocarcinoma.", "19182506"),
+ ]),
+ ("Elbow fractures", [
+  ("Anterior humeral line should cross the middle third of the capitellum. In an extension-type supracondylar fracture the capitellum lies behind it.", "28286625"),
+  ("The line crosses the middle third in only 42% of children under 4 years, versus 62% at 4–9 years.", "28286625"),
+  ("A posterior fat pad sign may indicate an occult fracture.", "28286625"),
+  ("Ossification order (CRITOL): capitellum, radial head, medial (internal) epicondyle, trochlea, olecranon, lateral epicondyle.", "28286625"),
+  ("With an ulnar fracture, check the radiocapitellar line for radial head dislocation.", "28286625"),
+ ]),
+ ("Adolescent ankle fractures", [
+  ("Tillaux fracture: Salter-Harris III of the anterolateral distal tibial epiphysis. Triplane fracture: sagittal through the epiphysis, transverse through the physis, coronal through the posterior metaphysis.", "33569097"),
+  ("Both occur because the distal tibial physis closes asymmetrically, with the anterolateral part last.", "33569097"),
+  ("Use CT to measure the articular step; >2 mm needs anatomical reduction and fixation.", "33569097"),
+ ]),
+ ("Perthes disease", [
+  ("Typical age 3–7 years, boys about 4:1. Stages: initial, condensation, fragmentation, repair, healing.", "19730720"),
+  ("Herring classification uses lateral pillar height on the AP view in early fragmentation, and is more reliable and prognostic than Catterall.", "19730720"),
+  ("Head-at-risk signs: lateral subluxation, lateral epiphyseal calcification and metaphyseal cyst.", "19730720"),
+  ("MRI finds early disease when radiographs are normal.", "19730720"),
+ ]),
+ ("Neurofibromatosis type 1", [
+  ("Imaging-related features in the diagnostic criteria: neurofibroma, optic pathway glioma, sphenoid dysplasia, and anterolateral bowing or pseudarthrosis of a long bone.", "34012067"),
+ ]),
 ])
 
 chap("br", "乳房影像 Breast", "", [
@@ -343,6 +459,20 @@ chap("br", "乳房影像 Breast", "", [
   ("After neoadjuvant chemotherapy MRI is the most widely used accurate method for residual tumor. It is reliable for concentric shrinkage, less so for nested or dendritic shrinkage.", "35669440"),
   ("Silicone implant rupture can be intra- or extracapsular; silicone may reach axillary, internal mammary and mediastinal nodes, and even liver and spleen. In nodes it gives a “snowstorm” on US.", "29658786 | 35996624"),
  ]),
+ ("Nipple discharge", [
+  ("Suspicious: spontaneous, unilateral, uniductal, persistent, bloody or serous, or with a mass. Papilloma and ductal ectasia are the most common causes.", "29307929"),
+  ("Mammography comes first but has only 20–25% sensitivity here, so a negative study does not exclude disease.", "29307929"),
+  ("If mammography and ultrasound are negative, MRI finds the cause in 56–61% and has a negative predictive value of 87–98.2% for malignancy.", "33544650"),
+ ]),
+ ("Pregnancy and lactation", [
+  ("Pregnancy-associated breast cancer: diagnosed during pregnancy, the first year postpartum or breastfeeding.", "33062467"),
+  ("Ultrasound is the initial test. Mammography is recommended when cancer is clinically suspected (sensitivity 78–90%).", "33062467"),
+  ("Gadolinium crosses the placenta, so MRI is not routine in pregnancy; it is safe during breastfeeding.", "33062467"),
+ ]),
+ ("Axillary lymph nodes", [
+  ("Normal node: oval or bean-shaped, usually no larger than 1 cm.", "27103998"),
+  ("Suspicious: thick hypoechoic cortex, blurred or absent hilum, rounded shape.", "27103998"),
+ ]),
 ])
 
 chap("us", "超音波 Ultrasound", "", [
@@ -370,6 +500,12 @@ chap("us", "超音波 Ultrasound", "", [
  ("Lung ultrasound", [
   ("B-lines: laser-like vertical artifacts from the pleural line to the bottom of the screen, moving with lung sliding. They occur in edema, interstitial disease, contusion and pneumonia.", "35993596"),
   ("Pneumothorax: absent pleural sliding, supported by a lung point.", "35993596"),
+ ]),
+ ("FAST and eFAST", [
+  ("Views for free fluid include the hepatorenal space (Morison’s pouch). Detection reaches 85% sensitivity only above 150–200 mL.", "37576415"),
+  ("eFAST adds the chest to look for pneumothorax and pleural effusion.", "40429451"),
+  ("Lung sliding (seashore sign) argues against pneumothorax at that point; a lung point indicates pneumothorax.", "40429451"),
+  ("In one series of blunt abdominal trauma, sensitivity was 69% and specificity 99%: a negative scan does not exclude injury.", "40429451"),
  ]),
 ])
 
@@ -435,5 +571,16 @@ chap("nm", "核醫與腫瘤療效評估 Nuclear medicine & oncologic response", 
   ("Diuretic renography tests drainage under the high urine flow produced by furosemide. T½ is the time for renal activity to fall to 50% of its maximum.", "29852947"),
   ("Parathyroid: sestamibi plus neck US detects 81–95%; sensitivity is better for adenoma than hyperplasia. Fluorocholine PET/CT is a second-line option; about 16% of glands are ectopic.", "33839893"),
   ("Pheochromocytoma and paraganglioma: tracer choice depends on site and genotype; options include ⁶⁸Ga-DOTA-SSA, ¹⁸F-FDOPA, ¹²³I-MIBG and FDG.", "38206185"),
+ ]),
+ ("Transthyretin cardiac amyloidosis: bone-tracer scan", [
+  T(["Perugini grade", "Myocardial uptake", "Reading"], [["0", "None", "Not suggestive"], ["1", "Less than bone", "Equivocal"], ["2", "Similar to bone", "Positive"], ["3", "Greater than bone", "Positive"]], "36537896", "Visual grading of 99mTc bone-avid tracer uptake"),
+  ("Exclude monoclonal protein first with serum and urine immunofixation and serum free light chains, because AL amyloidosis can also take up tracer.", "36537896"),
+  ("SPECT, preferably SPECT/CT, is required to separate myocardial uptake from blood pool. Image at 2–3 hours.", "36537896"),
+  ("False positives: blood pool, recent myocardial infarction and other myocardial injury.", "36537896"),
+ ]),
+ ("Amyloid PET", [
+  ("Negative: uptake stays in white matter, so gray–white contrast is preserved. Positive: cortical uptake equals or exceeds white matter and the contrast is lost.", "35649652"),
+  ("Use for objectively confirmed cognitive impairment with uncertain cause. Do not use to grade dementia severity or to test unimpaired people.", "35649652"),
+  ("Amyloid is common in older unimpaired adults, so positive predictive value falls with age.", "35649652"),
  ]),
 ])

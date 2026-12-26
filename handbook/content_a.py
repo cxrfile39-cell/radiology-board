@@ -294,6 +294,32 @@ chap("nr", "神經影像 Neuroradiology", "", [
   ("Ependymoma: commonest intramedullary tumor in adults; central and well defined. Astrocytoma: commonest in children; eccentric and ill defined.", "39777329"),
   ("Cord hemangioblastoma: intensely enhancing nodule with feeding-vessel flow voids.", "29949034"),
  ]),
+ ("Traumatic hemorrhage and axonal injury", [
+  T(["Lesion", "CT appearance", "Boundaries and sites"], [["Epidural hematoma", "Biconvex, hyperattenuating; low-attenuation swirl sign suggests active bleeding", "Rarely crosses sutures, can cross the midline"], ["Subdural hematoma", "Crescent-shaped, hyperdense when acute", "Crosses sutures but not dural reflections"], ["Contusion", "Small high-attenuation foci in gyral crests, often with edema", "Inferior frontal and anterior temporal lobes"], ["Diffuse axonal injury", "Often subtle: punctate high-density or low-attenuation foci", "Gray–white junction, corpus callosum, brainstem"]], "26607650", "Traumatic brain lesions on non-contrast CT"),
+  ("Epidural hematoma is commonly associated with skull fracture and arterial bleeding, such as the middle meningeal artery. Subdural hematoma is commonly caused by shearing of bridging veins.", "30577545"),
+  ("Diffuse axonal injury: non-contrast CT has low sensitivity. Gradient-echo MRI shows small hemorrhages and DWI is most sensitive acutely.", "26607650"),
+  ("About 25–45% of contusions enlarge over time.", "26607650"),
+  ("Subfalcine herniation: midline shift, compressed ipsilateral ventricle, dilated contralateral ventricle. Descending transtentorial herniation: effaced ambient and suprasellar cisterns. Tonsillar herniation: effaced cisterna magna.", "26607650"),
+ ]),
+ ("Meningioma", [
+  ("CT: sharply circumscribed, homogeneous, iso- to hyperdense dural-based mass, often with calcification and hyperostosis.", "38844366"),
+  ("A dural tail reflects reactive fibrovascular tissue and does not necessarily mean dural invasion.", "38844366"),
+  ("Features suggesting higher grade: irregular shape, non-skull-base location, heterogeneous enhancement, disrupted tumor–brain interface, necrosis, large volume and lower ADC.", "38844366"),
+  ("TERT promoter mutation or homozygous CDKN2A/B deletion defines CNS WHO grade 3.", "38844366"),
+  ("DOTATATE PET helps separate meningioma from mimics, detect recurrence and plan radiation therapy.", "38844366"),
+ ]),
+ ("Epilepsy MRI", [
+  ("Use coronal sequences perpendicular to the long axis of the hippocampus to show mesial temporal sclerosis.", "26375569"),
+  ("Hippocampal sclerosis: T2 hyperintensity and hippocampal atrophy; the fornix and mammillary body may also be atrophic.", "26375569"),
+  ("Focal cortical dysplasia: cortical thickening, blurred gray–white junction and T2/FLAIR hyperintensity. A wedge-shaped tail toward the ventricle is the transmantle sign.", "26375569"),
+  ("3 T MRI is preferable in refractory epilepsy with a negative or equivocal 1.5 T scan.", "26375569"),
+ ]),
+ ("Leukodystrophies", [
+  ("X-linked adrenoleukodystrophy: confluent T2 hyperintensity in the parieto-occipital white matter and corpus callosum.", "38390857"),
+  ("Alexander disease: extensive frontal white matter abnormality with a periventricular rim, basal ganglia, thalamic and brainstem changes.", "38390857"),
+  ("Metachromatic leukodystrophy (arylsulfatase A deficiency) can show a tigroid or leopard-skin pattern.", "38390857"),
+  ("Canavan disease: T2 hyperintensity involves the subcortical U-fibers.", "38390857"),
+ ]),
 ])
 
 chap("hn", "頭頸影像 Head & neck", "", [
@@ -341,6 +367,32 @@ chap("hn", "頭頸影像 Head & neck", "", [
   T(["Le Fort", "Distinguishing break (all involve the pterygoid plates)"], [["I", "Anterolateral margin of the nasal fossa"], ["II", "Inferior orbital rim"], ["III", "Zygomatic arch"]], "32193796"),
   ("Orbital fracture: report the position and shape of the inferior rectus, since entrapment causes diplopia.", "32193796"),
   ("Naso-orbito-ethmoid fracture: classified by injury at the medial canthal tendon attachment; the nasofrontal duct may be disrupted.", "32193796"),
+ ]),
+ ("Oropharyngeal cancer and HPV", [
+  ("HPV-positive primary tumors are smaller, more often exophytic, and less often ulcerated or necrotic than HPV-negative tumors.", "34455992"),
+  ("Extranodal extension in HPV-positive disease: CT has a pooled sensitivity of 77% and specificity of 60%; no imaging gold standard exists.", "36071683"),
+ ]),
+ ("Sinonasal tumors", [
+  ("Squamous cell carcinoma is the most common malignant sinonasal tumor (80%), followed by adenocarcinoma.", "22571851"),
+  ("Unenhanced T1 and T2 MRI help separate tumor from mucus or fluid-filled sinuses.", "22571851"),
+  ("Bone remodeling does not exclude malignancy: sarcoma, minor salivary gland carcinoma, plasmacytoma, large cell lymphoma and olfactory neuroblastoma can remodel bone.", "22571851"),
+  ("Juvenile nasopharyngeal angiofibroma: adolescent male, tumor at the pterygoid plates that grows into and widens the pterygopalatine fossa.", "22571851"),
+  ("On CT always check the orbital walls, cribriform plate, pterygopalatine fossa, pterygoid plates and posterior wall of the frontal sinus.", "22571851"),
+ ]),
+ ("Otosclerosis", [
+  ("Fenestral type: hypodense focus at the fissula ante fenestram. Retrofenestral (cochlear) type: double-ring appearance around the cochlea (Valvassori sign).", "40534439"),
+  ("High-resolution CT sensitivity ranges from 60% to 95%, so a normal CT does not exclude it.", "40534439"),
+ ]),
+ ("Retinoblastoma", [
+  ("Most common intraocular tumor in children. Ultrasound shows an echogenic mass with fine calcifications.", "21850471"),
+  ("MRI evaluates postlaminar optic nerve invasion, massive choroidal or scleral invasion and anterior segment involvement, the key risk factors for metastasis and recurrence.", "21850471"),
+  ("Include the brain: trilateral retinoblastoma (an associated intracranial PNET) occurs in 5–15% of the hereditary group.", "21850471"),
+  ("CT is no longer indicated in children with leukocoria: it adds ionizing radiation without diagnostic value.", "21850471"),
+ ]),
+ ("Parathyroid localization", [
+  ("Imaging is for surgical planning, not for diagnosing hyperparathyroidism.", "35283807"),
+  ("Adenoma on ultrasound: oval, uniformly hypoechoic, with an echogenic capsule and hypervascularity.", "35283807"),
+  ("4D-CT adds enhancement information but gives the thyroid a much higher radiation dose than other examinations.", "35283807"),
  ]),
 ])
 
@@ -444,6 +496,29 @@ chap("ch", "胸腔影像 Chest", "", [
  ("Pulmonary alveolar proteinosis", [
   ("CT: ground-glass opacity in all patients of one series, with interlobular or intralobular septal thickening in 88%.", "30505485"),
  ]),
+ ("Chest radiograph: lobar collapse", [
+  ("Direct signs of volume loss: displaced fissures and vascular crowding. Indirect signs: elevated hemidiaphragm, rib crowding, mediastinal shift toward the collapse, hilar displacement and overinflation of other lobes.", "W_core"),
+  T(["Collapsed lobe", "Radiographic clue"], [["Right upper", "Minor fissure displaced upward; reverse-S contour (Golden S sign) when an obstructing mass is present"], ["Right middle", "Subtle; right heart border silhouetted, anterior wedge on lateral view"], ["Right lower", "Wedge-shaped retrocardiac opacity"], ["Left upper", "Veil-like opacity on frontal view; crescent of air beside the aortic arch (luftsichel sign)"], ["Left lower", "Triangular retrocardiac opacity, hilum pulled down, flattened left heart border (flat waist sign)"]], "W_core", "Lobar collapse on chest radiograph"),
+  ("Golden S sign should raise concern for malignancy. Do not mistake left upper lobe collapse for pneumonia: a mass may be the cause.", "W_core"),
+  ("The luftsichel sign indicates complete left upper lobe atelectasis with a hyperinflated left lower lobe.", "38445227"),
+  ("Round atelectasis: rounded opacity next to abnormal pleura, with a comet tail sign.", "W_core"),
+ ]),
+ ("Pneumothorax", [
+  ("Key sign: visible visceral pleural line with a lucent space beyond it that has no lung markings.", "41295559"),
+  ("Supine radiograph: a deep sulcus sign may be the only clue.", "41295559"),
+  ("Pitfall: skin folds can mimic a pleural line.", "41295559"),
+  ("Tension: mediastinal shift away from the pneumothorax and inferior displacement of the diaphragm.", "41295559"),
+  ("CT is the definitive test and shows the underlying cause.", "41295559"),
+ ]),
+ ("Pulmonary edema and ARDS", [
+  ("Early hydrostatic edema: wider vascular pedicle and cephalization (upper lobe veins as large as or larger than lower lobe veins).", "33163585"),
+  ("Next: Kerley lines from interlobular septal edema, then alveolar filling with ground-glass opacity and consolidation.", "33163585"),
+  ("ARDS versus heart failure: cardiomegaly and large pleural effusions are often absent in ARDS.", "33163585"),
+  ("Asymmetric edema: prolonged decubitus position, bullous emphysema, severe mitral regurgitation, re-expansion or pulmonary vein occlusion.", "33163585"),
+ ]),
+ ("Idiopathic interstitial pneumonias other than UIP", [
+  T(["Pattern", "CT clues"], [["NSIP", "Basal, symmetric and homogeneous; ground glass, irregular reticulation, traction bronchiectasis, subpleural sparing"], ["RB-ILD", "Centrilobular nodules, bronchial wall thickening and ground glass, often with centrilobular emphysema"], ["Organizing pneumonia", "Patchy peribronchial or peripheral consolidation that may migrate; reversed halo sign"], ["AIP", "Early: bilateral symmetric patchy ground glass, with or without dependent consolidation"], ["LIP", "Thin-walled perivascular cysts"]], "34564297", "CT patterns of idiopathic interstitial pneumonia"),
+ ]),
 ])
 
 chap("cv", "心臟血管影像 Cardiovascular", "", [
@@ -504,5 +579,37 @@ chap("cv", "心臟血管影像 Cardiovascular", "", [
  ]),
  ("CT before TAVI", [
   ("Report aortic valve calcification, annulus size, distance from annulus to coronary ostia, porcelain aorta and the vascular access route.", "38505069"),
+ ]),
+ ("Valvular disease: aortic stenosis", [
+  ("Main echo measures: peak jet velocity, mean gradient and valve area by the continuity equation.", "35757450"),
+  ("Discordant low-gradient stenosis: valve area ≤1 cm² with mean gradient <40 mmHg and/or peak velocity <4 m/s. It is found in up to 40% of patients.", "33344514"),
+  ("Use non-contrast CT calcium score to settle discordance. Severe disease: women ≥1,200 AU, men ≥2,000 AU.", "33344514 | 33344514 34887339"),
+  ("Women have more fibrosis and less calcification than men, hence the lower threshold.", "33344514"),
+ ]),
+ ("Valvular regurgitation on CMR", [
+  ("Aortic regurgitation: measure regurgitant flow directly at the sinotubular junction. This needs no geometric assumption and suits eccentric jets.", "32670470"),
+  ("Mitral regurgitation: LV stroke volume (planimetry) minus aortic forward stroke volume (phase contrast).", "32670470"),
+  ("Outcome cut-offs from single studies: aortic regurgitant fraction >33%; mitral regurgitant volume >55 mL or fraction >40%. Optimal surgical cut-offs for aortic regurgitation are not yet defined.", "32670470"),
+ ]),
+ ("Infective endocarditis on CT", [
+  ("Look for vegetation, valve perforation, fistula, paravalvular leak or dehiscence, abscess and mycotic aneurysm.", "39131217"),
+  ("Echocardiography is first line and better for valvular lesions; CT is more accurate for paravalvular lesions.", "39131217"),
+  ("ESC 2023: class I for CT to detect valvular lesions in possible endocarditis, and paravalvular or periprosthetic complications when echocardiography is inconclusive.", "39131217"),
+  ("Include a non-contrast acquisition to separate calcification and surgical material from abscess or dehiscence.", "39131217"),
+ ]),
+ ("Myocardial viability", [
+  ("Infarction progresses from subendocardium to epicardium. Late enhancement of ≥50% of the segment is considered non-viable; <50% is viable.", "28591322"),
+  ("Microvascular obstruction (no-reflow) marks severe injury and a worse prognosis.", "28591322"),
+ ]),
+ ("ARVC and athlete’s heart", [
+  ("ARVC major CMR criterion: regional RV akinesia, dyskinesia or dyssynchronous contraction, plus RV EDV ≥110 mL/m² (male) or ≥100 mL/m² (female), or RVEF ≤40%.", "25191878"),
+  ("The LV can also be involved: subepicardial fatty infiltration of the lateral wall with thinning.", "25191878"),
+  ("Late enhancement also occurs in mimics: sarcoidosis, myocarditis, amyloidosis and dilated cardiomyopathy.", "25191878"),
+  ("Hypertrophic cardiomyopathy: wall ≥15 mm in at least one LV segment. Strain can be mildly reduced and ECV is higher than in athlete’s heart, where strain is preserved.", "34066957"),
+ ]),
+ ("Lower extremity arterial disease (ACC/AHA 2024)", [
+  T(["Resting ABI", "Meaning"], [["≤0.90", "Abnormal"], ["0.91–0.99", "Borderline"], ["1.00–1.40", "Normal"], [">1.40", "Noncompressible: measure toe-brachial index"]], "38743805", "Ankle-brachial index"),
+  ("Exertional leg symptoms with a normal or borderline ABI: do exercise treadmill ABI testing.", "38743805"),
+  ("Duplex, CTA, MRA or catheter angiography is for planning revascularization. Do not perform CTA, MRA or catheter angiography solely for anatomic assessment if revascularization is not considered.", "38743805"),
  ]),
 ])

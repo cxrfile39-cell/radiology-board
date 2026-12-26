@@ -19,5 +19,7 @@
 "W_lr26b":{"t":"ACR Lung-RADS v2026 Change Document（2026 年 11 月，全 8 頁已核對）","s":"American College of Radiology","u":"https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS"},
 "W_birads":{"t":"BI-RADS v2025: What's New","s":"American College of Radiology","u":"https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BIRADS-v2025-Whats-New.pdf"},
 "W_hcm":{"t":"ACC/AHA Reaffirms HCM Guideline With One Addition","s":"American College of Cardiology，2026 年 12 月 14 日","u":"https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/12/14/17/03/ACC-AHA-Reaffirms-HCM-Guideline-With-One-Addition"},
-"W_hcm2":{"t":"Hypertrophic Cardiomyopathy guideline summary（6.3 CMR Imaging）","s":"Guideline Central，AHA/ACC 指引建議摘要","u":"https://www.guidelinecentral.com/guideline/309715/"}
+"W_hcm2":{"t":"Hypertrophic Cardiomyopathy guideline summary（6.3 CMR Imaging）","s":"Guideline Central，AHA/ACC 指引建議摘要","u":"https://www.guidelinecentral.com/guideline/309715/"},
+"W_aast":{"t":"Organ injury scaling 2018 update: Spleen, liver, and kidney","s":"American Association for the Surgery of Trauma","u":"https://www.aast.org/asset/1EDF1B04%2D6B52%2D4E7B%2D9130ACA30413089D"},
+"W_core":{"t":"Core Radiology: A Visual Approach to Diagnostic Imaging（公開試閱頁）","s":"Mandell J. Cambridge University Press","u":"https://assets.cambridge.org/97811076/79689/excerpt/9781107679689_excerpt.pdf"}
 }
