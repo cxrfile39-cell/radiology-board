@@ -32,8 +32,8 @@
   {
    "grp": "dx",
    "id": "neuro",
-   "name": "Neuroradiology",
-   "q": "(brain OR neuro* OR stroke OR spine OR cerebr* OR head and neck)",
+   "name": "Brain",
+   "q": "(brain OR cerebr* OR intracranial OR stroke OR neuro* OR dementia OR glioma OR epilep*)",
    "j": [
     "AJNR Am J Neuroradiol",
     "Neuroradiology",
@@ -114,15 +114,6 @@
     },
     {
      "w": "2026-11-19",
-     "d": "2025-08",
-     "o": "ACR · JACR",
-     "t": "ACR NI-RADS for MRI v2025",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/40754125/",
-     "p": "H&N 術後追蹤：首次加入 MRI 專屬描述詞與處置建議。",
-     "k": "Guideline"
-    },
-    {
-     "w": "2026-11-19",
      "d": "2025",
      "o": "JRS/JSNR/JSMRM",
      "t": "Practical Brain MRI Guidelines for Anti-Aβ Antibody Treatment",
@@ -138,6 +129,46 @@
      "u": "https://pubmed.ncbi.nlm.nih.gov/39179297/",
      "p": "三個關鍵序列、標準化 protocol、報告與溝通流程。",
      "k": "Review"
+    }
+   ],
+   "par": "Neuroradiology",
+   "sub": "Brain"
+  },
+  {
+   "grp": "dx",
+   "id": "spine",
+   "name": "Spine",
+   "par": "Neuroradiology",
+   "sub": "Spine",
+   "q": "(spine OR spinal OR vertebra* OR intervertebral disc OR myelopath* OR spinal cord)",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Skeletal Radiol"
+   ],
+   "g": []
+  },
+  {
+   "grp": "dx",
+   "id": "hn",
+   "name": "Head & Neck",
+   "par": "Neuroradiology",
+   "sub": "Head & Neck",
+   "q": "(\"head and neck\" OR laryn* OR pharyn* OR \"oral cavity\" OR salivary OR parotid OR sinonasal OR paranasal OR orbit* OR \"temporal bone\" OR \"NI-RADS\")",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Head Neck"
+   ],
+   "g": [
+    {
+     "w": "2026-11-19",
+     "d": "2025-08",
+     "o": "ACR · JACR",
+     "t": "ACR NI-RADS for MRI v2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40754125/",
+     "p": "H&N 術後追蹤：首次加入 MRI 專屬描述詞與處置建議。",
+     "k": "Guideline"
     }
    ]
   },
@@ -188,7 +219,9 @@
      "p": "ACR TI-RADS 原始白皮書：以超音波特徵計分將甲狀腺結節分為 TR1–TR5，並依大小決定細針穿刺或追蹤，是目前臨床使用的版本。",
      "k": "Consensus"
     }
-   ]
+   ],
+   "par": "Neuroradiology",
+   "sub": "Head & Neck"
   },
   {
    "grp": "dx",
