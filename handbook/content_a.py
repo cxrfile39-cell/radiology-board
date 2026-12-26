@@ -131,6 +131,12 @@ chap("rp", "放射物理與輻射防護 Physics, radiobiology & protection", "",
   ("Judging an AI study (CLAIM 2024): look for a clearly defined reference standard, external testing on a separate dataset, patient-level data split, uncertainty measures and failure analysis.", "38809149"),
   ("CLAIM 2024 wording: use “reference standard” instead of “ground truth”, and avoid “validation” because it can be misread as proof.", "38809149"),
  ]),
+ ("DICOM and imaging informatics", [
+  ("DICOM defines both an image storage format and a communication protocol. PACS, RIS and HIS in imaging departments rely on it.", "37888737"),
+  ("Metadata identifies four levels: patient, study, series and image.", "37888737"),
+  ("Modality worklist manages the list of examinations to be acquired. DICOMweb provides query, retrieval, storage and worklist services over HTTP.", "37888737"),
+  ("Anonymize DICOM images before sending them outside the institution.", "37888737"),
+ ]),
 ])
 
 chap("cm", "對比劑 Contrast media", "", [
@@ -350,6 +356,21 @@ chap("nr", "神經影像 Neuroradiology", "", [
   ("Schizencephaly: a transhemispheric cleft bordered by polymicrogyric cortex, with open or closed lips.", "32779696"),
   ("Heterotopia: nodules isointense to gray matter on T1 and T2 along the ventricle, or a subcortical band beneath the cortex.", "32779696"),
   ("Hemimegalencephaly: overgrowth of one entire or almost entire hemisphere.", "32779696"),
+ ]),
+ ("Chiari malformations", [
+  T(["Type", "Imaging features"], [["0", "Syringohydromyelia without tonsillar herniation"], ["I", "Tonsils ≥5 mm below the foramen magnum, peg-like; syrinx in about 50–75%"], ["1.5", "Type I plus obex below the foramen magnum and a medullary kink"], ["II", "Tonsils, cerebellum, brainstem and fourth ventricle descend; tectal beaking, towering cerebellum, hydrocephalus; myelomeningocele in >90%"], ["III", "Type II features plus low occipital or high cervical encephalocele"]], "32943418 35465876", "Chiari malformations on MRI"),
+  ("Tonsillar descent <5 mm without other findings is called low-lying tonsils.", "32943418"),
+  ("Tonsillar crowding impedes CSF flow at the foramen magnum; phase-contrast MRI can study this.", "35465876"),
+ ]),
+ ("Cystic posterior fossa malformations", [
+  T(["Fetal MRI group", "Vermis", "Brainstem–vermis angle"], [["Normal range", "Normal area", "<25°"], ["Intermediate", "Reduced area and/or wider angle", "25–45°"], ["Dandy-Walker malformation", "Reduced area", ">45°"]], "31595598", "Grouping by vermis size and angle"),
+  ("Dandy-Walker malformation, vermian hypoplasia and Blake pouch remnant form a continuum. The tegmentovermian angle is largest in Dandy-Walker malformation (mean 109.5°, versus 52.13° and 32.1°).", "34266871"),
+  ("Other cystic posterior fossa conditions to separate: mega cisterna magna and arachnoid cyst.", "31595598"),
+ ]),
+ ("Peripheral nerve injury", [
+  ("Ultrasound suits superficial nerves. It shows whether the nerve is completely or partly severed, stump position, scar, hematoma and neuroma.", "37780718"),
+  ("Cubital tunnel syndrome: ulnar nerve thickening, hypoechoic fascicles on ultrasound and high T2 signal on MRI.", "37780718"),
+  ("Chronic denervation leads to fatty infiltration of muscle, which MRI can quantify.", "31700612"),
  ]),
 ])
 
@@ -586,6 +607,11 @@ chap("ch", "胸腔影像 Chest", "", [
   ("Thymic carcinoma: more heterogeneous, more local infiltration and more distant metastasis.", "39161582"),
   ("Thymoma often spreads to the pleura; nodal and distant metastases are infrequent.", "39161582"),
   ("Chemical shift MRI helps confirm thymic hyperplasia by showing fat when CT is inconclusive.", "39161582"),
+ ]),
+ ("Thymic tumor TNM: 9th edition T category", [
+  T(["T", "Invasion"], [["T1a", "≤5 cm; thymus, mediastinal fat or mediastinal pleura"], ["T1b", ">5 cm; same structures"], ["T2", "Pericardium, lung or phrenic nerve"], ["T3", "Brachiocephalic vein, superior vena cava, chest wall, extrapericardial pulmonary vessels"], ["T4", "Unchanged from the 8th edition; includes aorta and arch vessels"]], "38276116", "Proposed 9th edition T category for thymic epithelial tumors"),
+  ("Main changes: size (5 cm) now matters within T1, and lung or phrenic nerve invasion moved from T3 to T2.", "38276116"),
+  ("N1: anterior (perithymic) nodes. N2: deep cervical or thoracic nodes.", "38276116"),
  ]),
 ])
 

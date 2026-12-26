@@ -468,6 +468,13 @@
   "pmc": "PMC11304031",
   "lv": "全文"
  },
+ "37888737": {
+  "t": "Thirty Years of the DICOM Standard",
+  "s": "Larobina Tomography 2023;9:1829-1838",
+  "doi": "10.3390/tomography9050145",
+  "pmc": "PMC10610864",
+  "lv": "全文"
+ },
  "33015613": {
   "t": "Use of Intravenous Iodinated Contrast Media in Patients With Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation",
   "s": "Davenport et al. Kidney Med 2020;2:85-93",
@@ -879,6 +886,48 @@
   "s": "Severino et al. Brain 2020;143:2874-2894",
   "doi": "10.1093/brain/awaa174",
   "pmc": "PMC7586092",
+  "lv": "全文"
+ },
+ "32943418": {
+  "t": "The Perplexity Surrounding Chiari Malformations - Are We Any Wiser Now?",
+  "s": "Hiremath et al. AJNR Am J Neuroradiol 2020;41:1975-1981",
+  "doi": "10.3174/ajnr.A6743",
+  "pmc": "PMC7658834",
+  "lv": "全文"
+ },
+ "35465876": {
+  "t": "Chiari Malformation (Update on Diagnosis and Treatment)",
+  "s": "Rosenblum et al. Neurol Clin 2022;40:297-307",
+  "doi": "10.1016/j.ncl.2021.11.007",
+  "pmc": "PMC9043468",
+  "lv": "全文"
+ },
+ "31595598": {
+  "t": "Quantitative fetal magnetic resonance imaging assessment of cystic posterior fossa malformations",
+  "s": "Dovjak et al. Ultrasound Obstet Gynecol 2020;56:78-85",
+  "doi": "10.1002/uog.21890",
+  "pmc": "PMC7384051",
+  "lv": "全文"
+ },
+ "34266871": {
+  "t": "Evaluation of Posterior Fossa Biometric Measurements on Fetal MRI in the Evaluation of Dandy-Walker Continuum",
+  "s": "Nagaraj et al. AJNR Am J Neuroradiol 2021;42:1716-1721",
+  "doi": "10.3174/ajnr.A7215",
+  "pmc": "PMC8423037",
+  "lv": "摘要"
+ },
+ "37780718": {
+  "t": "Imaging diagnosis in peripheral nerve injury",
+  "s": "Dong et al. Front Neurol 2023;14:1250808",
+  "doi": "10.3389/fneur.2023.1250808",
+  "pmc": "PMC10539591",
+  "lv": "全文"
+ },
+ "31700612": {
+  "t": "Peripheral nerve magnetic resonance imaging",
+  "s": "Chen et al. F1000Res 2019;8:",
+  "doi": "10.12688/f1000research.19695.1",
+  "pmc": "PMC6820826",
   "lv": "全文"
  },
  "21161030": {
@@ -1327,6 +1376,13 @@
   "s": "Koyasu Mediastinum 2024;8:41",
   "doi": "10.21037/med-23-66",
   "pmc": "PMC11330907",
+  "lv": "全文"
+ },
+ "38276116": {
+  "t": "TNM Staging System in Thymoma: A Critical Appraisal?",
+  "s": "Ambrogi et al. J Clin Med 2024;13:",
+  "doi": "10.3390/jcm13020610",
+  "pmc": "PMC10817025",
   "lv": "全文"
  },
  "39532741": {
@@ -2050,6 +2106,20 @@
   "pmc": "PMC9262670",
   "lv": "全文"
  },
+ "17673837": {
+  "t": "Fundamental elements for successful performance of CT colonography (virtual colonoscopy)",
+  "s": "Park et al. Korean J Radiol 2007;8:264-75",
+  "doi": "10.3348/kjr.2007.8.4.264",
+  "pmc": "PMC2627155",
+  "lv": "全文"
+ },
+ "40347404": {
+  "t": "The potential of CT colonography for colorectal cancer screening in Japan",
+  "s": "Utano et al. Jpn J Radiol 2025;43:1417-1426",
+  "doi": "10.1007/s11604-025-01798-2",
+  "pmc": "PMC12397183",
+  "lv": "全文"
+ },
  "36330503": {
   "t": "Diagnostic performance of the Bosniak classification, version 2019 for cystic renal masses: A systematic review and meta-analysis",
   "s": "Zhang et al. Front Oncol 2022;12:931592",
@@ -2363,6 +2433,13 @@
   "s": "Galgano et al. Diagnostics (Basel) 2022;12:",
   "doi": "10.3390/diagnostics12010170",
   "pmc": "PMC8774300",
+  "lv": "全文"
+ },
+ "37749287": {
+  "t": "Utility of contrast enhanced ultrasound (CEUS) in penile trauma",
+  "s": "Gómez-Bermejo et al. Insights Imaging 2023;14:158",
+  "doi": "10.1186/s13244-023-01499-2",
+  "pmc": "PMC10519907",
   "lv": "全文"
  },
  "35344076": {
@@ -2694,6 +2771,13 @@
   "pmc": "PMC9418491",
   "lv": "摘要"
  },
+ "39640099": {
+  "t": "Proximal Humerus Fractures: A Review of Anatomy, Classification, Management Strategies, and Complications",
+  "s": "Younis et al. Cureus 2024;16:e73075",
+  "doi": "10.7759/cureus.73075",
+  "pmc": "PMC11620479",
+  "lv": "全文"
+ },
  "39429372": {
   "t": "Current Trends in the Imaging Diagnosis of Neonatal Respiratory Distress Syndrome (NRDS): Chest X-ray Versus Lung Ultrasound",
   "s": "Popa et al. Cureus 2024;16:e69787",
@@ -3016,6 +3100,20 @@
   "pmc": "PMC13857865",
   "lv": "全文"
  },
+ "23907805": {
+  "t": "Skeletal involvement in Langerhans cell histiocytosis",
+  "s": "Khung et al. Insights Imaging 2013;4:569-79",
+  "doi": "10.1007/s13244-013-0271-7",
+  "pmc": "PMC3781243",
+  "lv": "全文"
+ },
+ "26539317": {
+  "t": "Eosinophilic granuloma/Langerhans cell histiocytosis: Pediatric neurosurgery update",
+  "s": "Lam et al. Surg Neurol Int 2015;6:S435-9",
+  "doi": "10.4103/2152-7806.166761",
+  "pmc": "PMC4604648",
+  "lv": "全文"
+ },
  "40736408": {
   "t": "Breast Cancer Screening in Asian Countries: Epidemiology, Screening Practices, Outcomes, Challenges, and Future Directions",
   "s": "Chotai et al. Korean J Radiol 2025;26:743-758",
@@ -3170,6 +3268,34 @@
   "pmc": "PMC12052766",
   "lv": "摘要"
  },
+ "33153553": {
+  "t": "ACR Appropriateness Criteria® Imaging After Mastectomy and Breast Reconstruction",
+  "s": "Expert Panel on Breast Imaging et al. J Am Coll Radiol 2020;17:S403-S414",
+  "doi": "10.1016/j.jacr.2020.09.009",
+  "pmc": "PMC8173332",
+  "lv": "全文"
+ },
+ "25861475": {
+  "t": "Fat Necrosis of the Breast: A Pictorial Review of the Mammographic, Ultrasound, CT, and MRI Findings with Histopathologic Correlation",
+  "s": "Kerridge et al. Radiol Res Pract 2015;2015:613139",
+  "doi": "10.1155/2015/613139",
+  "pmc": "PMC4378709",
+  "lv": "全文"
+ },
+ "37892007": {
+  "t": "Imaging of the Reconstructed Breast",
+  "s": "Kanavou et al. Diagnostics (Basel) 2023;13:",
+  "doi": "10.3390/diagnostics13203186",
+  "pmc": "PMC10605380",
+  "lv": "全文"
+ },
+ "33938642": {
+  "t": "Imaging Spectrum of Augmented Breast and Post-Mastectomy Reconstructed Breast with Common Complications: A Pictorial Essay",
+  "s": "Krisnan et al. Korean J Radiol 2021;22:1005-1020",
+  "doi": "10.3348/kjr.2020.0779",
+  "pmc": "PMC8236364",
+  "lv": "全文"
+ },
  "41258456": {
   "t": "ESR Essentials: thyroid imaging-practice recommendations by the European Society of Head and Neck Radiology",
   "s": "Vassallo et al. Eur Radiol 2026;36:3788-3796",
@@ -3259,6 +3385,55 @@
   "s": "Malik et al. Diagnostics (Basel) 2022;12:",
   "doi": "10.3390/diagnostics12081979",
   "pmc": "PMC9406731",
+  "lv": "全文"
+ },
+ "26169079": {
+  "t": "Altered Doppler flow patterns in cirrhosis patients: an overview",
+  "s": "Iranpour et al. Ultrasonography 2016;35:3-12",
+  "doi": "10.14366/usg.15020",
+  "pmc": "PMC4701371",
+  "lv": "全文"
+ },
+ "34918177": {
+  "t": "Management and follow-up of gallbladder polyps: updated joint guidelines between the ESGAR, EAES, EFISDS and ESGE",
+  "s": "Foley et al. Eur Radiol 2022;32:3358-3368",
+  "doi": "10.1007/s00330-021-08384-w",
+  "pmc": "PMC9038818",
+  "lv": "全文"
+ },
+ "33548050": {
+  "t": "Gallbladder polyps ultrasound: what the sonographer needs to know",
+  "s": "Cocco et al. J Ultrasound 2021;24:131-142",
+  "doi": "10.1007/s40477-021-00563-1",
+  "pmc": "PMC8137797",
+  "lv": "全文"
+ },
+ "27034579": {
+  "t": "Ultrasound diagnostics of renal artery stenosis: Stenosis criteria, CEUS and recurrent in-stent stenosis",
+  "s": "Schäberle et al. Gefasschirurgie 2016;21:4-13",
+  "doi": "10.1007/s00772-015-0060-3",
+  "pmc": "PMC4767855",
+  "lv": "全文"
+ },
+ "34638148": {
+  "t": "Atherosclerotic Renal Artery Stenosis: A Review",
+  "s": "Gunawardena Aorta (Stamford) 2021;9:95-99",
+  "doi": "10.1055/s-0041-1730004",
+  "pmc": "PMC8598311",
+  "lv": "全文"
+ },
+ "19856000": {
+  "t": "Imaging in the evaluation of renovascular disease",
+  "s": "Tullus et al. Pediatr Nephrol 2010;25:1049-56",
+  "doi": "10.1007/s00467-009-1320-9",
+  "pmc": "PMC2855432",
+  "lv": "全文"
+ },
+ "25713713": {
+  "t": "Transplant renal artery stenosis: clinical manifestations, diagnosis and therapy",
+  "s": "Chen et al. Clin Kidney J 2015;8:71-8",
+  "doi": "10.1093/ckj/sfu132",
+  "pmc": "PMC4310434",
   "lv": "全文"
  },
  "28757285": {
@@ -3366,6 +3541,27 @@
   "pmc": "PMC9018647",
   "lv": "全文"
  },
+ "39131787": {
+  "t": "Surgical and Endovascular Therapies for Below-the-Knee Peripheral Arterial Disease: A Contemporary Review",
+  "s": "Zilinyi et al. J Soc Cardiovasc Angiogr Interv 2024;3:101268",
+  "doi": "10.1016/j.jscai.2023.101268",
+  "pmc": "PMC11308828",
+  "lv": "全文"
+ },
+ "38973798": {
+  "t": "Femoro-popliteal endovascular interventions",
+  "s": "Chinaliyev et al. Wideochir Inne Tech Maloinwazyjne 2024;19:187-197",
+  "doi": "10.5114/wiitm.2024.139548",
+  "pmc": "PMC11223548",
+  "lv": "全文"
+ },
+ "26524950": {
+  "t": "The Role of Endovascular Stents in Dialysis Access Maintenance",
+  "s": "El Kassem et al. Adv Chronic Kidney Dis 2015;22:453-8",
+  "doi": "10.1053/j.ackd.2015.02.001",
+  "pmc": "PMC4633701",
+  "lv": "全文"
+ },
  "36098343": {
   "t": "Evolution of Radiological Treatment Response Assessments for Cancer Immunotherapy: From iRECIST to Radiomics and Artificial Intelligence",
   "s": "Kim et al. Korean J Radiol 2022;23:1089-1101",
@@ -3470,5 +3666,12 @@
   "doi": "10.4103/0972-3919.115393",
   "pmc": "PMC3759083",
   "lv": "全文"
+ },
+ "33112648": {
+  "t": "Abdominal immune-related adverse events: detection on ultrasonography, CT, MRI and 18F-Fluorodeoxyglucose positron emission tomography",
+  "s": "Anderson et al. Br J Radiol 2021;94:20200663",
+  "doi": "10.1259/bjr.20200663",
+  "pmc": "PMC7934307",
+  "lv": "摘要"
  }
 }

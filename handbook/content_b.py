@@ -140,6 +140,13 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
   ("Indirect: abdominal contents slide through the inguinal canal, whose deep ring lies lateral to the inferior epigastric artery. Direct: through Hesselbach’s triangle, whose lateral border is the inferior epigastric artery.", "35569836"),
   ("Indirect hernia is twice as common as direct. Scan with the Valsalva maneuver if nothing is seen at rest.", "35569836"),
  ]),
+ ("CT colonography: technique and C-RADS v2023", [
+  ("Scan supine and prone. Automated carbon dioxide insufflation is more efficient than manual room air.", "17673837"),
+  ("Fecal and fluid tagging can improve accuracy and allows a lighter bowel preparation. A low-dose technique (e.g. 50 mAs) is sufficient.", "17673837"),
+  ("In one large screening trial, sensitivity was 90% for adenomas ≥10 mm and 78% for ≥6 mm.", "40347404"),
+  T(["C-RADS", "Finding", "Management"], [["C0", "Inadequate, or awaiting prior studies", "Repeat or use another test"], ["C1", "Normal or benign; no polyp ≥6 mm", "Routine screening every 5–10 years"], ["C2a", "Fewer than 3 polyps of 6–9 mm", "CT colonography in 3 years, or colonoscopy"], ["C2b", "Likely benign mass-like diverticular change", "Repeat in 5 years; ≤3 years if uncertain"], ["C3", "Polyp ≥10 mm, or ≥3 polyps of 6–9 mm", "Colonoscopy"], ["C4", "Likely malignant mass", "Colonoscopy and surgical or oncology consultation"]], "W_crads", "C-RADS v2023 colonic categories"),
+  ("C2b is new in version 2023. Extracolonic E1 and E2 are merged.", "38289209"),
+ ]),
 ])
 
 chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
@@ -250,6 +257,10 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
   ("MRI: infiltrating mass, hypointense to the corpora on T1 and T2. Small-field T2 images are most important for local staging.", "35054337"),
   ("T2: corpus spongiosum. T3: corpus cavernosum. T4: scrotum, prostate or pubic bone.", "35054337"),
   ("Spread is stepwise: superficial inguinal, deep inguinal, then pelvic nodes.", "35054337"),
+ ]),
+ ("Penile trauma", [
+  ("Ultrasound is the primary test: look for interruption of the echogenic tunica albuginea, with hematoma at the rupture site.", "37749287"),
+  ("Contrast-enhanced ultrasound: the tunical tear is a non-enhancing gap. It also separates hematoma from herniated corpus cavernosum.", "37749287"),
  ]),
 ])
 
@@ -369,6 +380,19 @@ chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
   ("Calcaneus: 60% of tarsal fractures. Measure Böhler’s and Gissane’s angles on the lateral radiograph.", "29350643"),
   ("Sanders classification uses coronal CT: types I–IV by the number and position of fracture lines through the posterior facet.", "29350643"),
   ("Tibial plateau: Schatzker classification does not identify posterior column injury; a CT-based four-quadrant classification has been proposed for this.", "36039049"),
+ ]),
+ ("Bone densitometry (ISCD 2023)", [
+  ("Osteoporosis: T-score ≤ −2.5 at the lumbar spine, total hip or femoral neck, in postmenopausal women and men aged ≥50 years.", "W_iscd"),
+  ("Premenopausal women and men <50 years: use the Z-score. A Z-score ≤ −2.0 is below the expected range for age.", "W_iscd"),
+  ("Measure PA spine and hip in all patients. Use the 33% radius if spine or hip cannot be assessed, in hyperparathyroidism, or above the table weight limit.", "W_iscd"),
+  ("Spine: use L1–L4 and exclude vertebrae with structural change or artifact, or a T-score more than 1.0 different from its neighbors. At least two vertebrae are needed.", "W_iscd"),
+  ("Hip: use the lower of femoral neck and total hip. Do not use Ward’s area or the trochanter.", "W_iscd"),
+  ("Follow-up: report a change only if it exceeds the facility’s own least significant change.", "W_iscd"),
+ ]),
+ ("Proximal humerus fracture", [
+  ("Neer classification uses four segments: head, greater tuberosity, lesser tuberosity and shaft.", "39640099"),
+  ("A segment counts as displaced when separated by >1 cm or angulated by >45°. The number of parts depends on displacement, not on the number of fracture lines.", "39640099"),
+  ("Axillary nerve injury is common.", "39640099"),
  ]),
 ])
 
@@ -498,6 +522,13 @@ chap("pe", "小兒影像 Pediatric", "", [
   ("Skull: hair-on-end appearance.", "43174410"),
   ("Dactylitis affects small tubular bones of the hands and feet, usually at 6 months to 2 years.", "43174410"),
  ]),
+ ("Langerhans cell histiocytosis: bone", [
+  ("More than 50% of bone lesions occur in flat bones (skull, ribs, pelvis). The femur is the most common long bone.", "23907805"),
+  ("Skull: well-defined punched-out lytic lesion. Unequal involvement of the two tables gives a beveled edge; a retained fragment is a button sequestrum.", "23907805"),
+  ("Spine: vertebra plana with preserved disc spaces. It is not pathognomonic; Ewing sarcoma and infection can look the same.", "23907805 | 26539317"),
+  ("Long bone: endosteal scalloping (budding appearance).", "23907805"),
+  ("After diagnosis: chest radiograph and complete skeletal survey.", "23907805"),
+ ]),
 ])
 
 chap("br", "乳房影像 Breast", "", [
@@ -561,6 +592,12 @@ chap("br", "乳房影像 Breast", "", [
   ("Clinical diagnosis: rapid onset (<6 months) of erythema and edema or peau d’orange.", "40337028"),
   ("Do mammography and ultrasound for diffuse skin or parenchymal change, multicentric disease and suspicious nodes. MRI and skin biopsy help when no mass is found.", "40337028"),
  ]),
+ ("After mastectomy and reconstruction", [
+  T(["Situation (ACR AC)", "Imaging"], [["Screening, no reconstruction", "Usually not appropriate"], ["Screening, implant reconstruction", "Usually not appropriate"], ["Screening, autologous reconstruction after cancer", "Mammography or DBT may be appropriate"], ["Palpable lump or significant pain", "Ultrasound first"]], "33153553", "Imaging on the mastectomy side"),
+  ("Fat necrosis: oil cyst, coarse calcification, focal asymmetry, microcalcifications or a spiculated mass. It can mimic carcinoma.", "25861475"),
+  ("MRI after flap reconstruction: fibrosis has low signal with no or minimal gradual enhancement; recurrence enhances strongly with washout.", "37892007"),
+  ("Free silicone on ultrasound: echogenic nodule with dirty shadowing (snowstorm sign).", "33938642"),
+ ]),
 ])
 
 chap("us", "超音波 Ultrasound", "", [
@@ -598,6 +635,26 @@ chap("us", "超音波 Ultrasound", "", [
  ("Dialysis access stenosis", [
   ("Significant stenosis: diameter reduction >50% and peak systolic velocity ratio >2–3, plus one additional criterion.", "36010329"),
   ("Additional criteria: residual diameter <2 mm, flow drop >25%, or flow <500 mL/min in a fistula or <600 mL/min in a graft.", "36010329"),
+ ]),
+ ("Liver Doppler", [
+  ("Portal vein: gentle undulation, peak velocity 20–40 cm/s. Velocity <16 cm/s with a dilated vein indicates portal hypertension.", "26169079"),
+  ("Hepatofugal portal flow indicates portal hypertension.", "26169079"),
+  ("A pulsatile portal vein in cirrhosis suggests arterioportal shunting: look for a vascular lesion or fistula.", "26169079"),
+  ("Hepatic vein: normally triphasic.", "26169079"),
+  ("Hepatic artery resistive index does not correlate with the severity of cirrhosis.", "26169079"),
+ ]),
+ ("Gallbladder polyps (European joint guideline 2022)", [
+  T(["Polyp size", "No risk factor", "With risk factor"], [["≥10 mm", "Cholecystectomy", "Cholecystectomy"], ["6–9 mm", "Ultrasound at 6 months, 1 and 2 years", "Cholecystectomy"], ["≤5 mm", "No follow-up", "Ultrasound at 6 months, 1 and 2 years"]], "34918177", "Management if fit for surgery"),
+  ("Risk factors: age >60 years, primary sclerosing cholangitis, Asian ethnicity, and sessile polyp including focal wall thickening >4 mm.", "34918177"),
+  ("Growth to 10 mm: cholecystectomy. No growth after 2 years: stop follow-up.", "34918177"),
+  ("Polyps are not mobile and cast no shadow. Cholesterolosis gives comet-tail and twinkling artifacts.", "33548050"),
+ ]),
+ ("Renal artery stenosis", [
+  ("Direct criteria: peak systolic velocity >180–200 cm/s for >50% stenosis. A renal-to-aortic ratio >3.5 indicates about 60% stenosis.", "27034579 | 34638148"),
+  ("Indirect criteria: prolonged acceleration time and a side-to-side resistive index difference >0.05.", "27034579"),
+  ("Severe stenosis upstream gives a tardus-parvus waveform: slow rise and low peak velocity.", "19856000"),
+  ("Atherosclerosis (>90%) affects the ostium and proximal third. Fibromuscular dysplasia affects the distal two-thirds.", "34638148"),
+  ("Transplant renal artery: velocity >200 cm/s, ratio to the external iliac artery >1.8, or acceleration time ≥0.1 s suggests stenosis.", "25713713"),
  ]),
 ])
 
@@ -650,6 +707,18 @@ chap("ir", "介入放射 Interventional radiology", "", [
   ("Osteoid osteoma: radiofrequency ablation success rate is 91.7–96.9%. CT shows the nidus better than MRI.", "35348870"),
   ("Oligometastatic bone disease: ablate fewer than 3–5 lesions, each <3 cm.", "35348870"),
   ("Weight-bearing bone: combine ablation with consolidation because of the fracture risk. Spinal lesions near the epidural space: use hydrodissection and thermal monitoring.", "35348870"),
+ ]),
+ ("Limb-threatening ischemia: bypass or endovascular", [
+  ("BEST-CLI: with a suitable great saphenous vein, bypass first had fewer major limb events or deaths than endovascular treatment, driven by fewer major reinterventions (9.2% versus 23.5%). Without a suitable vein, outcomes did not differ significantly.", "39131787"),
+  ("BASIL-2 (below-the-knee disease) found the opposite: amputation-free survival was better with endovascular treatment first (events 53% versus 63%).", "39131787"),
+  ("For below-the-knee disease, the choice between bypass and endovascular treatment is still not settled.", "39131787"),
+  ("Femoropopliteal options are balloon angioplasty, drug-coated balloon (paclitaxel), stent and atherectomy. No single standard exists because head-to-head trials are lacking.", "38973798"),
+ ]),
+ ("Dialysis access intervention", [
+  ("Balloon angioplasty is the standard treatment for access stenosis.", "26524950"),
+  ("KDOQI limits stents to specific situations such as elastic recoil and recurrent stenosis. Stents are also used for procedure-related grade 2–3 hematoma.", "26524950"),
+  ("Central vein stenosis recoils more often; primary patency after angioplasty is only 12–50% at 12 months.", "26524950"),
+  ("Avoid a cephalic arch stent that can migrate into the subclavian vein: it may block future access.", "26524950"),
  ]),
 ])
 
@@ -706,5 +775,9 @@ chap("nm", "核醫與腫瘤療效評估 Nuclear medicine & oncologic response", 
   ("Thyroid scan is the reference test for autonomously functioning nodules; consider it when TSH is low.", "38625504"),
   ("A cold nodule is not necessarily malignant (up to 90% of nodules are nonhyperfunctioning): go on to ultrasound, with or without FNA.", "38625504"),
   ("Hepatobiliary scan for acute cholecystitis: sensitivity 95–100%, specificity 81–100%. Gallbladder non-visualization is a positive finding.", "24019652"),
+ ]),
+ ("Immune-related adverse events in the abdomen", [
+  ("Most are first seen on routine surveillance imaging: enterocolitis, hepatitis, cholangiopathy, cholecystitis, pancreatitis, adrenalitis and sarcoid-like reaction.", "33112648"),
+  ("Early recognition matters: treatment is to stop the immunotherapy and start immunosuppression.", "33112648"),
  ]),
 ])
