@@ -213,6 +213,11 @@ header{position:relative !important}
 #chipToggle{display:inline-flex}
 header:not(.open) #chips{display:none}
 #chips .grp[class*="g-"]{padding:4px 8px}
+.subgrp{display:flex;flex-direction:column;gap:4px;width:100%;margin:2px 0;padding:5px 8px;border:1px dashed color-mix(in srgb,var(--gc,var(--line)) 55%,transparent);border-radius:8px}
+.subgrp .sgl{font:600 11px "IBM Plex Mono",monospace;color:var(--gc,var(--mut));letter-spacing:.05em;text-transform:uppercase}
+.subrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.subrow .sbl{font:600 10.5px "IBM Plex Mono",monospace;color:var(--mut);min-width:34px}
+.ph h2 .ptag{display:block;font:500 10.5px "IBM Plex Mono",monospace;color:var(--dim);letter-spacing:.04em;margin-bottom:1px}
 .bar{gap:5px}
 #wk{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:3px 6px;font:12px "IBM Plex Mono",monospace}
 .if{font:10.5px "IBM Plex Mono",monospace;color:var(--mut);border:1px dashed var(--line);border-radius:4px;padding:0 5px;line-height:16px}
@@ -491,6 +496,18 @@ function readHash(){
   if(p.has("k")) state.custom=p.get("k").split("|").filter(Boolean);
 }
 
+/* 科別按鈕：有 par（上層類別，如 Abdominal）的面板集中成一個子框，依 sub（GI／GU／GYN）分列 */
+const chipBtn = s => `<button class="chip ${state.sel.includes(s.id)?'on':''}" data-id="${s.id}">${esc(s.name)}</button>`;
+function chipsFor(k){
+  const ps=D.panels.filter(s=>s.grp===k), done=new Set();
+  return ps.map(s=>{
+    if(!s.par) return chipBtn(s);
+    if(done.has(s.par)) return "";
+    done.add(s.par);
+    const kids=ps.filter(x=>x.par===s.par), subs=[...new Set(kids.map(x=>x.sub||""))];
+    return `<div class="subgrp"><span class="sgl">${esc(s.par)}</span>${subs.map(sb=>`<span class="subrow">${sb?`<span class="sbl">${esc(sb)}</span>`:""}${kids.filter(x=>(x.sub||"")===sb).map(chipBtn).join("")}</span>`).join("")}</div>`;
+  }).join("");
+}
 /* ---------- curated guidelines ---------- */
 const isPinned = t => !!pins[keyOf(t)];
 function togglePin(panel, item, on){ const k=keyOf(item.t); if(on) pins[k]={panel,item}; else delete pins[k]; LS.set("rb_pins",pins); render(); }
@@ -529,7 +546,7 @@ function panelHTML(s, custom){
   const tabs = (custom?[]:[["g","重點指引"]]).concat([["n","最新文章"],["l","查詢連結"]]);
   const body = tab==="g"?guideHTML(s):tab==="n"?feedHTML(s):linksHTML(s);
   const nPin = Object.values(pins).filter(v=>v.panel===s.id).length;
-  return `<section class="panel ${custom?"":"g-"+s.grp}"><div class="ph"><h2>${esc(s.name)}</h2><span><span class="tag">${custom?"custom":(nPin+" ★")}</span><button class="pexp" data-pexp="${esc(s.id)}" title="把這個分頁目前顯示的文章匯出成 RIS（EndNote／Zotero）">RIS</button><button class="x" ${custom?`data-rmc="${esc(s.kw)}"`:`data-rm="${s.id}"`} aria-label="關閉">×</button></span></div>
+  return `<section class="panel ${custom?"":"g-"+s.grp}"><div class="ph"><h2>${s.par?`<small class="ptag">${esc(s.par)} · ${esc(s.sub||"")}</small>`:""}${esc(s.name)}</h2><span><span class="tag">${custom?"custom":(nPin+" ★")}</span><button class="pexp" data-pexp="${esc(s.id)}" title="把這個分頁目前顯示的文章匯出成 RIS（EndNote／Zotero）">RIS</button><button class="x" ${custom?`data-rmc="${esc(s.kw)}"`:`data-rm="${s.id}"`} aria-label="關閉">×</button></span></div>
     <div class="tabs">${tabs.map(([k,l])=>`<button class="${tab===k?'on':''}" data-t="${k}" data-s="${esc(s.id)}">${l}</button>`).join("")}</div>
     <div class="body">${body}</div></section>`;
 }
@@ -544,7 +561,7 @@ function render(){
   document.getElementById("chipToggle").textContent=(op?"收起科別 ▴":"選擇科別 ▾")+"（已開 "+(state.sel.length+state.custom.length)+"）";
   {const si=document.getElementById("seim"); if(si) si.textContent=`Se ${D.groups.length} · Im ${D.panels.length}`;}
   document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
-  document.getElementById("chips").innerHTML = `<div class="grp"><button class="chip none" id="selNone">✕ 全不選</button></div>` + D.groups.map(([k,l])=>`<div class="grp g-${k}"><span class="gl">${esc(l)}</span><button class="chip all" data-g="${k}">全選</button>${D.panels.filter(s=>s.grp===k).map(s=>`<button class="chip ${state.sel.includes(s.id)?'on':''}" data-id="${s.id}">${esc(s.name)}</button>`).join("")}</div>`).join("")
+  document.getElementById("chips").innerHTML = `<div class="grp"><button class="chip none" id="selNone">✕ 全不選</button></div>` + D.groups.map(([k,l])=>`<div class="grp g-${k}"><span class="gl">${esc(l)}</span><button class="chip all" data-g="${k}">全選</button>${chipsFor(k)}</div>`).join("")
     + (state.custom.length?`<div class="grp"><span class="gl">Custom</span>${state.custom.map(k=>`<button class="chip on" data-c="${esc(k)}">★ ${esc(k)}</button>`).join("")}</div>`:"");
   {const ws=WEEKS(); if(!curWeek) curWeek="cur"; document.getElementById("wk").innerHTML=ws.map((w,i)=>`<option value="${w}" ${w===curWeek?"selected":""}>${weekLabel(w,i,ws)}</option>`).join("");}
   document.getElementById("win").innerHTML = [7,30,90,365,0].map(w=>`<button class="${state.win===w?'on':''}" data-w="${w}">${w?w+'d':'all'}</button>`).join("");
