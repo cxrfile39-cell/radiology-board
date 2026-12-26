@@ -125,6 +125,12 @@ chap("rp", "放射物理與輻射防護 Physics, radiobiology & protection", "",
   ("Deep learning project: define the question, curate and label data, split into training, validation and test sets, then report performance on a separate test set.", "32040647"),
   ("The ESR endorses moving from prose to structured reporting, with international templates adapted locally.", "29460129"),
  ]),
+ ("Diagnostic reference levels and AI evaluation", [
+  ("Diagnostic reference levels are an optimization tool. They are not dose limits and do not apply to individual patients.", "36746832"),
+  ("Local reference level: the 75th percentile of the dose distribution for a defined clinical task in a reasonable number (e.g. 10–20) of X-ray rooms. A single facility reports the median as its typical value.", "36746832"),
+  ("Judging an AI study (CLAIM 2024): look for a clearly defined reference standard, external testing on a separate dataset, patient-level data split, uncertainty measures and failure analysis.", "38809149"),
+  ("CLAIM 2024 wording: use “reference standard” instead of “ground truth”, and avoid “validation” because it can be misread as proof.", "38809149"),
+ ]),
 ])
 
 chap("cm", "對比劑 Contrast media", "", [
@@ -320,6 +326,31 @@ chap("nr", "神經影像 Neuroradiology", "", [
   ("Metachromatic leukodystrophy (arylsulfatase A deficiency) can show a tigroid or leopard-skin pattern.", "38390857"),
   ("Canavan disease: T2 hyperintensity involves the subcortical U-fibers.", "38390857"),
  ]),
+ ("Spontaneous intracranial hypotension", [
+  ("First-line imaging: brain MRI with contrast and whole-spine MRI. Normal MRI does not exclude it.", "37147116"),
+  T(["Brain MRI sign", "Bern score"], [["Engorged venous sinuses", "2"], ["Pachymeningeal enhancement", "2"], ["Suprasellar cistern ≤4 mm", "2"], ["Subdural fluid collection", "1"], ["Prepontine cistern ≤5 mm", "1"], ["Mamillopontine distance ≤6.5 mm", "1"]], "34297176", "Bern score: ≤2 low, 3–4 intermediate, ≥5 high probability of a spinal CSF leak"),
+  ("Spinal longitudinal extradural fluid suggests a ventral dural tear: use prone dynamic myelography.", "34297176 30923083"),
+  ("No extradural fluid: use lateral decubitus myelography to look for a CSF-venous fistula.", "34297176 30923083"),
+  ("First-line treatment is a non-targeted epidural blood patch.", "37147116"),
+ ]),
+ ("Aneurysm and AVM", [
+  ("CTA sensitivity depends on size: about 53% below 2 mm and 95% above 7 mm.", "39443148"),
+  ("Most ruptured aneurysms are smaller than 7 mm, so small size alone is not reassuring.", "39443148"),
+  ("MRA is the main noninvasive follow-up for coiled aneurysms.", "39443148"),
+  ("Wall enhancement is associated with inflammation and growth, but its positive predictive value for instability is only 55.8%.", "39443148"),
+  ("Spetzler–Martin grading of brain AVM uses lesion size, eloquent location and venous drainage.", "30911574"),
+ ]),
+ ("Brain metastases", [
+  ("Most common intracranial tumors; lung cancer, breast cancer and melanoma are the most frequent primaries.", "31214496"),
+  ("After radiotherapy, a changing lesion may be progression or radiation necrosis. Serial structural MRI is the usual basis for judgment.", "31214496"),
+ ]),
+ ("Malformations of cortical development", [
+  ("Lissencephaly: thickened cortex with gyration ranging from absent to reduced.", "32779696"),
+  ("Polymicrogyria: multiple small gyri, or a thick bumpy or paradoxically smooth surface. In unmyelinated brain it looks thin and bumpy (2–3 mm); after myelination it looks thicker (5–8 mm).", "32779696"),
+  ("Schizencephaly: a transhemispheric cleft bordered by polymicrogyric cortex, with open or closed lips.", "32779696"),
+  ("Heterotopia: nodules isointense to gray matter on T1 and T2 along the ventricle, or a subcortical band beneath the cortex.", "32779696"),
+  ("Hemimegalencephaly: overgrowth of one entire or almost entire hemisphere.", "32779696"),
+ ]),
 ])
 
 chap("hn", "頭頸影像 Head & neck", "", [
@@ -393,6 +424,20 @@ chap("hn", "頭頸影像 Head & neck", "", [
   ("Imaging is for surgical planning, not for diagnosing hyperparathyroidism.", "35283807"),
   ("Adenoma on ultrasound: oval, uniformly hypoechoic, with an echogenic capsule and hypervascularity.", "35283807"),
   ("4D-CT adds enhancement information but gives the thyroid a much higher radiation dose than other examinations.", "35283807"),
+ ]),
+ ("Deep neck infection", [
+  ("Retropharyngeal space extends to the upper mediastinum; the danger space extends to the diaphragm. Both can carry infection into the mediastinum.", "34331114"),
+  ("CT may not separate reactive edema from a true abscess; MRI has high accuracy.", "34331114"),
+  ("Retropharyngeal edema and larger abscess diameter independently predict the need for intensive care; mediastinal edema predicts a longer stay.", "34331114"),
+ ]),
+ ("Temporal bone fracture", [
+  ("Classify as otic capsule sparing or otic capsule disrupting; this predicts complications.", "27648399"),
+  ("Check for facial nerve injury, CSF leak and hearing loss.", "27648399"),
+ ]),
+ ("Temporomandibular joint", [
+  ("MRI is the modality of choice. Use sagittal oblique and coronal images with the mouth closed and open.", "35454054"),
+  ("Closed mouth: the posterior band of the disc should lie near 12 o’clock. More than 30° anterior to vertical means anterior displacement.", "35454054"),
+  ("Disc displacement is the main cause of internal derangement.", "35454054"),
  ]),
 ])
 
@@ -519,6 +564,29 @@ chap("ch", "胸腔影像 Chest", "", [
  ("Idiopathic interstitial pneumonias other than UIP", [
   T(["Pattern", "CT clues"], [["NSIP", "Basal, symmetric and homogeneous; ground glass, irregular reticulation, traction bronchiectasis, subpleural sparing"], ["RB-ILD", "Centrilobular nodules, bronchial wall thickening and ground glass, often with centrilobular emphysema"], ["Organizing pneumonia", "Patchy peribronchial or peripheral consolidation that may migrate; reversed halo sign"], ["AIP", "Early: bilateral symmetric patchy ground glass, with or without dependent consolidation"], ["LIP", "Thin-walled perivascular cysts"]], "34564297", "CT patterns of idiopathic interstitial pneumonia"),
  ]),
+ ("Infection in the immunocompromised patient", [
+  T(["Pattern", "Consider"], [["Predominant ground-glass opacity", "Pneumocystis jirovecii or viral infection"], ["Ground glass, parahilar, with cysts", "Pneumocystis rather than CMV"], ["More nodular, basal predilection", "CMV"], ["Macronodule >1 cm with CT halo sign", "Angioinvasive aspergillosis or candidiasis"], ["Air crescent sign", "Recovery phase of angioinvasive aspergillosis"], ["Miliary or interstitial", "Tuberculosis, CMV, VZV, Pneumocystis, cryptococcosis"]], "35722641", "CT pattern and likely organism"),
+  ("Halo and reversed halo signs are not specific: also seen in other fungi, tuberculosis, hemorrhagic metastases, Kaposi sarcoma, vasculitis and organizing pneumonia.", "35722641"),
+  ("Always consider mixed infection, such as tuberculosis and aspergillosis in one cavity.", "35722641"),
+ ]),
+ ("Drug-induced lung disease", [
+  ("Organizing pneumonia is the most common pattern and NSIP the second. Immune checkpoint inhibitors and targeted agents have widened the spectrum.", "36960496"),
+  ("Diffuse alveolar damage: rare, acute; ground glass or dependent consolidation in most of the lung, often with crazy paving.", "36960496"),
+  ("Eosinophilic pneumonia: peripheral band-like opacities with upper lobe predominance.", "36960496"),
+  ("Radiation recall: acute inflammation confined to a previously irradiated field after a new drug.", "36960496"),
+  ("Amiodarone: high-attenuation consolidation is a clue.", "36960496"),
+ ]),
+ ("Trachea and central airways", [
+  ("Most common primary tracheal tumor is squamous cell carcinoma (men, smokers); adenoid cystic carcinoma is second, affects both sexes equally and younger patients.", "31076268"),
+  ("Diffuse smooth wall thickening that spares the posterior wall suggests relapsing polychondritis.", "31076268"),
+  ("About 25% of carcinoid tumors contain calcification.", "31076268"),
+ ]),
+ ("Thymic epithelial tumors", [
+  ("Low-risk thymoma: well-circumscribed, smooth, round, with a capsule and internal septa. High-risk (B2/B3): irregular shape and heterogeneous enhancement.", "39161582"),
+  ("Thymic carcinoma: more heterogeneous, more local infiltration and more distant metastasis.", "39161582"),
+  ("Thymoma often spreads to the pleura; nodal and distant metastases are infrequent.", "39161582"),
+  ("Chemical shift MRI helps confirm thymic hyperplasia by showing fat when CT is inconclusive.", "39161582"),
+ ]),
 ])
 
 chap("cv", "心臟血管影像 Cardiovascular", "", [
@@ -611,5 +679,17 @@ chap("cv", "心臟血管影像 Cardiovascular", "", [
   T(["Resting ABI", "Meaning"], [["≤0.90", "Abnormal"], ["0.91–0.99", "Borderline"], ["1.00–1.40", "Normal"], [">1.40", "Noncompressible: measure toe-brachial index"]], "38743805", "Ankle-brachial index"),
   ("Exertional leg symptoms with a normal or borderline ABI: do exercise treadmill ABI testing.", "38743805"),
   ("Duplex, CTA, MRA or catheter angiography is for planning revascularization. Do not perform CTA, MRA or catheter angiography solely for anatomic assessment if revascularization is not considered.", "38743805"),
+ ]),
+ ("Coronary artery anomalies", [
+  ("Hemodynamically significant: origin from the pulmonary artery (ALCAPA), interarterial course from the opposite sinus, single coronary artery and coronary fistula.", "38999486"),
+  ("Circumflex artery from the right sinus with a retroaortic course has no hemodynamic significance.", "38999486"),
+  ("Four courses from the opposite sinus: interarterial, retroaortic, prepulmonic and trans-septal.", "38999486"),
+  ("Report high-risk features: intramural course, slit-like orifice, acute take-off, and orifice >1 cm above the sinotubular junction.", "40479037"),
+  ("CT shows myocardial bridging, which invasive angiography may not delineate.", "38999486"),
+ ]),
+ ("Cardio-oncology imaging", [
+  ("Echocardiography is used for LVEF and global longitudinal strain; a fall in either after cancer therapy defines cardiotoxicity.", "39207643"),
+  ("Cardiac MRI characterizes tissue: late enhancement for scar, T1 mapping and ECV for interstitial fibrosis, T2 mapping for edema.", "39207643"),
+  ("Myocarditis is the best recognized cardiac toxicity of immune checkpoint inhibitors.", "39207643"),
  ]),
 ])

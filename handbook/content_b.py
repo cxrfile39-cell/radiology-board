@@ -119,6 +119,27 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
   ("Internal hernia after Roux-en-Y: mesenteric vessel whirl sign is the most sensitive finding. Check the jejunojejunostomy mesenteric defect and Petersen’s space behind the Roux limb.", "32524781"),
   ("Suspected anastomotic leak: contrast swallow first. A track-like or cavity-like contrast collection at the anastomosis suggests a leak.", "32524781"),
  ]),
+ ("Portal vein thrombosis", [
+  ("Color Doppler is first line: echogenic material in the lumen with absent or reduced flow.", "36359472"),
+  ("Unenhanced CT may show hyperattenuating material in the portal vein.", "36359472"),
+  ("Chronic occlusion: cavernous transformation, with tortuous collaterals replacing the native vein.", "36359472"),
+  ("CT and MRI are better than Doppler for splenic and superior mesenteric vein thrombosis, and show bowel ischemia, sepsis and tumor.", "36359472"),
+ ]),
+ ("Chronic pancreatitis", [
+  ("Coarse calcification on CT is a definite sign.", "30325281"),
+  ("Report calcification, main duct caliber and contour, strictures or stones, side-branch ectasia and gland thickness.", "30325281"),
+  ("Cambridge grade 3–4 on MRCP, or pancreatic calcification on CT, is definite chronic pancreatitis; grade 1–2 is suspected disease.", "30325281"),
+  ("Secretin improves duct assessment on MRCP and allows estimation of exocrine reserve.", "30325281"),
+ ]),
+ ("Liver iron quantification (ESGAR/SAR 2023)", [
+  T(["Liver iron concentration (mg/g)", "Overload"], [["<1.8", "Normal"], ["1.8–3.2", "Borderline"], ["3.2–7.0", "Mild"], ["7.0–15.0", "Moderate"], [">15.0", "Severe"]], "36809220", "Commonly used liver iron thresholds"),
+  ("First choice: confounder-corrected R2* relaxometry at 1.5 T or 3 T. Prefer 1.5 T for suspected severe overload.", "36809220"),
+  ("Use a short first echo time and fat correction; fat-suppressed acquisition is not recommended.", "36809220"),
+ ]),
+ ("Inguinal hernia", [
+  ("Indirect: abdominal contents slide through the inguinal canal, whose deep ring lies lateral to the inferior epigastric artery. Direct: through Hesselbach’s triangle, whose lateral border is the inferior epigastric artery.", "35569836"),
+  ("Indirect hernia is twice as common as direct. Scan with the Valsalva maneuver if nothing is seen at rest.", "35569836"),
+ ]),
 ])
 
 chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
@@ -211,6 +232,24 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
   ("Second-line study after ultrasound.", "37558926"),
   ("CNS indications: ventriculomegaly, midline and posterior fossa malformation, ischemic or hemorrhagic lesion, infection and neural tube defect.", "37558926"),
   ("Body indications: congenital diaphragmatic hernia, neck mass or airway obstruction, lung malformation, sacrococcygeal teratoma and lower urinary tract obstruction.", "37558926"),
+ ]),
+ ("Bladder and urethral trauma", [
+  ("Suspect bladder injury with gross hematuria, especially with pelvic fracture. Retrograde cystography (radiographic or CT) is the test of choice.", "24857651 31827593 | 31827593"),
+  ("Fill the bladder with at least 300 mL, or to tolerance. Clamping the catheter and waiting for excreted contrast is not adequate.", "24857651"),
+  ("Extraperitoneal rupture (about 60%): urine leaks into the perivesical space; mostly catheter drainage. Intraperitoneal rupture (about 30%): contrast outlines bowel loops and paracolic gutters; surgical repair.", "24857651 30979861 | 24857651 30979861"),
+  ("Blood at the urethral meatus: do retrograde urethrography before catheterization.", "31834460 24857651"),
+  ("Straddle injury compresses the bulbar urethra against the pubic symphysis. Retrograde urethrography shows the anterior urethra; voiding cystourethrography is needed for the posterior urethra.", "31834460"),
+ ]),
+ ("Mature cystic teratoma", [
+  ("Fat is the key: −144 to −20 HU on CT; high T1 signal that drops with fat saturation on MRI. Rokitansky nodule is present in 81–86%.", "28105559"),
+  ("Other clues: fat-fluid level, floating balls and tooth or calcification (56%).", "28105559"),
+  ("Complications: torsion (16%), rupture (1–4%) and malignant transformation (1–2%).", "28105559"),
+  ("An enhancing Rokitansky nodule raises the possibility of malignancy but is not specific.", "28105559"),
+ ]),
+ ("Penile cancer", [
+  ("MRI: infiltrating mass, hypointense to the corpora on T1 and T2. Small-field T2 images are most important for local staging.", "35054337"),
+  ("T2: corpus spongiosum. T3: corpus cavernosum. T4: scrotum, prostate or pubic bone.", "35054337"),
+  ("Spread is stepwise: superficial inguinal, deep inguinal, then pelvic nodes.", "35054337"),
  ]),
 ])
 
@@ -314,6 +353,22 @@ chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
   ("Infection: radiographs change late. Fluid collection, synovitis and sinus tract are more sensitive and specific CT signs than bone changes; lamellated hyperintense synovitis is specific on MRI.", "34777990"),
   ("Particle disease: wear debris causes synovitis and geographic osteolysis; MRI is most sensitive.", "34777990"),
   ("MRI near metal: use fast spin echo and STIR or Dixon, avoid gradient echo; SEMAC and MAVRIC reduce artifact but take longer.", "34777990"),
+ ]),
+ ("Diabetic foot: Charcot or osteomyelitis", [
+  T(["Finding", "Charcot", "Osteomyelitis"], [["Marrow edema", "Periarticular, subchondral", "Extensive, throughout the medullary bone"], ["Cortex", "Preserved", "Eroded"], ["Sinus tract or abscess", "Absent", "Present"], ["Subcutaneous fat signal", "Normal", "Absent"], ["Ghost sign", "Absent", "Present"], ["Subchondral cysts, intra-articular bodies", "Present", "Disappear on follow-up"]], "24273635", "MRI differences"),
+  ("Charcot typically involves the midfoot; tarsometatarsal collapse leads to a rocker-bottom deformity.", "24273635"),
+  ("Radiographs have <50% sensitivity and specificity for early Charcot change. MRI is the method of choice.", "24273635 | 38532027"),
+  ("Infection on top of Charcot foot: white blood cell scintigraphy may be more accurate than FDG PET/CT.", "38532027"),
+ ]),
+ ("Paget disease of bone", [
+  ("Common sites: pelvis, spine, femur, tibia and skull.", "30803025"),
+  ("Radiographs: osteolytic areas, cortical and trabecular thickening, loss of corticomedullary distinction, sclerosis, bone expansion and deformity.", "30803025"),
+  ("Use bone scintigraphy plus targeted radiographs to define extent. Use CT or MRI for complications such as basilar invagination, spinal stenosis and osteosarcoma (about 0.3%).", "30803025"),
+ ]),
+ ("Calcaneal and tibial plateau fractures", [
+  ("Calcaneus: 60% of tarsal fractures. Measure Böhler’s and Gissane’s angles on the lateral radiograph.", "29350643"),
+  ("Sanders classification uses coronal CT: types I–IV by the number and position of fracture lines through the posterior facet.", "29350643"),
+  ("Tibial plateau: Schatzker classification does not identify posterior column injury; a CT-based four-quadrant classification has been proposed for this.", "36039049"),
  ]),
 ])
 
@@ -419,6 +474,30 @@ chap("pe", "小兒影像 Pediatric", "", [
  ("Neurofibromatosis type 1", [
   ("Imaging-related features in the diagnostic criteria: neurofibroma, optic pathway glioma, sphenoid dysplasia, and anterolateral bowing or pseudarthrosis of a long bone.", "34012067"),
  ]),
+ ("Swallowed or inhaled foreign body", [
+  ("Most inhaled objects are organic and radiolucent. If an endobronchial body is suspected, add an expiratory view.", "39419854"),
+  ("Always report a possible battery, magnet or sharp object and any sign of perforation.", "39419854"),
+  ("Button battery in the throat can cause grave harm; multiple magnets attract across bowel and can perforate it.", "39419854"),
+ ]),
+ ("Esophageal atresia", [
+  ("Types: distal tracheoesophageal fistula 86%, no fistula 7%, H-type fistula without atresia 4%.", "17498283"),
+  ("Clue: the nasogastric tube stops about 10 cm from the mouth; confirm on a radiograph of chest and abdomen.", "17498283"),
+  ("Half have associated anomalies, mostly VACTERL. Always check the heart, as a major cardiac defect lowers survival.", "17498283"),
+ ]),
+ ("Pediatric appendicitis on ultrasound", [
+  ("Classic criteria: diameter >6 mm, noncompressible, hyperemic wall, appendicolith. A 6 mm cut-off alone misclassifies lymphoid hyperplasia.", "30016853"),
+  ("Appendix not seen: use secondary signs. Echogenic periappendiceal fat is the most useful.", "30016853"),
+ ]),
+ ("Tuberous sclerosis: brain", [
+  ("Cortical tubers, radial migration lines, subependymal nodules and subependymal giant cell astrocytoma (SEGA).", "43189763"),
+  ("SEGA versus nodule: >1 cm, growing, vividly enhancing, near the foramen of Monro.", "43189763"),
+  ("Brain MRI at diagnosis, then every 1–3 years until age 25 to look for SEGA.", "43189763"),
+ ]),
+ ("Sickle cell disease: bone", [
+  ("H-shaped vertebrae result from central endplate ischemia; fish-mouth vertebrae result from softened bone.", "43174410"),
+  ("Skull: hair-on-end appearance.", "43174410"),
+  ("Dactylitis affects small tubular bones of the hands and feet, usually at 6 months to 2 years.", "43174410"),
+ ]),
 ])
 
 chap("br", "乳房影像 Breast", "", [
@@ -473,6 +552,15 @@ chap("br", "乳房影像 Breast", "", [
   ("Normal node: oval or bean-shaped, usually no larger than 1 cm.", "27103998"),
   ("Suspicious: thick hypoechoic cortex, blurred or absent hilum, rounded shape.", "27103998"),
  ]),
+ ("B3 (high-risk) lesions: 2023 international consensus", [
+  T(["Lesion on core biopsy", "Panel preference"], [["Atypical ductal hyperplasia", "Open excision (76%)"], ["Phyllodes tumor, benign or borderline", "Open excision (94%)"], ["Classical lobular neoplasia", "Vacuum-assisted excision (78%)"], ["Flat epithelial atypia", "Vacuum-assisted (60%) or open excision"], ["Papilloma without atypia", "Vacuum-assisted (55%) or open excision"], ["Radial scar", "Vacuum-assisted excision (58%)"]], "37330436", "Next step after core needle biopsy"),
+  ("Surveillance is acceptable after complete vacuum-assisted removal for most B3 lesions other than atypical ductal hyperplasia.", "37330436"),
+  ("Atypical ductal hyperplasia often shows fine pleomorphic, linear or segmental calcifications.", "37330436"),
+ ]),
+ ("Inflammatory breast cancer", [
+  ("Clinical diagnosis: rapid onset (<6 months) of erythema and edema or peau d’orange.", "40337028"),
+  ("Do mammography and ultrasound for diffuse skin or parenchymal change, multicentric disease and suspicious nodes. MRI and skin biopsy help when no mass is found.", "40337028"),
+ ]),
 ])
 
 chap("us", "超音波 Ultrasound", "", [
@@ -506,6 +594,10 @@ chap("us", "超音波 Ultrasound", "", [
   ("eFAST adds the chest to look for pneumothorax and pleural effusion.", "40429451"),
   ("Lung sliding (seashore sign) argues against pneumothorax at that point; a lung point indicates pneumothorax.", "40429451"),
   ("In one series of blunt abdominal trauma, sensitivity was 69% and specificity 99%: a negative scan does not exclude injury.", "40429451"),
+ ]),
+ ("Dialysis access stenosis", [
+  ("Significant stenosis: diameter reduction >50% and peak systolic velocity ratio >2–3, plus one additional criterion.", "36010329"),
+  ("Additional criteria: residual diameter <2 mm, flow drop >25%, or flow <500 mL/min in a fistula or <600 mL/min in a graft.", "36010329"),
  ]),
 ])
 
@@ -548,6 +640,17 @@ chap("ir", "介入放射 Interventional radiology", "", [
   ("Varicocele: vein >2 mm with reflux on Valsalva. Right-sided cases need abdominal imaging for a mass or venous compression; embolization fails more often on the right (19.3% vs 2.3%).", "36561796"),
   ("BRTO for gastric varices: encephalopathy 1% versus 30% after TIPS, but it can worsen esophageal varices.", "30087520"),
  ]),
+ ("Access-site pseudoaneurysm", [
+  ("Doppler: to-and-fro flow in the neck.", "30335915"),
+  ("Ultrasound-guided thrombin injection succeeded at the first attempt in 94.8% of one series.", "30335915"),
+ ]),
+ ("Vertebroplasty and bone tumor ablation", [
+  ("Cement leakage is the most common complication of vertebroplasty; most are asymptomatic. Leak into paravertebral veins can cause pulmonary embolism.", "37763655"),
+  ("Local infection and untreated hematogenous infection are absolute contraindications to vertebroplasty.", "37763655"),
+  ("Osteoid osteoma: radiofrequency ablation success rate is 91.7–96.9%. CT shows the nidus better than MRI.", "35348870"),
+  ("Oligometastatic bone disease: ablate fewer than 3–5 lesions, each <3 cm.", "35348870"),
+  ("Weight-bearing bone: combine ablation with consolidation because of the fracture risk. Spinal lesions near the epidural space: use hydrodissection and thermal monitoring.", "35348870"),
+ ]),
 ])
 
 chap("nm", "核醫與腫瘤療效評估 Nuclear medicine & oncologic response", "", [
@@ -582,5 +685,26 @@ chap("nm", "核醫與腫瘤療效評估 Nuclear medicine & oncologic response", 
   ("Negative: uptake stays in white matter, so gray–white contrast is preserved. Positive: cortical uptake equals or exceeds white matter and the contrast is lost.", "35649652"),
   ("Use for objectively confirmed cognitive impairment with uncertain cause. Do not use to grade dementia severity or to test unimpaired people.", "35649652"),
   ("Amyloid is common in older unimpaired adults, so positive predictive value falls with age.", "35649652"),
+ ]),
+ ("Lymphoma: Deauville score", [
+  T(["Score", "Uptake in the most FDG-avid residual lesion"], [["1", "None"], ["2", "≤ blood pool"], ["3", "> blood pool but ≤ liver"], ["4", "> liver but ≤2× liver"], ["5", ">2× liver, or new FDG-avid lesions"]], "39747586", "Five-point scale"),
+  ("Score 1–3 is complete metabolic response, even with a residual mass.", "39747586"),
+  ("Use CT, not FDG PET/CT, for small lymphocytic lymphoma/CLL unless transformation is suspected.", "39747586"),
+  ("Splenic involvement: vertical diameter >13 cm, or uptake above liver at baseline.", "39747586"),
+ ]),
+ ("Myocardial perfusion SPECT", [
+  ("Reversible defect: stress-induced ischemia. Severe fixed defect: most likely scar. Mild or moderate fixed defect: may be hibernating myocardium or nontransmural infarction.", "22048510"),
+  ("High risk: defects in more than one coronary territory, LVEF <40%, increased volumes, increased thallium lung uptake.", "22048510"),
+  ("Balanced ischemia can hide defects: look for transient ischemic dilatation, a post-stress fall in ejection fraction and new wall motion abnormality.", "22048510"),
+  ("A fixed anterior defect with normal wall motion and thickening favors attenuation artifact.", "22048510"),
+  ("Avoid caffeine and methylxanthines for 12–24 hours before vasodilator stress. Left bundle branch block or paced rhythm: use vasodilator stress.", "22048510"),
+ ]),
+ ("Dementia: FDG PET patterns", [
+  T(["Disease", "Hypometabolism"], [["Alzheimer disease", "Posterior cingulate, precuneus, parietal and posterior temporal"], ["Dementia with Lewy bodies", "Occipital, with relative sparing of the posterior cingulate (cingulate island sign)"], ["Behavioral variant frontotemporal dementia", "Frontal, with preserved posterior cingulate and parietal lobe"]], "40903623", "Typical FDG PET patterns"),
+ ]),
+ ("Thyroid and gallbladder scintigraphy", [
+  ("Thyroid scan is the reference test for autonomously functioning nodules; consider it when TSH is low.", "38625504"),
+  ("A cold nodule is not necessarily malignant (up to 90% of nodules are nonhyperfunctioning): go on to ultrasound, with or without FNA.", "38625504"),
+  ("Hepatobiliary scan for acute cholecystitis: sensitivity 95–100%, specificity 81–100%. Gallbladder non-visualization is a positive finding.", "24019652"),
  ]),
 ])
