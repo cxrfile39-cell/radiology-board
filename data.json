@@ -481,8 +481,8 @@
   {
    "grp": "dx",
    "id": "abd",
-   "name": "GI / Hepatobiliary",
-   "q": "(liver OR hepat* OR pancrea* OR spleen OR splen* OR bowel OR colorectal OR gastr* OR esophag* OR biliary OR gallbladder OR peritone* OR abdominal)",
+   "name": "Liver / Biliary",
+   "q": "(liver OR hepat* OR biliary OR bile duct* OR cholangio* OR gallbladder OR LI-RADS)",
    "j": [
     "Abdom Radiol (NY)",
     "Eur J Radiol"
@@ -496,17 +496,6 @@
      "t": "2026 KLCA-NCC Korea Practice Guidelines for the Management of Hepatocellular Carcinoma",
      "u": "https://pubmed.ncbi.nlm.nih.gov/43149003/",
      "p": "韓國肝癌學會與國家癌症中心 2026 年版肝細胞癌診療指引，刊於 KJR；PubMed 未附摘要，影像診斷與治療細節請看原文。"
-    },
-    {
-     "w": "2026-12-14",
-     "d": "2026-12",
-     "k": "Guideline",
-     "o": "ACR AC · JACR",
-     "t": "ACR Appropriateness Criteria® Gastrointestinal Fistulas",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43158652/",
-     "p": "ACR 適當性準則新主題：疑似腸胃道瘻管依位置與病因選擇顯影劑透視攝影、CT 或 MRI。",
-     "f": "5.3",
-     "fy": "2025"
     },
     {
      "w": "2026-12-14",
@@ -597,15 +586,6 @@
     },
     {
      "w": "2026-11-19",
-     "d": "2025-12",
-     "o": "SAR · AJR",
-     "t": "Adult Abdominal Photon-Counting CT Protocols: multi-institutional consensus",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/41060190/",
-     "p": "SAR 多機構共識：提出成人腹部光子計數 CT 的標準化掃描與重建參數建議，方便跨院比較與多中心研究。",
-     "k": "Consensus"
-    },
-    {
-     "w": "2026-11-19",
      "d": "2024-12",
      "o": "Abdom Radiol",
      "t": "LI-RADS in 2024: recent updates, planned refinements",
@@ -625,6 +605,66 @@
    ],
    "par": "Abdominal",
    "sub": "GI"
+  },
+  {
+   "grp": "dx",
+   "j": [
+    "Abdom Radiol (NY)",
+    "Eur J Radiol"
+   ],
+   "par": "Abdominal",
+   "id": "pancreas",
+   "name": "Pancreas",
+   "sub": "GI",
+   "q": "(pancrea*)",
+   "g": []
+  },
+  {
+   "grp": "dx",
+   "j": [
+    "Abdom Radiol (NY)",
+    "Eur J Radiol"
+   ],
+   "par": "Abdominal",
+   "id": "spleen",
+   "name": "Spleen",
+   "sub": "GI",
+   "q": "(spleen OR splen*)",
+   "g": []
+  },
+  {
+   "grp": "dx",
+   "j": [
+    "Abdom Radiol (NY)",
+    "Eur J Radiol"
+   ],
+   "par": "Abdominal",
+   "id": "gitract",
+   "name": "GI Tract / Abdomen",
+   "sub": "GI",
+   "q": "(esophag* OR gastr* OR stomach OR bowel OR intestin* OR colorectal OR colon* OR rectal OR rectum OR appendic* OR peritone* OR mesenter* OR abdominal)",
+   "g": [
+    {
+     "w": "2026-12-14",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ACR AC · JACR",
+     "t": "ACR Appropriateness Criteria® Gastrointestinal Fistulas",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43158652/",
+     "p": "ACR 適當性準則新主題：疑似腸胃道瘻管依位置與病因選擇顯影劑透視攝影、CT 或 MRI。",
+     "f": "5.3",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-19",
+     "d": "2025-12",
+     "o": "SAR · AJR",
+     "t": "Adult Abdominal Photon-Counting CT Protocols: multi-institutional consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41060190/",
+     "p": "SAR 多機構共識：提出成人腹部光子計數 CT 的標準化掃描與重建參數建議，方便跨院比較與多中心研究。",
+     "k": "Consensus"
+    }
+   ]
   },
   {
    "grp": "dx",
