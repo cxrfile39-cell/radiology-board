@@ -433,6 +433,27 @@
   "pmc": "PMC9527100",
   "lv": "全文"
  },
+ "34532141": {
+  "t": "Diagnostic Accuracy Studies in Radiology: How to Recognize and Address Potential Sources of Bias",
+  "s": "Pavlou et al. Radiol Res Pract 2021;2021:5801662",
+  "doi": "10.1155/2021/5801662",
+  "pmc": "PMC8440098",
+  "lv": "全文"
+ },
+ "32040647": {
+  "t": "Deep learning workflow in radiology: a primer",
+  "s": "Montagnon et al. Insights Imaging 2020;11:22",
+  "doi": "10.1186/s13244-019-0832-5",
+  "pmc": "PMC7010882",
+  "lv": "全文"
+ },
+ "29460129": {
+  "t": "ESR paper on structured reporting in radiology",
+  "s": "European Society of Radiology (ESR) Insights Imaging 2018;9:1-7",
+  "doi": "10.1007/s13244-017-0588-8",
+  "pmc": "PMC5825315",
+  "lv": "全文"
+ },
  "33015613": {
   "t": "Use of Intravenous Iodinated Contrast Media in Patients With Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation",
   "s": "Davenport et al. Kidney Med 2020;2:85-93",
@@ -622,6 +643,251 @@
   "pmc": "PMC9842851",
   "lv": "全文"
  },
+ "24768732": {
+  "t": "Lumbar disc nomenclature: version 2.0: Recommendations of the combined task forces of the North American Spine Society, the American Society of Spine Radiology and the American Society of Neuroradiology",
+  "s": "Fardon et al. Spine J 2014;14:2525-45",
+  "doi": "10.1016/j.spinee.2014.04.022",
+  "pmc": "",
+  "lv": "摘要"
+ },
+ "12223380": {
+  "t": "Brain abscess and necrotic brain tumor: discrimination with proton MR spectroscopy and diffusion-weighted imaging",
+  "s": "Lai et al. AJNR Am J Neuroradiol 2002;23:1369-77",
+  "doi": "",
+  "pmc": "PMC7976258",
+  "lv": "摘要"
+ },
+ "30271050": {
+  "t": "Magnetic Resonance Imaging Findings in Viral Encephalitis: A Pictorial Essay",
+  "s": "Jayaraman et al. J Neurosci Rural Pract 2018;9:556-560",
+  "doi": "10.4103/jnrp.jnrp_120_18",
+  "pmc": "PMC6126294",
+  "lv": "全文"
+ },
+ "28183838": {
+  "t": "Autoimmune Encephalitis: Pathophysiology and Imaging Review of an Overlooked Diagnosis",
+  "s": "Kelley et al. AJNR Am J Neuroradiol 2017;38:1070-1078",
+  "doi": "10.3174/ajnr.A5086",
+  "pmc": "PMC7960083",
+  "lv": "摘要"
+ },
+ "40773034": {
+  "t": "Characteristics of MRI lesions in AQP4 antibody-positive NMOSD, MOGAD, and multiple sclerosis: a systematic review and meta-analysis",
+  "s": "Leitner et al. J Neurol 2025;272:560",
+  "doi": "10.1007/s00415-025-13303-w",
+  "pmc": "PMC12331836",
+  "lv": "全文"
+ },
+ "35785363": {
+  "t": "Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease (MOGAD): A Review of Clinical and MRI Features, Diagnosis, and Management",
+  "s": "Sechi et al. Front Neurol 2022;13:885218",
+  "doi": "10.3389/fneur.2022.885218",
+  "pmc": "PMC9247462",
+  "lv": "全文"
+ },
+ "34080180": {
+  "t": "Magnetic resonance imaging in neuromyelitis optica spectrum disorder",
+  "s": "Clarke et al. Clin Exp Immunol 2021;206:251-265",
+  "doi": "10.1111/cei.13630",
+  "pmc": "PMC8561702",
+  "lv": "摘要"
+ },
+ "29696946": {
+  "t": "Conventional and advanced magnetic resonance imaging in patients with high-grade glioma",
+  "s": "Pope et al. Q J Nucl Med Mol Imaging 2018;62:239-253",
+  "doi": "10.23736/S1824-4785.18.03086-8",
+  "pmc": "PMC6123261",
+  "lv": "全文"
+ },
+ "30411280": {
+  "t": "Brain tumour post-treatment imaging and treatment-related complications",
+  "s": "Kessler et al. Insights Imaging 2018;9:1057-1075",
+  "doi": "10.1007/s13244-018-0661-y",
+  "pmc": "PMC6269328",
+  "lv": "全文"
+ },
+ "30627060": {
+  "t": "Radiation Necrosis, Pseudoprogression, Pseudoresponse, and Tumor Recurrence: Imaging Challenges for the Evaluation of Treated Gliomas",
+  "s": "Zikou et al. Contrast Media Mol Imaging 2018;2018:6828396",
+  "doi": "10.1155/2018/6828396",
+  "pmc": "PMC6305027",
+  "lv": "全文"
+ },
+ "37238936": {
+  "t": "Imaging Markers for Normal Pressure Hydrocephalus: An Overview",
+  "s": "Pyrgelis et al. Biomedicines 2023;11:",
+  "doi": "10.3390/biomedicines11051265",
+  "pmc": "PMC10215615",
+  "lv": "全文"
+ },
+ "39801664": {
+  "t": "Idiopathic intracranial hypertension: Imaging and clinical fundamentals",
+  "s": "Arkoudis et al. World J Radiol 2024;16:722-748",
+  "doi": "10.4329/wjr.v16.i12.722",
+  "pmc": "PMC11718525",
+  "lv": "全文"
+ },
+ "31551919": {
+  "t": "Imaging of Atypical and Complicated Posterior Reversible Encephalopathy Syndrome",
+  "s": "Saad et al. Front Neurol 2019;10:964",
+  "doi": "10.3389/fneur.2019.00964",
+  "pmc": "PMC6738024",
+  "lv": "摘要"
+ },
+ "25614476": {
+  "t": "Reversible Cerebral Vasoconstriction Syndrome, Part 2: Diagnostic Work-Up, Imaging Evaluation, and Differential Diagnosis",
+  "s": "Miller et al. AJNR Am J Neuroradiol 2015;36:1580-8",
+  "doi": "10.3174/ajnr.A4215",
+  "pmc": "PMC7968777",
+  "lv": "全文"
+ },
+ "27815845": {
+  "t": "The craniocervical junction: embryology, anatomy, biomechanics and imaging in blunt trauma",
+  "s": "Offiah et al. Insights Imaging 2017;8:29-47",
+  "doi": "10.1007/s13244-016-0530-5",
+  "pmc": "PMC5265194",
+  "lv": "全文"
+ },
+ "24338595": {
+  "t": "MDCT and MRI evaluation of cervical spine trauma",
+  "s": "Utz et al. Insights Imaging 2014;5:67-75",
+  "doi": "10.1007/s13244-013-0304-2",
+  "pmc": "PMC3948906",
+  "lv": "全文"
+ },
+ "24554380": {
+  "t": "MDCT of acute subaxial cervical spine trauma: a mechanism-based approach",
+  "s": "Raniga et al. Insights Imaging 2014;5:321-38",
+  "doi": "10.1007/s13244-014-0311-y",
+  "pmc": "PMC4035495",
+  "lv": "全文"
+ },
+ "38792723": {
+  "t": "Imaging of Spondylodiscitis: A Comprehensive Updated Review-Multimodality Imaging Findings, Differential Diagnosis, and Specific Microorganisms Detection",
+  "s": "Crombé et al. Microorganisms 2024;12:",
+  "doi": "10.3390/microorganisms12050893",
+  "pmc": "PMC11123694",
+  "lv": "全文"
+ },
+ "39777329": {
+  "t": "Imaging of intramedullary tumours of the spinal cord",
+  "s": "Sąsiadek et al. Pol J Radiol 2024;89:e531-e540",
+  "doi": "10.5114/pjr/192424",
+  "pmc": "PMC11705043",
+  "lv": "全文"
+ },
+ "29949034": {
+  "t": "Location, length, and enhancement: systematic approach to differentiating intramedullary spinal cord lesions",
+  "s": "Mohajeri Moghaddam et al. Insights Imaging 2018;9:511-526",
+  "doi": "10.1007/s13244-018-0608-3",
+  "pmc": "PMC6108975",
+  "lv": "全文"
+ },
+ "21161030": {
+  "t": "Magnetic resonance imaging staging of nasopharyngeal carcinoma in the head and neck",
+  "s": "King et al. World J Radiol 2010;2:159-65",
+  "doi": "10.4329/wjr.v2.i5.159",
+  "pmc": "PMC2999022",
+  "lv": "全文"
+ },
+ "28627987": {
+  "t": "Computerised tomography and magnetic resonance imaging of laryngeal squamous cell carcinoma: A practical approach",
+  "s": "Agnello et al. Neuroradiol J 2017;30:197-204",
+  "doi": "10.1177/1971400916689373",
+  "pmc": "PMC5480796",
+  "lv": "全文"
+ },
+ "17485257": {
+  "t": "Imaging of salivary gland tumours",
+  "s": "Thoeny Cancer Imaging 2007;7:52-62",
+  "doi": "10.1102/1470-7330.2007.0008",
+  "pmc": "PMC1866314",
+  "lv": "全文"
+ },
+ "29770262": {
+  "t": "Cross-sectional Imaging of Parotid Gland Nodules: A Brief Practical Guide",
+  "s": "Cicero et al. J Clin Imaging Sci 2018;8:14",
+  "doi": "10.4103/jcis.JCIS_8_18",
+  "pmc": "PMC5939036",
+  "lv": "全文"
+ },
+ "30830483": {
+  "t": "Multimodality imaging of paragangliomas of the head and neck",
+  "s": "Thelen et al. Insights Imaging 2019;10:29",
+  "doi": "10.1186/s13244-019-0701-2",
+  "pmc": "PMC6399371",
+  "lv": "全文"
+ },
+ "30446949": {
+  "t": "Easily detected signs of perineural tumour spread in head and neck cancer",
+  "s": "Dankbaar et al. Insights Imaging 2018;9:1089-1095",
+  "doi": "10.1007/s13244-018-0672-8",
+  "pmc": "PMC6269343",
+  "lv": "全文"
+ },
+ "23961027": {
+  "t": "Fungal rhinosinusitis and imaging modalities",
+  "s": "Gorovoy et al. Saudi J Ophthalmol 2012;26:419-26",
+  "doi": "10.1016/j.sjopt.2012.08.009",
+  "pmc": "PMC3729552",
+  "lv": "全文"
+ },
+ "26253983": {
+  "t": "Imaging findings of the orbital and intracranial complications of acute bacterial rhinosinusitis",
+  "s": "Dankbaar et al. Insights Imaging 2015;6:509-18",
+  "doi": "10.1007/s13244-015-0424-y",
+  "pmc": "PMC4569601",
+  "lv": "全文"
+ },
+ "26518678": {
+  "t": "Orbital tumours and tumour-like lesions: exploring the armamentarium of multiparametric imaging",
+  "s": "Purohit et al. Insights Imaging 2016;7:43-68",
+  "doi": "10.1007/s13244-015-0443-8",
+  "pmc": "PMC4729705",
+  "lv": "全文"
+ },
+ "28546250": {
+  "t": "The Management and Imaging of Vestibular Schwannomas",
+  "s": "Lin et al. AJNR Am J Neuroradiol 2017;38:2034-2043",
+  "doi": "10.3174/ajnr.A5213",
+  "pmc": "PMC5690865",
+  "lv": "全文"
+ },
+ "30725193": {
+  "t": "Thyroglossal duct pathology and mimics",
+  "s": "Patel et al. Insights Imaging 2019;10:12",
+  "doi": "10.1186/s13244-019-0694-x",
+  "pmc": "PMC6365310",
+  "lv": "全文"
+ },
+ "30627236": {
+  "t": "Branchial cleft cysts: a pictorial review",
+  "s": "Bagchi et al. Pol J Radiol 2018;83:e204-e209",
+  "doi": "10.5114/pjr.2018.76278",
+  "pmc": "PMC6323601",
+  "lv": "全文"
+ },
+ "34196909": {
+  "t": "Imaging of inner ear malformations: a primer for radiologists",
+  "s": "Feraco et al. Radiol Med 2021;126:1282-1295",
+  "doi": "10.1007/s11547-021-01387-z",
+  "pmc": "PMC8520521",
+  "lv": "全文"
+ },
+ "24323536": {
+  "t": "Radiolucent lesions of the mandible: a pattern-based approach to diagnosis",
+  "s": "Avril et al. Insights Imaging 2014;5:85-101",
+  "doi": "10.1007/s13244-013-0298-9",
+  "pmc": "PMC3948901",
+  "lv": "全文"
+ },
+ "30066143": {
+  "t": "Odontogenic keratocyst: imaging features of a benign lesion with an aggressive behaviour",
+  "s": "Borghesi et al. Insights Imaging 2018;9:883-897",
+  "doi": "10.1007/s13244-018-0644-z",
+  "pmc": "PMC6206371",
+  "lv": "全文"
+ },
  "27558789": {
   "t": "Non-echoplanar diffusion weighted imaging in the detection of post-operative middle ear cholesteatoma: navigating beyond the pitfalls to find the pearl",
   "s": "Lingam et al. Insights Imaging 2016;7:669-78",
@@ -650,12 +916,12 @@
   "pmc": "",
   "lv": "摘要"
  },
- "24768732": {
-  "t": "Lumbar disc nomenclature: version 2.0: Recommendations of the combined task forces of the North American Spine Society, the American Society of Spine Radiology and the American Society of Neuroradiology",
-  "s": "Fardon et al. Spine J 2014;14:2525-45",
-  "doi": "10.1016/j.spinee.2014.04.022",
-  "pmc": "",
-  "lv": "摘要"
+ "32193796": {
+  "t": "Facial fractures: classification and highlights for a useful report",
+  "s": "Gómez Roselló et al. Insights Imaging 2020;11:49",
+  "doi": "10.1186/s13244-020-00847-w",
+  "pmc": "PMC7082488",
+  "lv": "全文"
  },
  "28240562": {
   "t": "Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017",
@@ -739,6 +1005,111 @@
   "s": "Carter et al. Radiographics 2017;37:413-436",
   "doi": "10.1148/rg.2017160095",
   "pmc": "",
+  "lv": "摘要"
+ },
+ "33194308": {
+  "t": "Malpositioned Lines and Tubes on Chest Radiograph - A Concise Pictorial Review",
+  "s": "Sakthivel et al. J Clin Imaging Sci 2020;10:66",
+  "doi": "10.25259/JCIS_170_2020",
+  "pmc": "PMC7655993",
+  "lv": "全文"
+ },
+ "39728220": {
+  "t": "Current Role of CT Pulmonary Angiography in Pulmonary Embolism: A State-of-the-Art Review",
+  "s": "Diaz-Lorenzo et al. J Imaging 2024;10:",
+  "doi": "10.3390/jimaging10120323",
+  "pmc": "PMC11678867",
+  "lv": "全文"
+ },
+ "26029645": {
+  "t": "Multi-detector CT assessment in pulmonary hypertension: techniques, systematic approach to interpretation and key findings",
+  "s": "Lewis et al. Quant Imaging Med Surg 2015;5:423-32",
+  "doi": "10.3978/j.issn.2223-4292.2015.01.05",
+  "pmc": "PMC4426108",
+  "lv": "全文"
+ },
+ "33313212": {
+  "t": "Advances in imaging for lung emphysema",
+  "s": "Martini et al. Ann Transl Med 2020;8:1467",
+  "doi": "10.21037/atm.2020.04.44",
+  "pmc": "PMC7723580",
+  "lv": "全文"
+ },
+ "31508157": {
+  "t": "Diagnostic imaging in adult non-cystic fibrosis bronchiectasis",
+  "s": "Juliusson et al. Breathe (Sheff) 2019;15:190-197",
+  "doi": "10.1183/20734735.0009-2019",
+  "pmc": "PMC6717619",
+  "lv": "全文"
+ },
+ "38070600": {
+  "t": "The International Association for the Study of Lung Cancer Lung Cancer Staging Project: Proposals for the Revisions of the T-Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Lung Cancer",
+  "s": "Van Schil et al. J Thorac Oncol 2024;19:749-765",
+  "doi": "10.1016/j.jtho.2023.12.006",
+  "pmc": "PMC11081813",
+  "lv": "全文"
+ },
+ "37866624": {
+  "t": "The International Association for the Study of Lung Cancer Staging Project for Lung Cancer: Proposals for the Revision of the N Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Lung Cancer",
+  "s": "Huang et al. J Thorac Oncol 2024;19:766-785",
+  "doi": "10.1016/j.jtho.2023.10.012",
+  "pmc": "PMC12323887",
+  "lv": "全文"
+ },
+ "35049844": {
+  "t": "Diagnostic Accuracy of Imaging Findings in Pleural Empyema: Systematic Review and Meta-Analysis",
+  "s": "Zettinig et al. J Imaging 2021;8:",
+  "doi": "10.3390/jimaging8010003",
+  "pmc": "PMC8778997",
+  "lv": "全文"
+ },
+ "28845826": {
+  "t": "Diagnostic Imaging and workup of Malignant Pleural Mesothelioma",
+  "s": "Cardinale et al. Acta Biomed 2017;88:134-142",
+  "doi": "10.23750/abm.v88i2.5558",
+  "pmc": "PMC6166151",
+  "lv": "全文"
+ },
+ "37500576": {
+  "t": "Watch Out for the Early Killers: Imaging Diagnosis of Thoracic Trauma",
+  "s": "Wong et al. Korean J Radiol 2023;24:752-760",
+  "doi": "10.3348/kjr.2022.1021",
+  "pmc": "PMC10400372",
+  "lv": "全文"
+ },
+ "29644869": {
+  "t": "Pearls and pitfalls in imaging of blunt traumatic thoracic aortic injury: a pictorial review",
+  "s": "Patel et al. Br J Radiol 2018;91:20180130",
+  "doi": "10.1259/bjr.20180130",
+  "pmc": "PMC6223169",
+  "lv": "摘要"
+ },
+ "27843541": {
+  "t": "Blunt diaphragmatic lesions: Imaging findings and pitfalls",
+  "s": "Bonatti et al. World J Radiol 2016;8:819-828",
+  "doi": "10.4329/wjr.v8.i10.819",
+  "pmc": "PMC5084060",
+  "lv": "全文"
+ },
+ "36375457": {
+  "t": "Imaging Spectrum in Chronic Pulmonary Aspergillosis",
+  "s": "Garg et al. Am J Trop Med Hyg 2023;108:15-21",
+  "doi": "10.4269/ajtmh.22-0366",
+  "pmc": "PMC9833062",
+  "lv": "摘要"
+ },
+ "34716817": {
+  "t": "Imaging of congenital lung diseases presenting in the adulthood: a pictorial review",
+  "s": "Durhan et al. Insights Imaging 2021;12:153",
+  "doi": "10.1186/s13244-021-01095-2",
+  "pmc": "PMC8557233",
+  "lv": "全文"
+ },
+ "30505485": {
+  "t": "CT findings in pulmonary alveolar proteinosis: serial changes and prognostic implications",
+  "s": "Da Nam et al. J Thorac Dis 2018;10:5774-5783",
+  "doi": "10.21037/jtd.2018.09.86",
+  "pmc": "PMC6236152",
   "lv": "摘要"
  },
  "39532741": {
@@ -937,6 +1308,55 @@
   "pmc": "PMC12354200",
   "lv": "全文"
  },
+ "39111992": {
+  "t": "Pericardial Diseases: International Position Statement on New Concepts and Advances in Multimodality Cardiac Imaging",
+  "s": "Klein et al. JACC Cardiovasc Imaging 2024;17:937-988",
+  "doi": "10.1016/j.jcmg.2024.04.010",
+  "pmc": "PMC12156183",
+  "lv": "全文"
+ },
+ "39801632": {
+  "t": "Multimodality Imaging in the Diagnostic Work-Up of Patients With Cardiac Masses: JACC: CardioOncology State-of-the-Art Review",
+  "s": "Angeli et al. JACC CardioOncol 2024;6:847-862",
+  "doi": "10.1016/j.jaccao.2024.09.006",
+  "pmc": "PMC11711820",
+  "lv": "全文"
+ },
+ "34957240": {
+  "t": "Cardiac Amyloidosis: A Review of Current Imaging Techniques",
+  "s": "Razvi et al. Front Cardiovasc Med 2021;8:751293",
+  "doi": "10.3389/fcvm.2021.751293",
+  "pmc": "PMC8702802",
+  "lv": "全文"
+ },
+ "32471540": {
+  "t": "Imaging Thoracic Aortic Aneurysm",
+  "s": "Kallianos et al. Radiol Clin North Am 2020;58:721-731",
+  "doi": "10.1016/j.rcl.2020.02.009",
+  "pmc": "PMC7269689",
+  "lv": "全文"
+ },
+ "24789068": {
+  "t": "Rupture signs on computed tomography, treatment, and outcome of abdominal aortic aneurysms",
+  "s": "Vu et al. Insights Imaging 2014;5:281-93",
+  "doi": "10.1007/s13244-014-0327-3",
+  "pmc": "PMC4035490",
+  "lv": "全文"
+ },
+ "29637252": {
+  "t": "FDG-PET/CT(A) imaging in large vessel vasculitis and polymyalgia rheumatica: joint procedural recommendation of the EANM, SNMMI, and the PET Interest Group (PIG), and endorsed by the ASNC",
+  "s": "Slart et al. Eur J Nucl Med Mol Imaging 2018;45:1250-1269",
+  "doi": "10.1007/s00259-018-3973-8",
+  "pmc": "PMC5954002",
+  "lv": "全文"
+ },
+ "38505069": {
+  "t": "The role of computed tomography prior to transcatheter aortic valve implantation: preprocedural planning and simultaneous coronary artery assessment",
+  "s": "Renker et al. J Thorac Dis 2024;16:833-838",
+  "doi": "10.21037/jtd-23-1384",
+  "pmc": "PMC10944746",
+  "lv": "全文"
+ },
  "29690933": {
   "t": "LI-RADS v2017 for liver nodules: how we read and report",
   "s": "Schima et al. Cancer Imaging 2018;18:14",
@@ -1126,6 +1546,132 @@
   "pmc": "PMC7471246",
   "lv": "全文"
  },
+ "26883138": {
+  "t": "How to diagnose acute appendicitis: ultrasound first",
+  "s": "Mostbeck et al. Insights Imaging 2016;7:255-63",
+  "doi": "10.1007/s13244-016-0469-6",
+  "pmc": "PMC4805616",
+  "lv": "全文"
+ },
+ "38132212": {
+  "t": "Acute Colonic Diverticulitis: CT Findings, Classifications, and a Proposal of a Structured Reporting Template",
+  "s": "Tiralongo et al. Diagnostics (Basel) 2023;13:",
+  "doi": "10.3390/diagnostics13243628",
+  "pmc": "PMC10742435",
+  "lv": "全文"
+ },
+ "30796645": {
+  "t": "CT imaging findings of epiploic appendagitis: an unusual cause of abdominal pain",
+  "s": "Giambelluca et al. Insights Imaging 2019;10:26",
+  "doi": "10.1186/s13244-019-0715-9",
+  "pmc": "PMC6386757",
+  "lv": "全文"
+ },
+ "31085971": {
+  "t": "Internal hernias: a difficult diagnostic challenge. Review of CT signs and clinical findings",
+  "s": "Lanzetta et al. Acta Biomed 2019;90:20-37",
+  "doi": "10.23750/abm.v90i5-S.8344",
+  "pmc": "PMC6625567",
+  "lv": "全文"
+ },
+ "28362508": {
+  "t": "CT angiography for acute gastrointestinal bleeding: what the radiologist needs to know",
+  "s": "Wortman et al. Br J Radiol 2017;90:20170076",
+  "doi": "10.1259/bjr.20170076",
+  "pmc": "PMC5594987",
+  "lv": "全文"
+ },
+ "32715334": {
+  "t": "Typical imaging finding of hepatic infections: a pictorial essay",
+  "s": "Malekzadeh et al. Abdom Radiol (NY) 2021;46:544-561",
+  "doi": "10.1007/s00261-020-02642-z",
+  "pmc": "PMC7897188",
+  "lv": "全文"
+ },
+ "30004805": {
+  "t": "Budd-Chiari syndrome: imaging review",
+  "s": "Bansal et al. Br J Radiol 2018;91:20180441",
+  "doi": "10.1259/bjr.20180441",
+  "pmc": "PMC6319835",
+  "lv": "全文"
+ },
+ "36238748": {
+  "t": "[Current Status and Recent Update of Imaging Evaluation for Peri-Hilar Cholangiocarcinoma]",
+  "s": "Lee Taehan Yongsang Uihakhoe Chi 2021;82:298-314",
+  "doi": "10.3348/jksr.2021.0018",
+  "pmc": "PMC9431946",
+  "lv": "全文"
+ },
+ "25493001": {
+  "t": "Autoimmune pancreatitis: Multimodality non-invasive imaging diagnosis",
+  "s": "Crosara et al. World J Gastroenterol 2014;20:16881-90",
+  "doi": "10.3748/wjg.v20.i45.16881",
+  "pmc": "PMC4258557",
+  "lv": "摘要"
+ },
+ "30302635": {
+  "t": "Imaging presentation of pancreatic neuroendocrine neoplasms",
+  "s": "Ciaravino et al. Insights Imaging 2018;9:943-953",
+  "doi": "10.1007/s13244-018-0658-6",
+  "pmc": "PMC6269331",
+  "lv": "全文"
+ },
+ "25197176": {
+  "t": "Imaging spectrum of gastrointestinal stromal tumor",
+  "s": "Sureka et al. Indian J Med Paediatr Oncol 2014;35:143-8",
+  "doi": "10.4103/0971-5851.138964",
+  "pmc": "PMC4152631",
+  "lv": "全文"
+ },
+ "34215324": {
+  "t": "Imaging biomarkers for evaluating tumor response: RECIST and beyond",
+  "s": "Ko et al. Biomark Res 2021;9:52",
+  "doi": "10.1186/s40364-021-00306-8",
+  "pmc": "PMC8252278",
+  "lv": "全文"
+ },
+ "34767065": {
+  "t": "CT imaging of peritoneal carcinomatosis with surgical correlation: a pictorial review",
+  "s": "Panagiotopoulou et al. Insights Imaging 2021;12:168",
+  "doi": "10.1186/s13244-021-01110-6",
+  "pmc": "PMC8589944",
+  "lv": "全文"
+ },
+ "22933919": {
+  "t": "MRI in evaluation of perianal fistulae",
+  "s": "Sofic et al. Radiol Oncol 2010;44:220-7",
+  "doi": "10.2478/v10019-010-0046-4",
+  "pmc": "PMC3423712",
+  "lv": "全文"
+ },
+ "35671095": {
+  "t": "State-of-the-art imaging in oesophago-gastric cancer",
+  "s": "Withey et al. Br J Radiol 2022;95:20220410",
+  "doi": "10.1259/bjr.20220410",
+  "pmc": "PMC10996959",
+  "lv": "全文"
+ },
+ "33808245": {
+  "t": "Ultrasound of Small Bowel Obstruction: A Pictorial Review",
+  "s": "Rosano et al. Diagnostics (Basel) 2021;11:",
+  "doi": "10.3390/diagnostics11040617",
+  "pmc": "PMC8065936",
+  "lv": "全文"
+ },
+ "23208585": {
+  "t": "Computed tomography of the spleen: how to interpret the hypodense lesion",
+  "s": "Karlo et al. Insights Imaging 2013;4:65-76",
+  "doi": "10.1007/s13244-012-0202-z",
+  "pmc": "PMC3579987",
+  "lv": "全文"
+ },
+ "26883137": {
+  "t": "Imaging findings of splenic emergencies: a pictorial review",
+  "s": "Unal et al. Insights Imaging 2016;7:215-22",
+  "doi": "10.1007/s13244-016-0467-8",
+  "pmc": "PMC4805612",
+  "lv": "全文"
+ },
  "36330503": {
   "t": "Diagnostic performance of the Bosniak classification, version 2019 for cystic renal masses: A systematic review and meta-analysis",
   "s": "Zhang et al. Front Oncol 2022;12:931592",
@@ -1266,6 +1812,97 @@
   "pmc": "PMC7817633",
   "lv": "全文"
  },
+ "24504542": {
+  "t": "Renal angiomyolipoma: a radiological classification and update on recent developments in diagnosis and management",
+  "s": "Jinzaki et al. Abdom Imaging 2014;39:588-604",
+  "doi": "10.1007/s00261-014-0083-3",
+  "pmc": "PMC4040184",
+  "lv": "全文"
+ },
+ "37894407": {
+  "t": "Imaging in Upper Tract Urothelial Carcinoma: A Review",
+  "s": "Tsikitas et al. Cancers (Basel) 2023;15:",
+  "doi": "10.3390/cancers15205040",
+  "pmc": "PMC10605044",
+  "lv": "全文"
+ },
+ "33401464": {
+  "t": "CT and MRI in Urinary Tract Infections: A Spectrum of Different Imaging Findings",
+  "s": "El-Ghar et al. Medicina (Kaunas) 2021;57:",
+  "doi": "10.3390/medicina57010032",
+  "pmc": "PMC7824127",
+  "lv": "全文"
+ },
+ "27733888": {
+  "t": "Diagnostic Imaging of Autosomal Dominant Polycystic Kidney Disease",
+  "s": "Gradzik et al. Pol J Radiol 2016;81:441-453",
+  "doi": "10.12659/PJR.894482",
+  "pmc": "PMC5031169",
+  "lv": "全文"
+ },
+ "34233470": {
+  "t": "Renal transplant evaluation: multimodality imaging of post-transplant complications",
+  "s": "Ghonge et al. Br J Radiol 2021;94:20201253",
+  "doi": "10.1259/bjr.20201253",
+  "pmc": "PMC8764918",
+  "lv": "全文"
+ },
+ "38206185": {
+  "t": "Imaging of Pheochromocytomas and Paragangliomas",
+  "s": "Timmers et al. Endocr Rev 2024;45:414-434",
+  "doi": "10.1210/endrev/bnae001",
+  "pmc": "PMC11074798",
+  "lv": "全文"
+ },
+ "36010875": {
+  "t": "Testicular Germ Cell Tumours-The Role of Conventional Ultrasound",
+  "s": "Belfield et al. Cancers (Basel) 2022;14:",
+  "doi": "10.3390/cancers14163882",
+  "pmc": "PMC9405778",
+  "lv": "全文"
+ },
+ "36194109": {
+  "t": "MRI Evaluation of Uterine Masses for Risk of Leiomyosarcoma: A Consensus Statement",
+  "s": "Hindman et al. Radiology 2023;306:e211658",
+  "doi": "10.1148/radiol.211658",
+  "pmc": "PMC9885356",
+  "lv": "全文"
+ },
+ "39798005": {
+  "t": "Ovarian cancer staging and follow-up: updated guidelines from the European Society of Urogenital Radiology female pelvic imaging working group",
+  "s": "Rizzo et al. Eur Radiol 2025;35:4029-4039",
+  "doi": "10.1007/s00330-024-11300-7",
+  "pmc": "PMC12165971",
+  "lv": "全文"
+ },
+ "39962011": {
+  "t": "Mullerian anomalies: revisiting imaging and classification",
+  "s": "Dixit et al. Insights Imaging 2025;16:40",
+  "doi": "10.1186/s13244-024-01879-2",
+  "pmc": "PMC11832971",
+  "lv": "全文"
+ },
+ "25126425": {
+  "t": "Gestational trophoblastic disease: a multimodality imaging approach with impact on diagnosis and management",
+  "s": "Dhanda et al. Radiol Res Pract 2014;2014:842751",
+  "doi": "10.1155/2014/842751",
+  "pmc": "PMC4122023",
+  "lv": "全文"
+ },
+ "39660323": {
+  "t": "MR Imaging for Ectopic Pregnancy",
+  "s": "Hong et al. J Korean Soc Radiol 2024;85:1126-1140",
+  "doi": "10.3348/jksr.2024.0037",
+  "pmc": "PMC11625838",
+  "lv": "全文"
+ },
+ "27488850": {
+  "t": "Magnetic resonance imaging of pelvic floor dysfunction - joint recommendations of the ESUR and ESGAR Pelvic Floor Working Group",
+  "s": "El Sayed et al. Eur Radiol 2017;27:2067-2085",
+  "doi": "10.1007/s00330-016-4471-7",
+  "pmc": "PMC5374191",
+  "lv": "全文"
+ },
  "35344076": {
   "t": "Society of Skeletal Radiology- white paper. Guidelines for the diagnostic management of incidental solitary bone lesions on CT and MRI in adults: bone reporting and data system (Bone-RADS)",
   "s": "Chang et al. Skeletal Radiol 2022;51:1743-1764",
@@ -1390,6 +2027,83 @@
   "s": "Aly et al. Brain Spine 2024;4:102787",
   "doi": "10.1016/j.bas.2024.102787",
   "pmc": "PMC10999828",
+  "lv": "全文"
+ },
+ "28105245": {
+  "t": "Rheumatoid Arthritis Revisited - Advanced Imaging Review",
+  "s": "Vyas et al. Pol J Radiol 2016;81:629-635",
+  "doi": "10.12659/PJR.899317",
+  "pmc": "PMC5223782",
+  "lv": "全文"
+ },
+ "37969633": {
+  "t": "Imaging of knee osteoarthritis: a review of multimodal diagnostic approach",
+  "s": "Piccolo et al. Quant Imaging Med Surg 2023;13:7582-7595",
+  "doi": "10.21037/qims-22-1392",
+  "pmc": "PMC10644136",
+  "lv": "全文"
+ },
+ "26715128": {
+  "t": "MRI for the preoperative evaluation of femoroacetabular impingement",
+  "s": "Li et al. Insights Imaging 2016;7:187-98",
+  "doi": "10.1007/s13244-015-0459-0",
+  "pmc": "PMC4805622",
+  "lv": "全文"
+ },
+ "30771029": {
+  "t": "Imaging of hip and thigh muscle injury: a pictorial review",
+  "s": "Thierfelder et al. Insights Imaging 2019;10:20",
+  "doi": "10.1186/s13244-019-0702-1",
+  "pmc": "PMC6377690",
+  "lv": "全文"
+ },
+ "30945023": {
+  "t": "The elbow: review of anatomy and common collateral ligament complex pathology using MRI",
+  "s": "Acosta Batlle et al. Insights Imaging 2019;10:43",
+  "doi": "10.1186/s13244-019-0725-7",
+  "pmc": "PMC6447645",
+  "lv": "全文"
+ },
+ "24288403": {
+  "t": "MRI in necrotizing fasciitis of the extremities",
+  "s": "Ali et al. Br J Radiol 2014;87:20130560",
+  "doi": "10.1259/bjr.20130560",
+  "pmc": "PMC3898976",
+  "lv": "摘要"
+ },
+ "39030374": {
+  "t": "Soft tissue tumor imaging in adults: whole-body staging in sarcoma, non-malignant entities requiring special algorithms, pitfalls and special imaging aspects. Guidelines 2024 from the European Society of Musculoskeletal Radiology (ESSR)",
+  "s": "Noebauer-Huhmann et al. Eur Radiol 2025;35:351-359",
+  "doi": "10.1007/s00330-024-10897-z",
+  "pmc": "PMC11631817",
+  "lv": "全文"
+ },
+ "25035830": {
+  "t": "Imaging of multiple myeloma: Current concepts",
+  "s": "Derlin et al. World J Orthop 2014;5:272-82",
+  "doi": "10.5312/wjo.v5.i3.272",
+  "pmc": "PMC4095020",
+  "lv": "摘要"
+ },
+ "28685007": {
+  "t": "Utility of Plain Radiographs in Metabolic Bone Disease - A Case-Based Pictorial Review from a Tertiary Centre",
+  "s": "Panwar et al. Pol J Radiol 2017;82:333-344",
+  "doi": "10.12659/PJR.901601",
+  "pmc": "PMC5495117",
+  "lv": "全文"
+ },
+ "35204475": {
+  "t": "Imaging Review of Pelvic Ring Fractures and Its Complications in High-Energy Trauma",
+  "s": "Leone et al. Diagnostics (Basel) 2022;12:",
+  "doi": "10.3390/diagnostics12020384",
+  "pmc": "PMC8870907",
+  "lv": "全文"
+ },
+ "30225676": {
+  "t": "Imaging and Endovascular Treatment of Bleeding Pelvic Fractures: Review Article",
+  "s": "Wijffels et al. Cardiovasc Intervent Radiol 2019;42:10-18",
+  "doi": "10.1007/s00270-018-2071-4",
+  "pmc": "PMC6267662",
   "lv": "全文"
  },
  "39429372": {
@@ -1546,6 +2260,83 @@
   "pmc": "PMC9082130",
   "lv": "全文"
  },
+ "34012859": {
+  "t": "Cranial ultrasound for beginners",
+  "s": "Caro-Domínguez et al. Transl Pediatr 2021;10:1117-1137",
+  "doi": "10.21037/tp-20-399",
+  "pmc": "PMC8107866",
+  "lv": "全文"
+ },
+ "32218535": {
+  "t": "Cranial ultrasound findings in preterm germinal matrix haemorrhage, sequelae and outcome",
+  "s": "Parodi et al. Pediatr Res 2020;87:13-24",
+  "doi": "10.1038/s41390-020-0780-2",
+  "pmc": "PMC7098890",
+  "lv": "全文"
+ },
+ "29356945": {
+  "t": "Mechanical birth-related trauma to the neonate: An imaging perspective",
+  "s": "Chaturvedi et al. Insights Imaging 2018;9:103-118",
+  "doi": "10.1007/s13244-017-0586-x",
+  "pmc": "PMC5825313",
+  "lv": "全文"
+ },
+ "33906305": {
+  "t": "Diffusion MRI in Evaluation of Pediatric Posterior Fossa Tumors",
+  "s": "Phuttharak et al. Asian Pac J Cancer Prev 2021;22:1129-1136",
+  "doi": "10.31557/APJCP.2021.22.4.1129",
+  "pmc": "PMC8325145",
+  "lv": "全文"
+ },
+ "37123579": {
+  "t": "ICRI White Paper: An Update on Role of Conventional Radiography in Imaging of Pediatric Gastrointestinal Tract",
+  "s": "Jain et al. Indian J Radiol Imaging 2023;33:218-229",
+  "doi": "10.1055/s-0042-1759481",
+  "pmc": "PMC10132872",
+  "lv": "全文"
+ },
+ "25008430": {
+  "t": "Computed tomography in the evaluation of vascular rings and slings",
+  "s": "Etesami et al. Insights Imaging 2014;5:507-21",
+  "doi": "10.1007/s13244-014-0343-3",
+  "pmc": "PMC4141344",
+  "lv": "全文"
+ },
+ "28529656": {
+  "t": "Imaging modalities in patients with slipped capital femoral epiphysis",
+  "s": "Hesper et al. J Child Orthop 2017;11:99-106",
+  "doi": "10.1302/1863-2548-11-160276",
+  "pmc": "PMC5421351",
+  "lv": "全文"
+ },
+ "25984260": {
+  "t": "Imaging of physeal injury: overuse",
+  "s": "Jawetz et al. Sports Health 2015;7:142-53",
+  "doi": "10.1177/1941738114559380",
+  "pmc": "PMC4332644",
+  "lv": "全文"
+ },
+ "36114435": {
+  "t": "Chronic nonbacterial osteomyelitis: the role of whole-body MRI",
+  "s": "Nico et al. Insights Imaging 2022;13:149",
+  "doi": "10.1186/s13244-022-01288-3",
+  "pmc": "PMC9481810",
+  "lv": "全文"
+ },
+ "27679727": {
+  "t": "Imaging of juvenile idiopathic arthritis. Part II: Ultrasonography and MRI",
+  "s": "Sudoł-Szopińska et al. J Ultrason 2016;16:237-51",
+  "doi": "10.15557/JoU.2016.0024",
+  "pmc": "PMC5034018",
+  "lv": "全文"
+ },
+ "33914619": {
+  "t": "Pictorial review: imaging of the spinal manifestations of achondroplasia",
+  "s": "Khalid et al. Br J Radiol 2021;94:20210223",
+  "doi": "10.1259/bjr.20210223",
+  "pmc": "PMC8248197",
+  "lv": "摘要"
+ },
  "40736408": {
   "t": "Breast Cancer Screening in Asian Countries: Epidemiology, Screening Practices, Outcomes, Challenges, and Future Directions",
   "s": "Chotai et al. Korean J Radiol 2025;26:743-758",
@@ -1623,6 +2414,41 @@
   "pmc": "PMC8906341",
   "lv": "摘要"
  },
+ "31538141": {
+  "t": "Ductal Carcinoma in Situ: Current Concepts in Biology, Imaging, and Treatment",
+  "s": "Shehata et al. J Breast Imaging 2019;1:166-176",
+  "doi": "10.1093/jbi/wbz039",
+  "pmc": "PMC6735611",
+  "lv": "摘要"
+ },
+ "36900751": {
+  "t": "Invasive Lobular Carcinoma: A Review of Imaging Modalities with Special Focus on Pathology Concordance",
+  "s": "Pereslucha et al. Healthcare (Basel) 2023;11:",
+  "doi": "10.3390/healthcare11050746",
+  "pmc": "PMC10000992",
+  "lv": "全文"
+ },
+ "35669440": {
+  "t": "Advances in Imaging in Evaluating the Efficacy of Neoadjuvant Chemotherapy for Breast Cancer",
+  "s": "Kong et al. Front Oncol 2022;12:816297",
+  "doi": "10.3389/fonc.2022.816297",
+  "pmc": "PMC9163342",
+  "lv": "全文"
+ },
+ "29658786": {
+  "t": "Imaging findings of mammary and systemic silicone deposition secondary to breast implants",
+  "s": "Samreen et al. Br J Radiol 2018;91:20180098",
+  "doi": "10.1259/bjr.20180098",
+  "pmc": "PMC6223170",
+  "lv": "摘要"
+ },
+ "35996624": {
+  "t": "Fundamentals of Breast Implant Illness and Device Imaging",
+  "s": "de Faria Castro Fleury et al. Int J Inflam 2022;2022:4155530",
+  "doi": "10.1155/2022/4155530",
+  "pmc": "PMC9392643",
+  "lv": "全文"
+ },
  "41258456": {
   "t": "ESR Essentials: thyroid imaging-practice recommendations by the European Society of Head and Neck Radiology",
   "s": "Vassallo et al. Eur Radiol 2026;36:3788-3796",
@@ -1686,6 +2512,13 @@
   "pmc": "PMC11366677",
   "lv": "摘要"
  },
+ "35993596": {
+  "t": "New International Guidelines and Consensus on the Use of Lung Ultrasound",
+  "s": "Demi et al. J Ultrasound Med 2023;42:309-344",
+  "doi": "10.1002/jum.16088",
+  "pmc": "PMC10086956",
+  "lv": "全文"
+ },
  "28757285": {
   "t": "Proposal of a New Adverse Event Classification by the Society of Interventional Radiology Standards of Practice Committee",
   "s": "Khalilzadeh et al. J Vasc Interv Radiol 2017;28:1432-1437.e3",
@@ -1741,5 +2574,89 @@
   "doi": "10.1053/j.tvir.2009.08.006",
   "pmc": "",
   "lv": "摘要"
+ },
+ "27247472": {
+  "t": "Inferior Vena Cava Filters: Guidelines, Best Practice, and Expanding Indications",
+  "s": "DeYoung et al. Semin Intervent Radiol 2016;33:65-70",
+  "doi": "10.1055/s-0036-1581088",
+  "pmc": "PMC4862857",
+  "lv": "全文"
+ },
+ "29628616": {
+  "t": "Updates on Uterine Artery Embolization",
+  "s": "Kohi et al. Semin Intervent Radiol 2018;35:48-55",
+  "doi": "10.1055/s-0038-1636521",
+  "pmc": "PMC5886769",
+  "lv": "全文"
+ },
+ "36561796": {
+  "t": "Varicocele Embolization: Interventional Radiologist's Perspective",
+  "s": "Torkian et al. Semin Intervent Radiol 2022;39:581-586",
+  "doi": "10.1055/s-0042-1759734",
+  "pmc": "PMC9767774",
+  "lv": "全文"
+ },
+ "30087520": {
+  "t": "Endovascular Treatment for Variceal Hemorrhage: TIPS, BRTO, and Combined Approaches",
+  "s": "Lipnik et al. Semin Intervent Radiol 2018;35:169-184",
+  "doi": "10.1055/s-0038-1660795",
+  "pmc": "PMC6078705",
+  "lv": "全文"
+ },
+ "36098343": {
+  "t": "Evolution of Radiological Treatment Response Assessments for Cancer Immunotherapy: From iRECIST to Radiomics and Artificial Intelligence",
+  "s": "Kim et al. Korean J Radiol 2022;23:1089-1101",
+  "doi": "10.3348/kjr.2022.0225",
+  "pmc": "PMC9614294",
+  "lv": "全文"
+ },
+ "25452219": {
+  "t": "FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0",
+  "s": "Boellaard et al. Eur J Nucl Med Mol Imaging 2015;42:328-54",
+  "doi": "10.1007/s00259-014-2961-x",
+  "pmc": "PMC4315529",
+  "lv": "全文"
+ },
+ "36604326": {
+  "t": "PSMA PET/CT: joint EANM procedure guideline/SNMMI procedure standard for prostate cancer imaging 2.0",
+  "s": "Fendler et al. Eur J Nucl Med Mol Imaging 2023;50:1466-1486",
+  "doi": "10.1007/s00259-022-06089-w",
+  "pmc": "PMC10027805",
+  "lv": "全文"
+ },
+ "27262701": {
+  "t": "The EANM practice guidelines for bone scintigraphy",
+  "s": "Van den Wyngaert et al. Eur J Nucl Med Mol Imaging 2016;43:1723-38",
+  "doi": "10.1007/s00259-016-3415-4",
+  "pmc": "PMC4932135",
+  "lv": "全文"
+ },
+ "39410633": {
+  "t": "Superscan Pattern on Bone Scintigraphy: A Comprehensive Review",
+  "s": "Askari et al. Diagnostics (Basel) 2024;14:",
+  "doi": "10.3390/diagnostics14192229",
+  "pmc": "PMC11475626",
+  "lv": "全文"
+ },
+ "31410539": {
+  "t": "EANM guideline for ventilation/perfusion single-photon emission computed tomography (SPECT) for diagnosis of pulmonary embolism and beyond",
+  "s": "Bajc et al. Eur J Nucl Med Mol Imaging 2019;46:2429-2451",
+  "doi": "10.1007/s00259-019-04450-0",
+  "pmc": "PMC6813289",
+  "lv": "全文"
+ },
+ "29852947": {
+  "t": "SNMMI Procedure Standard/EANM Practice Guideline for Diuretic Renal Scintigraphy in Adults With Suspected Upper Urinary Tract Obstruction 1.0",
+  "s": "Taylor et al. Semin Nucl Med 2018;48:377-390",
+  "doi": "10.1053/j.semnuclmed.2018.02.010",
+  "pmc": "PMC6020824",
+  "lv": "全文"
+ },
+ "33839893": {
+  "t": "The EANM practice guidelines for parathyroid imaging",
+  "s": "Petranović Ovčariček et al. Eur J Nucl Med Mol Imaging 2021;48:2801-2822",
+  "doi": "10.1007/s00259-021-05334-y",
+  "pmc": "PMC8263421",
+  "lv": "全文"
  }
 }

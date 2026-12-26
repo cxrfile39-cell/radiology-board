@@ -119,6 +119,12 @@ chap("rp", "放射物理與輻射防護 Physics, radiobiology & protection", "",
   ("Fluoroscopy time correlates poorly with dose and should not be the only dose metric.", "35136507"),
   ("Interventional staff: two dosimeters are recommended, one under the apron and one at the collar outside it.", "35136507"),
  ]),
+ ("Diagnostic accuracy, AI and reporting", [
+  ("Spectrum bias: test performance varies between patient subgroups. Partial verification bias (reference test only in index-positive cases): sensitivity overestimated, specificity underestimated.", "34532141"),
+  ("PPV and NPV depend on prevalence: cohort or cross-sectional designs can estimate them, case-control designs cannot.", "34532141"),
+  ("Deep learning project: define the question, curate and label data, split into training, validation and test sets, then report performance on a separate test set.", "32040647"),
+  ("The ESR endorses moving from prose to structured reporting, with international templates adapted locally.", "29460129"),
+ ]),
 ])
 
 chap("cm", "對比劑 Contrast media", "", [
@@ -254,13 +260,87 @@ chap("nr", "神經影像 Neuroradiology", "", [
   ("MSA-C: “hot cross bun” sign in up to 80%, but also seen in spinocerebellar ataxia.", "36645560"),
   ("Dementia with Lewy bodies: loss of the swallow tail sign (nigrosome-1) on SWI.", "36645560"),
  ]),
- ("Head & neck and spine", [
+ ("Degenerative spine", [
+  ("Lumbar disc disease: use the consensus nomenclature, version 2.0.", "24768732"),
+ ]),
+ ("Infection and encephalitis", [
+  ("DWI of a ring-enhancing mass: pyogenic abscess cavities were all bright, cystic or necrotic tumors all dark, in one series.", "12223380"),
+  ("Herpes simplex encephalitis in adults: temporal and frontal lobes, usually HSV-1. Japanese encephalitis: bilateral thalamic T2/FLAIR hyperintensity, sometimes hemorrhagic.", "30271050"),
+  ("Autoimmune encephalitis: findings vary, but limbic involvement should raise the possibility.", "28183838"),
+ ]),
+ ("MS, NMOSD and MOGAD", [
+  T(["Disease", "MRI clues"], [["MS", "Dawson’s fingers; subcortical white matter and U-fiber lesions; unilateral optic nerve; peripheral or posterior cord"], ["AQP4-IgG NMOSD", "Optic chiasm and tract, area postrema, hypothalamus; longitudinally extensive cord lesion (≥3 segments); bright spotty cord lesions"], ["MOGAD", "Bilateral optic neuritis with perineural enhancement; conus involvement, H-sign; “fluffy” poorly defined lesions that may resolve"]], "40773034 35785363 34080180"),
+ ]),
+ ("Treated glioma", [
+  ("Glioblastoma: irregular ring enhancement around central necrosis. Abscess, demyelination and lymphoma in immunocompromised patients can look similar.", "29696946"),
+  ("Pseudoprogression: new or enlarging enhancement near a recently treated tumor. Almost 60% of cases occur within 3 months of completing treatment.", "30411280 30627060 | 30627060"),
+  ("Focally raised rCBV on perfusion MRI favors tumor recurrence.", "30411280"),
+ ]),
+ ("CSF disorders and vasculopathy", [
+  ("Idiopathic normal pressure hydrocephalus: Evans index ≥0.3; callosal angle roughly <90°, versus brain atrophy.", "37238936"),
+  ("DESH: wide Sylvian fissures with tight sulci at the high convexity.", "37238936"),
+  ("Idiopathic intracranial hypertension: empty sella, flattened posterior globe, distended optic nerve sheath, transverse sinus stenosis.", "39801664"),
+  ("PRES: typically symmetric parietal and occipital vasogenic edema. Atypical forms involve the brainstem, deep gray matter or cord; cytotoxic edema and hemorrhage are complications.", "31551919 | 31551919"),
+  ("RCVS: beaded medium-to-large arteries, often with small convexity subarachnoid hemorrhage. Angiography can be normal in the first 4–5 days; diagnosis is often confirmed when it resolves within 1–3 months.", "25614476"),
+ ]),
+ ("Cervical spine trauma", [
+  ("Basion–dens interval >10 mm in adults or >12 mm in children suggests atlanto-occipital injury.", "27815845"),
+  ("Jefferson fracture: C1 burst from axial loading. Hangman’s fracture may be stable if displaced <3 mm, angled <15° and the C2–3 disc space is normal.", "24338595"),
+  ("Flexion teardrop fracture disrupts all supporting ligaments and is highly unstable. Bilateral facet dislocation is the most severe flexion–distraction injury.", "24554380"),
+  ("An os odontoideum has a corticated convex margin and a rounded, hypertrophied anterior C1 arch. A type II dens fracture has a flat, sharp, uncorticated margin.", "27815845"),
+ ]),
+ ("Spinal infection and cord lesions", [
+  T(["Feature", "Tuberculous", "Pyogenic"], [["Extent", "≥3 vertebral bodies, subligamentous spread", "Usually ≤2 bodies"], ["Posterior elements", "Can be involved", "Usually spared"], ["Paraspinal signal", "Well defined", "Ill defined"], ["Abscess wall", "Thin, smooth", "Thick, irregular"], ["Vertebral enhancement", "Focal, heterogeneous", "Diffuse, homogeneous"]], "38792723"),
+  ("Ependymoma: commonest intramedullary tumor in adults; central and well defined. Astrocytoma: commonest in children; eccentric and ill defined.", "39777329"),
+  ("Cord hemangioblastoma: intensely enhancing nodule with feeding-vessel flow voids.", "29949034"),
+ ]),
+])
+
+chap("hn", "頭頸影像 Head & neck", "", [
+ ("Pharynx and larynx", [
+  ("Nasopharyngeal carcinoma most often arises in the fossa of Rosenmüller and tends to extend up to the skull base.", "21161030"),
+  ("Metastatic node by MRI short axis: lateral retropharyngeal ≥5 mm, jugulodigastric ≥11 mm, other neck nodes ≥10 mm. Necrosis or extracapsular spread counts whatever the size.", "21161030"),
+  ("Laryngeal cancer reaching the pre-epiglottic or paraglottic space is at least T3; these spaces cannot be seen at laryngoscopy.", "28627987"),
+  ("Laryngeal cartilage invasion: MRI is more sensitive than CT, but peritumoral inflammation can mimic it. Inflamed cartilage is brighter on T2 and enhances more than the tumor.", "28627987"),
+  ("Supraglottic tumors drain mainly to upper jugular nodes; glottic tumors have sparse lymphatic drainage.", "28627987"),
+ ]),
+ ("Salivary glands and carotid space", [
+  ("Most parotid tumors are benign (about 80%). The smaller the gland, the higher the malignancy rate: 40–50% in the submandibular gland.", "17485257"),
+  ("Pleomorphic adenoma is the commonest parotid tumor, followed by Warthin tumor. Warthin tumor can have a lower ADC than malignant tumors.", "29770262 | 17485257"),
+  ("Carotid body paraganglioma splays the internal and external carotid arteries (lyre sign); glomus vagale displaces them together. Flow voids and a “salt and pepper” appearance are typical.", "30830483"),
+  ("Perineural tumor spread mostly follows the trigeminal and facial nerves. Look for obliterated fat pads and denervated muscles; up to 40% of patients are asymptomatic.", "30446949"),
+ ]),
+ ("Sinuses and orbit", [
+  T(["Fungal sinusitis", "Imaging"], [["Acute invasive", "Unilateral opacification; periantral fat infiltration may precede bone erosion; non-enhancing mucosa, “black turbinate”"], ["Allergic", "Hyperattenuating mucin filling several sinuses; expansion and bone remodeling"], ["Fungus ball", "One sinus, usually maxillary; dense central focus; dark on T1 and T2"]], "23961027"),
+  ("Chandler classification: preseptal cellulitis, orbital cellulitis, subperiosteal abscess, orbital abscess, cavernous sinus thrombosis.", "26253983"),
+  ("Intracranial complications of bacterial sinusitis: epidural or subdural empyema, cerebritis, abscess, meningitis.", "26253983"),
+  ("Cavernous hemangioma is the commonest benign orbital lesion in adults. Orbital lymphoma has lower ADC than benign masses.", "26518678"),
+ ]),
+ ("Cerebellopontine angle", [
+  ("Vestibular schwannoma: 70–80% of extra-axial cerebellopontine angle masses; avid enhancement; moderate or large tumors tend to widen the internal auditory canal.", "28546250"),
+  ("Meningioma instead has a dural base, may calcify and may show a dural tail.", "28546250"),
+  ("Enlargement soon after radiosurgery is usually edema and rarely means treatment failure.", "28546250"),
+ ]),
+ ("Congenital neck and inner ear", [
+  ("Thyroglossal duct cyst: the commonest congenital neck mass; carcinoma within it occurs in <1%.", "30725193"),
+  ("Second branchial cleft cyst: about 95% of branchial anomalies; most often deep to the sternocleidomastoid and lateral to the carotid space.", "30627236"),
+  ("Enlarged vestibular aqueduct (Valvassori): >1.5 mm at the midpoint between labyrinth and operculum. Always report the cochlear nerve.", "34196909"),
+ ]),
+ ("Jaw", [
+  ("Dentigerous cyst: unilocular, sclerotic border, around the crown of an unerupted tooth.", "24323536"),
+  ("Odontogenic keratocyst: grows along the length of the mandible with little expansion; about 30% are associated with an unerupted tooth.", "30066143"),
+ ]),
+ ("Temporal bone and surveillance", [
   ("Cholesteatoma: high signal on non-echo-planar DWI with low ADC; lesions as small as 2 mm detectable without contrast.", "27558789"),
   ("DWI false positives: cerumen, proteinaceous fluid, nonspecific inflammation.", "27558789"),
   ("Pars flaccida cholesteatoma: lateral to the ossicles, malleus displaced medially, scutum eroded.", "31578644"),
   ("Report lateral semicircular canal fistula and the clinically hidden anterior epitympanic recess and sinus tympani.", "31578644"),
   ("NI-RADS: templates for surveillance after head and neck cancer treatment, with categories linked to management. MRI v2025 complements the 2018 CT and PET/CT version.", "29983244 | 40754125"),
-  ("Lumbar disc disease: use the consensus nomenclature, version 2.0.", "24768732"),
+ ]),
+ ("Facial fractures", [
+  T(["Le Fort", "Distinguishing break (all involve the pterygoid plates)"], [["I", "Anterolateral margin of the nasal fossa"], ["II", "Inferior orbital rim"], ["III", "Zygomatic arch"]], "32193796"),
+  ("Orbital fracture: report the position and shape of the inferior rectus, since entrapment causes diplopia.", "32193796"),
+  ("Naso-orbito-ethmoid fracture: classified by injury at the medial canthal tendon attachment; the nasofrontal duct may be disrupted.", "32193796"),
  ]),
 ])
 
@@ -328,6 +408,42 @@ chap("ch", "胸腔影像 Chest", "", [
   ("Thymic hyperplasia contains fat and loses signal on out-of-phase images, unlike thymic tumors.", "32783412"),
   ("Bronchogenic cyst: most often near the carina. Mature teratoma: fat, calcification, fluid and soft tissue.", "32783412"),
  ]),
+ ("Lines, tubes and lung signs", [
+  T(["Device", "Desired tip position"], [["Endotracheal tube", "3–5 cm above the carina"], ["Enteric tube", "Side port below the gastroesophageal junction"], ["Pulmonary artery catheter", "Right or left main pulmonary artery, proximal to the interlobar artery"]], "33194308"),
+ ]),
+ ("Pulmonary vascular disease", [
+  ("RV/LV diameter ratio >1 is the only CTPA finding validated for prognosis in pulmonary embolism: about 2.5-fold all-cause and 5-fold PE-related mortality risk.", "39728220"),
+  ("Main pulmonary artery >29 mm suggests pulmonary hypertension; >32 mm is more specific. A normal size does not exclude mild disease.", "26029645"),
+  ("Chronic thromboembolic disease: webs and bands, laminated defects at obtuse angles, bronchial collaterals, mosaic attenuation.", "26029645"),
+  ("Smooth septal thickening with pleural effusions favors pulmonary veno-occlusive disease.", "26029645"),
+ ]),
+ ("Airways and emphysema", [
+  ("Emphysema types: centrilobular, panlobular and paraseptal (next to the pleura). Usual CT density cut-off: −950 HU.", "33313212"),
+  ("Bronchiectasis: bronchoarterial ratio >1; lack of tapering >2 cm beyond a bifurcation is the most sensitive sign.", "31508157"),
+  ("Upper-lobe bronchiectasis: cystic fibrosis, sarcoidosis, post-tuberculous or radiation fibrosis. Central bronchiectasis with high-attenuation mucus suggests ABPA.", "31508157"),
+ ]),
+ ("Lung cancer staging (TNM 9th edition)", [
+  T(["T by size (unchanged from 8th)", "Diameter"], [["T1a / T1b / T1c", "≤1 / >1–2 / >2–3 cm"], ["T2a / T2b", ">3–4 / >4–5 cm"], ["T3", ">5–7 cm"], ["T4", ">7 cm"]], "38070600", "Part-solid lesion: use only the solid or invasive part"),
+  ("New in the 9th edition: N2 is split into N2a (single station) and N2b (multiple stations), because prognosis differs.", "37866624"),
+ ]),
+ ("Pleura", [
+  ("Empyema on CT: pleural enhancement was the most sensitive sign (84%), then thickening (68%), loculation (52%) and fat stranding (39%).", "35049844"),
+  ("Malignant pleural thickening: nodular, circumferential, mediastinal or >1 cm parietal. Mesothelioma encases the lung like a rind with ipsilateral volume loss.", "28845826"),
+ ]),
+ ("Chest trauma", [
+  ("Early killers: tension pneumothorax, tracheobronchial injury, flail chest, aortic injury, mediastinal hematoma, severe parenchymal injury.", "37500576"),
+  ("Tracheobronchial injury: air leak that does not respond to chest tubes; the lung falls to the periphery (fallen lung).", "37500576"),
+  ("Flail chest: at least three contiguous ribs, each broken in two or more places. Pulmonary contusion may be invisible on radiographs for the first 6 h.", "37500576"),
+  ("Aortic injury, direct signs: intimal flap, pseudoaneurysm, contour irregularity, extravasation. A ductus diverticulum is a mimic.", "29644869"),
+  ("Diaphragm rupture: collar sign and dependent viscera sign; found on the left more often than the right.", "27843541"),
+ ]),
+ ("Infection and congenital lung disease", [
+  ("Chronic pulmonary aspergillosis occurs in structurally abnormal lungs; forms range from simple aspergilloma to chronic cavitary, subacute invasive and fibrotic disease.", "36375457"),
+  ("Sequestration is identified by its systemic arterial supply. The extralobar type has its own pleura and drains to systemic veins.", "34716817"),
+ ]),
+ ("Pulmonary alveolar proteinosis", [
+  ("CT: ground-glass opacity in all patients of one series, with interlobular or intralobular septal thickening in 88%.", "30505485"),
+ ]),
 ])
 
 chap("cv", "心臟血管影像 Cardiovascular", "", [
@@ -374,5 +490,19 @@ chap("cv", "心臟血管影像 Cardiovascular", "", [
   ("Single-ventricle palliation: Glenn is stage 2, Fontan stage 3. Fontan complications: thrombus, stenosis, collaterals, protein-losing enteropathy, plastic bronchitis, hepatic congestion and cirrhosis.", "36952254"),
   ("Echocardiography first; MRI for function and flow; CT for vessels, coronaries and stents, or when MRI is not possible.", "36952254 22723533"),
   ("TAPVC: initial echocardiogram misassigned the subtype in 9%, more often with prematurity, weight <3 kg or mixed type; CT or MR adds value.", "40490224"),
+ ]),
+ ("Pericardium, masses and amyloid", [
+  ("Constrictive pericarditis: septal shift with respiration reflects ventricular interdependence. Pericardial late enhancement indicates inflammation.", "39111992"),
+  ("Typical sites of cardiac masses: myxoma — left side of the interatrial septum on a stalk; thrombus — left ventricular apex; fibroelastoma — valves.", "39801632"),
+  ("Cardiac mass features suspicious for malignancy: >5 cm, polylobate, broad base, irregular or infiltrating margins.", "39801632"),
+  ("Cardiac amyloidosis: wall >12 mm, apical-sparing strain, abnormal gadolinium kinetics (blood and myocardium null together), raised native T1 and ECV.", "34957240"),
+ ]),
+ ("Aneurysm and vasculitis", [
+  ("Ascending aortic aneurysm: repair is typically advised at 5.5 cm. Measure on double-oblique planes, the same way each time.", "32471540"),
+  ("Impending abdominal aortic rupture: hyperattenuating crescent, thrombus fissuration, new gap in wall calcification, rapid growth. Draped aorta sign: contained posterior rupture.", "24789068"),
+  ("Large vessel vasculitis on FDG PET, vessel versus liver uptake: grade 2 (equal) is possible, grade 3 (higher) is positive for active disease.", "29637252"),
+ ]),
+ ("CT before TAVI", [
+  ("Report aortic valve calcification, annulus size, distance from annulus to coronary ostia, porcelain aorta and the vascular access route.", "38505069"),
  ]),
 ])

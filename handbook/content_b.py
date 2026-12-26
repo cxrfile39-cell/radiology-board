@@ -64,6 +64,34 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
   ("EMVI independently predicts local recurrence, distant metastasis and worse survival; MRI sensitivity 62%, specificity 88%.", "32880782"),
   ("Circumferential resection margin: shortest distance from tumor to mesorectal fascia on high-resolution T2WI perpendicular to the tumor axis.", "32880782"),
  ]),
+ ("Acute abdomen", [
+  ("Appendicitis, US first with graded compression: diameter >6 mm, wall ≥3 mm, target sign, echogenic fat, appendicolith. A nonvisualized appendix needs clinical reassessment and CT or MRI if indicated.", "26883138"),
+  ("Diverticulitis: wall thickening, pericolic fat stranding and fluid. Colon cancer is a main differential; severity uses modified Hinchey or WSES.", "38132212"),
+  ("Epiploic appendagitis: 1–5 cm fat-density oval against the colon with a hyperattenuating ring and central dot (thrombosed vein); self-limiting.", "30796645"),
+  ("Internal hernia: clustered, sac-like dilated loops in an abnormal place with converging mesenteric vessels. After Roux-en-Y bypass, mesenteric swirl is among the most accurate signs.", "31085971"),
+  ("CTA for gastrointestinal bleeding: no oral contrast; look for luminal contrast that changes shape or moves on the later phase. Pooled sensitivity 85%, specificity 92%.", "28362508"),
+ ]),
+ ("Liver: infection and vascular", [
+  ("Pyogenic abscess: cluster sign and double target sign. Hypervirulent Klebsiella pneumoniae is the commonest cause of cryptogenic abscess.", "32715334"),
+  ("Hydatid cyst: double wall with hydatid sand (CE1), multiseptate rosette (CE2), floating membrane or water-lily sign (CE3a).", "32715334"),
+  ("Budd-Chiari, acute: center enhances first, then washes out while the periphery enhances (flip-flop). Chronic: large caudate lobe and comma-shaped intrahepatic collaterals.", "30004805"),
+ ]),
+ ("Bile duct, pancreas and tumors", [
+  T(["Bismuth type", "Extent of perihilar cholangiocarcinoma"], [["I", "Common hepatic duct only"], ["II", "Reaches the right–left confluence"], ["IIIa / IIIb", "Also right / left secondary confluence"], ["IV", "Both secondary confluences"]], "36238748"),
+  ("Autoimmune pancreatitis: usually diffuse “sausage-like” enlargement with sharp margins. The focal form mimics cancer.", "25493001"),
+  ("Pancreatic neuroendocrine neoplasm: generally hypervascular; calcification, necrosis or cystic change can occur. Insulinoma is the commonest functioning type.", "30302635"),
+  ("GIST: often exophytic; stomach is the commonest site; spreads to liver and peritoneum, rarely to nodes. Choi response: ≥10% smaller or ≥15% lower attenuation.", "25197176 | 34215324"),
+  ("Peritoneal carcinomatosis: check the pouch of Douglas, ileocecal region and omentum (omental cake). Report site by site for cytoreductive surgery.", "34767065"),
+ ]),
+ ("Perianal fistula", [
+  ("Parks classification: intersphincteric, transsphincteric, suprasphincteric, extrasphincteric. Active tracts and abscesses are bright on T2WI against dark muscle.", "22933919"),
+ ]),
+ ("Esophagus, small bowel and spleen", [
+  T(["Esophageal cancer T stage", "Invades"], [["T1a / T1b", "Mucosa / submucosa"], ["T2", "Muscularis propria"], ["T3", "Adventitia"], ["T4a", "Pleura, pericardium, azygos vein, diaphragm, peritoneum"], ["T4b", "Aorta, vertebral body, airway"]], "35671095"),
+  ("Small bowel obstruction on US: loop ≥2.5 cm (outer wall to outer wall) with abnormal peristalsis. Wall and fold changes and free fluid are used for staging.", "33808245"),
+  ("Hypodense splenic lesion: hemangioma is the commonest benign tumor, lymphoma the commonest malignant one. Heterogeneous enhancement in the arterial phase is normal.", "23208585"),
+  ("Splenic torsion: whorled pedicle. Subcapsular hematoma is linked to delayed rupture.", "26883137"),
+ ]),
 ])
 
 chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
@@ -110,6 +138,30 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
   T(["Cervical cancer FIGO 2018", "Definition"], [["IB1", "≥5 mm and <2 cm"], ["IB2", "2 to <4 cm"], ["IB3", "≥4 cm"], ["IIIC1", "Pelvic nodal metastasis"], ["IIIC2", "Para-aortic nodal metastasis"]], "30656645"),
   ("Cervical cancer stage may be assigned by imaging (r) or pathology (p); note which.", "30656645"),
   ("Placenta accreta spectrum: MRI best at 24–30 weeks; intraplacental dark T2 bands, placental or uterine bulge. Main risk factors: placenta previa and prior cesarean.", "33169550"),
+ ]),
+ ("Other renal and urothelial disease", [
+  ("Classic angiomyolipoma: macroscopic fat. Fat together with calcification should raise the possibility of renal cell carcinoma; tumors >4 cm may bleed.", "24504542"),
+  ("Fat-poor angiomyolipoma: hyperattenuating on unenhanced CT, dark on T2WI, homogeneous enhancement.", "24504542"),
+  ("Upper tract urothelial carcinoma: filling defect, focal urothelial thickening or infiltrative mass. CT urography: sensitivity 92%, specificity 95%; disease is often multifocal.", "37894407"),
+  ("Pyelonephritis: wedge-shaped hypoenhancement or striated nephrogram. Gas in the urinary tract of a diabetic patient suggests emphysematous infection, which is life threatening.", "33401464"),
+  ("Xanthogranulomatous pyelonephritis: chronic infection with obstruction, typically from a staghorn calculus. Pyonephrosis needs urgent drainage.", "33401464"),
+  ("ADPKD: enlarged cystic kidneys; look for liver cysts and remember the higher rate of intracranial aneurysm.", "27733888"),
+  ("Renal transplant: reversed diastolic arterial flow suggests renal vein thrombosis; lymphocele usually appears at 4–8 weeks. A resistive index >0.8 is nonspecific.", "34233470"),
+ ]),
+ ("Adrenal, testis", [
+  ("Adrenal lesion <10 HU on unenhanced CT practically rules out pheochromocytoma; high enhancement (>130 HU) points toward it. T2 “light-bulb” signal is not specific.", "38206185"),
+  ("Seminoma: homogeneous, hypoechoic, well defined. Non-seminoma: heterogeneous, irregular, cystic or calcified.", "36010875"),
+  ("Man over 60 with a testicular malignancy: think lymphoma first. A retroperitoneal nodal mass warrants US of both testes.", "36010875"),
+ ]),
+ ("Uterus, ovary and pregnancy", [
+  ("Uterine mass, leiomyosarcoma risk: intermediate to high T2 signal, high DWI signal with low ADC (threshold about 0.9 × 10⁻³ mm²/s), irregular margin. Enlarged nodes or peritoneal implants are predictive but infrequent.", "36194109"),
+  ("Ovarian cancer (ESUR): CT is the modality of choice for preoperative staging and follow-up; MRI characterizes the lesion if US is inconclusive.", "39798005"),
+  ("Müllerian anomaly: assess the external fundal contour (3D transvaginal US or MRI). Unicornuate uterus is the type most often linked to renal anomalies (40%).", "39962011"),
+  ("Molar pregnancy: “snowstorm” appearance from multiple echogenic foci; theca lutein cysts in up to 40%.", "25126425"),
+  ("Ectopic pregnancy: most often tubal, especially ampullary. Start with serum β-hCG and transvaginal US; MRI is reserved for unclear cases.", "39660323"),
+ ]),
+ ("Pelvic floor", [
+  ("MRI of prolapse (ESUR/ESGAR): measure from the pubococcygeal line, drawn from the inferior pubic symphysis to the last coccygeal joint. Grade by the “rule of three”; rectocele and anorectal junction descent have their own scales.", "27488850"),
  ]),
 ])
 
@@ -164,6 +216,22 @@ chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
   ("TLICS and AOSpine both treat posterior ligamentous complex integrity as critical.", "38590587"),
   ("CT shows the posterior ligamentous complex only indirectly and misses up to 30% of injuries; MRI is the reference standard.", "38590587"),
  ]),
+ ("Joints and soft tissue", [
+  ("Rheumatoid arthritis: symmetric polyarthritis; radiographic erosions appear late, so US or MRI is used to show early synovitis.", "28105245"),
+  ("Knee osteoarthritis radiograph: joint space narrowing, osteophytes, subchondral sclerosis; graded by Kellgren–Lawrence.", "37969633"),
+  ("Femoroacetabular impingement: cam, pincer or, most often, mixed. Alpha angle >55° is a risk factor, but these shapes occur in up to 25% of asymptomatic people.", "26715128"),
+  ("Muscle injury on MRI: grade 1 is edema without fiber disruption. In adults of intermediate age the myotendinous junction is the usual site; in grade 3 report the retraction.", "30771029"),
+  ("Elbow: the anterior band of the ulnar collateral ligament resists valgus; the lateral ulnar collateral ligament is the key lateral stabilizer.", "30945023"),
+  ("Necrotizing fasciitis: thick (>3 mm) fluid-bright deep fascia on fat-suppressed T2WI or STIR; enhancement is variable.", "24288403"),
+  ("Fatty tumor suspicious for atypical lipomatous tumor (ESSR 2024): >11 cm, deep, septa >2 mm, septal enhancement or nodules.", "39030374"),
+ ]),
+ ("Marrow, metabolic bone and pelvis", [
+  ("Multiple myeloma: MRI is the most sensitive for initial staging; FDG PET/CT can monitor treatment. Whole-body low-dose CT is replacing radiographs at some centers.", "25035830"),
+  ("Hyperparathyroidism: hand radiographs are sensitive for subperiosteal resorption. Renal osteodystrophy: rugger-jersey spine.", "28685007"),
+  ("Osteomalacia: pseudofractures of pelvis, scapula and ribs. Rickets: wide physis with irregular, splayed metaphysis.", "28685007"),
+  ("Pelvic ring fractures (Young–Burgess): lateral compression 50–70%, anteroposterior compression 20–30%, vertical shear about 14%.", "35204475"),
+  ("Arterial pelvic bleeding: aorta-dense extravasation that enlarges on later phases. A CT blush has 80–90% sensitivity; early embolization has high success.", "35204475 | 30225676"),
+ ]),
 ])
 
 chap("pe", "小兒影像 Pediatric", "", [
@@ -214,6 +282,27 @@ chap("pe", "小兒影像 Pediatric", "", [
   ("Suspected abusive head trauma in infants: skeletal survey for all, repeated at about 2 weeks for most.", "35483021"),
   ("Metaphyseal corner fractures are highly specific; subdural hemorrhage, retinal hemorrhage and bridging vein injury are the main head findings.", "35483021"),
  ]),
+ ("Neonatal brain and birth injury", [
+  T(["Neonatal IVH", "Extent"], [["Grade 1", "Confined to the germinal matrix (caudothalamic groove)"], ["Grade 2", "Opens into the ventricle"], ["Grade 3", "With ventricular dilation"], ["Venous infarct (PHI)", "Periventricular, fan-shaped, usually unilateral parenchymal venous infarct; formerly grade 4"]], "34012859"),
+  ("About 90% of germinal matrix–intraventricular hemorrhages are identifiable by 72 h of life. Follow the ventricular index and anterior horn width.", "32218535"),
+  ("Scalp swelling after birth: caput succedaneum, subgaleal hemorrhage or cephalohematoma. Subgaleal bleeding can cause major blood loss.", "29356945"),
+ ]),
+ ("Posterior fossa tumors", [
+  ("Medulloblastoma has a lower ADC ratio than ependymoma, pilocytic astrocytoma and diffuse intrinsic pontine glioma.", "33906305"),
+ ]),
+ ("Neonatal bowel obstruction and vascular rings", [
+  ("Contrast enema: microcolon means the colon has never been distended. Hirschsprung disease: transition zone from narrow aganglionic to dilated normal colon, at the rectosigmoid in 80–90%.", "37123579"),
+  ("Right arch with tracheal compression strongly suggests a vascular ring. In pulmonary sling, CT also looks for complete tracheal rings.", "25008430"),
+ ]),
+ ("Growing skeleton", [
+  ("Slipped capital femoral epiphysis: radiographs first; severity by the Southwick angle on the frog-lateral view. Assess the other hip, as bilateral disease is common.", "28529656"),
+  ("Physeal fractures use the 5-type Salter–Harris classification; type II has a metaphyseal (Thurston Holland) fragment. Chronic overuse shows physeal widening without a fracture line.", "25984260"),
+ ]),
+ ("Systemic bone and joint disease", [
+  ("Chronic nonbacterial osteomyelitis (CRMO): multifocal lesions at typical sites in children and adolescents; whole-body MRI also finds silent lesions and may avoid biopsy.", "36114435"),
+  ("Juvenile idiopathic arthritis: MRI is the method of choice for early temporomandibular joint inflammation.", "27679727"),
+  ("Achondroplasia: narrow foramen magnum and short clivus predispose to craniocervical stenosis.", "33914619"),
+ ]),
 ])
 
 chap("br", "乳房影像 Breast", "", [
@@ -248,6 +337,12 @@ chap("br", "乳房影像 Breast", "", [
   ("Radiologic–pathologic correlation is mandatory after MRI-guided biopsy.", "35119965"),
   ("DBT-guided biopsy may succeed more often than stereotactic biopsy, and faster.", "30681901"),
  ]),
+ ("Cancer types, treatment response and implants", [
+  ("DCIS: linear or segmental calcifications on mammography, nonmass enhancement on MRI.", "31538141"),
+  ("Invasive lobular carcinoma: spiculated mass or architectural distortion; mammographic sensitivity 34–92%. MRI and contrast-enhanced mammography are more sensitive and size it better.", "36900751"),
+  ("After neoadjuvant chemotherapy MRI is the most widely used accurate method for residual tumor. It is reliable for concentric shrinkage, less so for nested or dendritic shrinkage.", "35669440"),
+  ("Silicone implant rupture can be intra- or extracapsular; silicone may reach axillary, internal mammary and mediastinal nodes, and even liver and spleen. In nodes it gives a “snowstorm” on US.", "29658786 | 35996624"),
+ ]),
 ])
 
 chap("us", "超音波 Ultrasound", "", [
@@ -271,6 +366,10 @@ chap("us", "超音波 Ultrasound", "", [
   ("Testicular microlithiasis: diffuse or focal punctate echogenic foci without shadowing.", "26674847"),
   ("First-trimester lexicon: “early pregnancy loss” replaces “pregnancy failure”; “cardiac activity” is preferred to “heartbeat” or “viable”.", "39189906"),
   ("Cesarean scar implantation is classified as ectopic. No intrauterine or ectopic pregnancy on transvaginal US = pregnancy of unknown location.", "39189906"),
+ ]),
+ ("Lung ultrasound", [
+  ("B-lines: laser-like vertical artifacts from the pleural line to the bottom of the screen, moving with lung sliding. They occur in edema, interstitial disease, contusion and pneumonia.", "35993596"),
+  ("Pneumothorax: absent pleural sliding, supported by a lung point.", "35993596"),
  ]),
 ])
 
@@ -305,5 +404,36 @@ chap("ir", "介入放射 Interventional radiology", "", [
   T(["CT-guided lung biopsy", "Core", "FNA"], [["Any complication", "38.8%", "24.0%"], ["Major complication", "5.7%", "4.4%"], ["Pneumothorax", "25.3%", "18.8%"], ["Pneumothorax needing intervention", "5.6%", "4.3%"], ["Pulmonary hemorrhage", "18.0%", "6.4%"]], "27108299"),
   ("Bronchial artery embolization is the most effective way to stop massive hemoptysis, with >75% immediate control; recurrence is common in progressive lung disease; spinal cord ischemia is rare but serious.", "19853230"),
   ("Treat type I and III endoleaks promptly; no consensus for type II.", "34145780"),
+ ]),
+ ("Venous and women’s/men’s health interventions", [
+  ("IVC filter, classic indications: venous thromboembolism with a contraindication to, complication of, or failure of anticoagulation. Review retrievable filters regularly for removal; long-term filters increase DVT.", "27247472"),
+  ("Uterine artery embolization: contraindicated in viable pregnancy, active infection or suspected malignancy. Expect about 50–60% fibroid shrinkage; reintervention is more frequent than after surgery.", "29628616"),
+  ("Fibroid expulsion after embolization peaks at about 3 months; retained tissue risks infection.", "29628616"),
+  ("Varicocele: vein >2 mm with reflux on Valsalva. Right-sided cases need abdominal imaging for a mass or venous compression; embolization fails more often on the right (19.3% vs 2.3%).", "36561796"),
+  ("BRTO for gastric varices: encephalopathy 1% versus 30% after TIPS, but it can worsen esophageal varices.", "30087520"),
+ ]),
+])
+
+chap("nm", "核醫與腫瘤療效評估 Nuclear medicine & oncologic response", "", [
+ ("Response criteria", [
+  T(["RECIST 1.1", "Rule"], [["Measurable lesion", "≥10 mm on CT/MRI; node short axis ≥15 mm (<10 mm is normal)"], ["Target lesions", "Up to 5 in total, 2 per organ"], ["Partial response", "≥30% decrease in the sum of diameters"], ["Progression", "≥20% increase and ≥5 mm absolute, or a new lesion"]], "34215324"),
+  ("iRECIST: first progression is unconfirmed (iUPD) and needs repeat imaging at 4–8 weeks to become confirmed (iCPD). This allows for pseudoprogression under immunotherapy.", "36098343"),
+  ("mRECIST for HCC measures only viable, arterially enhancing tumor. PERCIST uses a >30% change in SULpeak (at least 0.8 units).", "34215324"),
+  ("Lugano classification for lymphoma uses FDG PET with the five-point Deauville scale.", "34215324"),
+ ]),
+ ("FDG and PSMA PET", [
+  ("FDG preparation: fast at least 4 h and measure glucose before injection. Keep the patient warm to limit brown fat uptake.", "25452219"),
+  ("PSMA, physiologic uptake: lacrimal and salivary glands, liver, spleen, bowel, kidneys. Celiac ganglia can mimic retroperitoneal nodes.", "36604326"),
+  ("PSMA false positives in bone: fracture, osteophyte, fibrous dysplasia, hemangioma. A negative scan does not exclude pelvic node micrometastases.", "36604326"),
+ ]),
+ ("Bone scintigraphy", [
+  ("Delayed images are acquired 2–4 h after injection. More or hotter lesions within 6 months of a prior scan may be flare rather than progression.", "27262701"),
+  ("Superscan: diffuse intense skeletal uptake with faint kidneys. Causes: diffuse osteoblastic metastases (prostate, breast) and metabolic bone disease such as renal osteodystrophy or hyperparathyroidism.", "39410633"),
+ ]),
+ ("Lung, kidney and endocrine", [
+  ("V/Q scan positive for pulmonary embolism: mismatch of at least one segment or two subsegments in a vascular pattern.", "31410539"),
+  ("Diuretic renography tests drainage under the high urine flow produced by furosemide. T½ is the time for renal activity to fall to 50% of its maximum.", "29852947"),
+  ("Parathyroid: sestamibi plus neck US detects 81–95%; sensitivity is better for adenoma than hyperplasia. Fluorocholine PET/CT is a second-line option; about 16% of glands are ectopic.", "33839893"),
+  ("Pheochromocytoma and paraganglioma: tracer choice depends on site and genotype; options include ⁶⁸Ga-DOTA-SSA, ¹⁸F-FDOPA, ¹²³I-MIBG and FDG.", "38206185"),
  ]),
 ])
