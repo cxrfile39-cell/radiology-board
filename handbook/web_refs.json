@@ -1,6 +1,5 @@
 {
 "W_law":{"t":"游離輻射防護安全標準（94 年 12 月 30 日修正）","s":"全國法規資料庫","u":"https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0160004"},
-"W_nbk":{"t":"MRI physics（NBK564320）","s":"NCBI Bookshelf","u":"https://www.ncbi.nlm.nih.gov/books/NBK564320/"},
 "W_uw_ich":{"t":"MRI appearance of intracranial hemorrhage","s":"University of Washington","u":"https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/1-cns/mri-appearance-of-intracranial-hemorrhage"},
 "W_fl1":{"t":"Fleischner guidelines for pulmonary nodules 2017（整理表）","s":"University of Washington","u":"https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/4-chest/fleischner-guidelines-for-pulmonary-nodules-2017"},
 "W_fl2":{"t":"Fleischner Society 2017 Guidelines（整理表）","s":"North York General Hospital","u":"https://www.nygh.on.ca/wp-content/uploads/2024/03/3133_Fleischner_Society_2017_Guidelines.pdf"},
@@ -10,7 +9,7 @@
 "W_ra":{"t":"Bosniak Classification 2019","s":"The Radiology Assistant","u":"https://radiologyassistant.nl/abdomen/kidney/bozniak-2019"},
 "W_om":{"t":"The imaging of osteomyelitis（Lee 2016, Quant Imaging Med Surg 6:184）","s":"PubMed Central","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/"},
 "W_sir":{"t":"Anticoagulation for IR Procedures（依 2019 SIR 共識）","s":"Vanderbilt University Medical Center","u":"https://vimbook.vumc.org/radiology/anticoagulation-ir-procedures"},
-"W_sir2":{"t":"Periprocedural Anticoagulation Recommendations – 2019 SIR Guideline Update","s":"Halton Healthcare","u":"https://css1.www.haltonhealthcare.on.ca/site_files/content/services/pdf/diagnostic_imaging/angiography/preprocedure-anticoagulation-management-guidelines.pdf"},
+"W_sir2":{"t":"Periprocedural Anticoagulation Recommendations – 2019 SIR Guideline Update","s":"Halton Healthcare","u":"https://www.haltonhealthcare.on.ca/site_files/content/services/pdf/diagnostic_imaging/angiography/preprocedure-anticoagulation-management-guidelines.pdf"},
 "W_acr":{"t":"ACR Manual on Contrast Media 2026（官方 PDF）","s":"American College of Radiology，入口頁 acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual","u":"https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Contrast-Manual/ACR-Manual-on-Contrast-Media.pdf"},
 "W_acr_old":{"t":"ACR Manual on Contrast Media 2026（同年較早版本，院所存檔；過敏、外滲、禁食與劑量表）","s":"American College of Radiology／RIA protocols 網站存檔","u":"https://protocols.riaco.com/wp-content/uploads/2025/04/2026-ACR-Manual-on-Contrast-Media.pdf"},
 "W_card":{"t":"ACR Contrast Reaction Card – Adult（2026 年 9 月更新）","s":"American College of Radiology","u":"https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Contrast-Manual/Contrast-Reaction-Card-Adult.pdf"},

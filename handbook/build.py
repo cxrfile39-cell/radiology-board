@@ -1,12 +1,26 @@
 #!/usr/bin/env python3
 """由 content_a.py、content_b.py、refs.json、web_refs.json 產生 index.html 與 HANDBOOK.md。
 任何一條內容沒有來源，或來源代號不存在，就停止產生。用法：python3 handbook/build.py"""
-import html, json, pathlib, sys
+import html, json, pathlib, re, sys
 D = pathlib.Path(__file__).resolve().parent
 ns = {}
 for f in ("content_a.py", "content_b.py"):
     exec((D / f).read_text("utf-8"), ns)
 CH = ns["CH"]
+AB = re.compile(r"(?:\be\.g|\bi\.e|\bet al|\bvs|\bed|\bNo|\bmax|\bFig)\.$")
+def sents(t):
+    """切成句子（避開 e.g.、vs. 等縮寫）。"""
+    out, p = [], 0
+    for m in re.finditer(r"(?<=[.。])\s+(?=[A-Z0-9“\u4e00-\u9fff])|(?<=。)(?=\S)", t):
+        if AB.search(t[:m.start()]): continue
+        out.append(t[p:m.start()]); p = m.end()
+    return out + [t[p:]]
+def pairs(i):
+    """[(句子, [來源])]：來源以 | 分句；多句只有一筆來源時，每句都掛該來源。"""
+    s, r = sents(i[0]), [x.split() for x in i[1].split("|")]
+    if len(r) == 1 and (len(s) == 1 or len(r[0]) == 1): r = r * len(s)
+    if len(r) != len(s) or not all(r): sys.exit(f"句數與來源組數不符：{i[0][:60]}（{len(s)} 句、{len(r)} 組）")
+    return list(zip(s, r))
 R = json.loads((D / "refs.json").read_text("utf-8"))
 for k, v in json.loads((D / "web_refs.json").read_text("utf-8")).items():
     R[k] = dict(v, lv="網頁")
@@ -16,7 +30,7 @@ for c in CH:
     for title, items in c["secs"]:
         for i in items:
             n_items += 1
-            refs = i["refs"] if isinstance(i, dict) else i[1].split()
+            refs = i["refs"] if isinstance(i, dict) else [r for _, rs in pairs(i) for r in rs]
             label = i["head"][0] if isinstance(i, dict) else i[0][:30]
             if not refs: errs.append(f"沒有來源：{c['name']}／{title}／{label}")
             for r in refs:
@@ -52,7 +66,7 @@ for c in CH:
                 inner = f'<div class="tw"><table lang="en"><thead><tr>{h}</tr></thead><tbody>{rows}</tbody></table></div><p class="cap">{e(i["cap"])}{chips(i["refs"])}</p>'
                 cls = "it tb"
             else:
-                inner = f"<p>{e(i[0])}{chips(i[1].split())}</p>"; cls = "it"
+                inner = "<p>" + " ".join(e(t) + chips(rs) for t, rs in pairs(i)) + "</p>"; cls = "it"
             b.append(f'<li class="{cls}" id="{key}"><label class="ck"><input type="checkbox" data-k="{key}" aria-label="標記為已熟悉"></label><div class="tx">{inner}</div></li>')
         b.append("</ul></div>")
     b.append("</section>"); body.append("".join(b))
@@ -81,7 +95,7 @@ for c in CH:
             if isinstance(i, dict):
                 m += ["", "| " + " | ".join(map(esc, i["head"])) + " |", "|" + "---|" * len(i["head"])]
                 m += ["| " + " | ".join(map(esc, r)) + " |" for r in i["rows"]] + ["", (esc(i["cap"]) + mr(i["refs"])).strip(), ""]
-            else: m.append(f"- {esc(i[0])}{mr(i[1].split())}")
+            else: m.append("- " + " ".join(esc(t) + mr(rs) for t, rs in pairs(i)))
         m.append("")
 m += ['<a id="refs"></a>', "", "## 參考文獻", ""]
 for r in order:

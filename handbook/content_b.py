@@ -1,7 +1,7 @@
 # 內容來源檔（下半）
 chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
  ("HCC and LI-RADS", [
-  ("Applies to high-risk patients (cirrhosis, chronic liver disease). Not for cirrhosis from vascular disorders: Budd-Chiari, chronic portal vein occlusion, cardiac congestion, hereditary hemorrhagic telangiectasia.", "29690933 W_lr2"),
+  ("Applies to high-risk patients (cirrhosis, chronic liver disease). Not for cirrhosis from vascular disorders: Budd-Chiari, chronic portal vein occlusion, cardiac congestion, hereditary hemorrhagic telangiectasia.", "29690933 W_lr2 | 29690933 W_lr2"),
   ("Major features: nonrim APHE, nonperipheral washout, enhancing capsule, size, threshold growth.", "W_lr 29690933"),
   T(["Size, with nonrim APHE", "LR-5 if"], [["10–19 mm", "Nonperipheral washout or threshold growth (capsule only = LR-4)"], ["≥20 mm", "At least one of washout, capsule, threshold growth"]], "W_lr 30251931"),
   ("v2018 threshold growth has one definition: ≥50% size increase in ≤6 months; anything else is subthreshold growth.", "W_lr 30251931"),
@@ -43,7 +43,7 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
    ["Borderline resectable", "Head: abutment of SMA (≤180°), of CHA without extension to CA or HA bifurcation, or of a variant HA. Body/tail: abutment of CA (≤180°)", "≤180° with deformity, or >180°, if safely resectable and reconstructible; or IVC abutment"],
    ["Locally advanced", "Encasement of SMA or CA (>180°); CA plus aortic involvement", "Unreconstructible SMV/PV"]], "42252995", "NCCN criteria as summarized in a 2026 Korean J Radiol review"),
   ("Version change: body/tail tumor with isolated CA invasion was borderline resectable, now locally advanced.", "42252995"),
-  ("International consensus (IAP 2016): venous involvement beyond the inferior border of the duodenum = locally advanced. Borderline also includes biological (CA 19-9 >500 U/mL, suspected metastasis) and conditional (performance status) criteria.", "32335790 42252995"),
+  ("International consensus (IAP 2016): venous involvement beyond the inferior border of the duodenum = locally advanced. Borderline also includes biological (CA 19-9 >500 U/mL, suspected metastasis) and conditional (performance status) criteria.", "32335790 42252995 | 32335790"),
   ("Small tumors: main duct stricture is a red flag; 5.4–11% are isoattenuating; uncinate process tumors may lack duct dilatation.", "32335790"),
   ("Before pancreaticoduodenectomy, report celiac artery stenosis and hepatic arterial variants.", "32335790 42252995"),
   ("Restaging after neoadjuvant therapy: residual tumor–vessel contact may not be true invasion; regression of contact predicts R0 resection even if some contact remains.", "42252995"),
@@ -121,7 +121,7 @@ chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
   ("Bone-RADS 3: follow up at 6-, 6- and 12-month intervals, 2 years in total.", "35344076"),
  ]),
  ("Bone tumors on radiographs", [
-  ("Radiography is still the key first test. Assess age, location, margin and zone of transition, periosteal reaction, mineralization, size and number, soft-tissue component.", "31316240 18223119"),
+  ("Radiography is still the key first test. Assess age, location, margin and zone of transition, periosteal reaction, mineralization, size and number, soft-tissue component.", "31316240 | 18223119"),
   T(["Lodwick–Madewell", "Margin", "Meaning and examples"], [["IA", "Geographic, well defined, sclerotic border", "Least aggressive"], ["IB", "Geographic, well defined, no sclerotic rim", "Usually benign: GCT, enchondroma, ABC; can be low-grade malignancy or myeloma"], ["IC", "Geographic, ill defined, wide zone of transition", "Mostly malignant; also aggressive GCT"], ["II", "Moth-eaten", "Mostly aggressive; also osteomyelitis"], ["III", "Permeative", "Most aggressive: Ewing sarcoma, osteosarcoma, lymphoma, metastases"]], "39718620"),
   ("Modified grading: grade I 94% benign; grade II about even; grade III 81% malignant.", "27070373"),
   ("Lodwick pitfalls: total cortical penetration is at least IC; moth-eaten margin >1 cm is II; any permeative part is III; expanded shell >1 cm is IB even with a sclerotic rim.", "34302499"),
@@ -184,7 +184,7 @@ chap("pe", "小兒影像 Pediatric", "", [
   ("Affects about 6–10% of very-low-birth-weight infants; perforation most often in distal ileum and proximal colon.", "36864828"),
   T(["Bell stage", "Key imaging"], [["I Suspected", "Nonspecific, e.g. dilatation"], ["II Definite", "Pneumatosis intestinalis and/or portal venous gas"], ["III Advanced", "Pneumoperitoneum"]], "36864828"),
   ("Radiography remains standard and can be repeated every 6 h; pneumatosis is seen in only 55–60%, so absence does not exclude NEC.", "28812000 36864828"),
-  ("Radiographic signs of severe disease: fixed bowel loops, pneumatosis, portal venous gas. Large supine pneumoperitoneum: football sign and falciform ligament sign.", "19843760 36864828"),
+  ("Radiographic signs of severe disease: fixed bowel loops, pneumatosis, portal venous gas. Large supine pneumoperitoneum: football sign and falciform ligament sign.", "19843760 | 36864828"),
   T(["US finding", "Meaning"], [["Bowel wall >2.6 mm", "Early inflammatory thickening"], ["Bowel wall <1.1 mm", "Ischemia, necrosis"], ["Hyperemia", "Early inflammation"], ["Absent perfusion", "Necrosis; often needs surgery"], ["Echogenic dots in wall, circle sign", "Pneumatosis"], ["Moving echogenic foci in portal vein", "Portal venous gas"], ["Complex ascites, focal collection, free gas", "Poor prognosis"]], "36864828 37974931 15858098 23771727"),
   ("US advantages: shows fluid, wall thickness and perfusion; wall thinning with absent perfusion may precede pneumoperitoneum on radiographs.", "17374854"),
   ("Anechoic free fluid predicted a good outcome; echogenic free fluid or focal collections predicted a poor one.", "23771727"),
@@ -276,7 +276,7 @@ chap("us", "超音波 Ultrasound", "", [
 
 chap("ir", "介入放射 Interventional radiology", "", [
  ("Preprocedural assessment and safety", [
-  ("SIR 2019: low and high bleeding risk procedures. Low risk: no routine tests; INR up to about 3.0 acceptable; transfuse platelets if <20,000.", "W_sir W_sir2"),
+  ("SIR 2019: low and high bleeding risk procedures. Low risk: no routine tests; INR up to about 3.0 acceptable; transfuse platelets if <20,000.", "W_sir W_sir2 | W_sir W_sir2"),
   ("Low risk: do not withhold aspirin or clopidogrel; most anticoagulants can restart about 24 h after the procedure.", "W_sir"),
   ("Chronic liver disease, high-risk procedure: INR ≤2.5, platelets if <30,000, fibrinogen >100 mg/dL.", "W_sir2"),
   ("SIR adverse event classification standardizes recording and research of complications.", "28757285"),

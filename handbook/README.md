@@ -8,6 +8,7 @@
 ## 修改方式
 
 1. 內容寫在 `content_a.py`、`content_b.py`，每一條格式為 `("文字", "來源代號 來源代號")`。
+   多句條目逐句標示：來源以 `|` 分組，組數須等於句數（例：`"PMID1 PMID2 | PMID3"`）；整條只有一筆來源時不必重複寫。
 2. 來源代號：純數字為 PubMed PMID（書目在 `refs.json`）；`W_` 開頭為網頁或法規（`web_refs.json`）。
 3. 執行 `python3 handbook/build.py`，會重新產生 `index.html` 與 `HANDBOOK.md`。任何一條沒有來源，程式會停止並指出是哪一條。
 

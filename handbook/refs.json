@@ -307,12 +307,33 @@
   "pmc": "",
   "lv": "摘要"
  },
- "16549614": {
-  "t": "MR pulse sequences: what every radiologist wants to know but is afraid to ask",
-  "s": "Bitar et al. Radiographics 2006;26:513-37",
-  "doi": "10.1148/rg.262055063",
-  "pmc": "",
+ "27122944": {
+  "t": "Introduction to Cardiovascular Magnetic Resonance: Technical Principles and Clinical Applications",
+  "s": "Tseng et al. Acta Cardiol Sin 2016;32:129-44",
+  "doi": "10.6515/acs20150616a",
+  "pmc": "PMC4816912",
   "lv": "摘要與網路摘錄"
+ },
+ "40715356": {
+  "t": "Automated characterization of abdominal MRI exams using deep learning",
+  "s": "Kim et al. Sci Rep 2025;15:27044",
+  "doi": "10.1038/s41598-025-11985-w",
+  "pmc": "PMC12297695",
+  "lv": "全文"
+ },
+ "22824600": {
+  "t": "Magnetic resonance imaging for the ophthalmologist: a primer",
+  "s": "Simha et al. Indian J Ophthalmol 2012;60:301-10",
+  "doi": "10.4103/0301-4738.98711",
+  "pmc": "PMC3442466",
+  "lv": "全文"
+ },
+ "19755604": {
+  "t": "Principles, techniques, and applications of T2*-based MR imaging and its special applications",
+  "s": "Chavhan et al. Radiographics 2009;29:1433-49",
+  "doi": "10.1148/rg.295095034",
+  "pmc": "PMC2799958",
+  "lv": "摘要"
  },
  "33014733": {
   "t": "New options for increasing the sensitivity, specificity and scope of synergistic contrast magnetic resonance imaging (scMRI) using Multiplied, Added, Subtracted and/or FiTted (MASTIR) pulse sequences",
