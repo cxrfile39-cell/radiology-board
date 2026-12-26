@@ -1,0 +1,18 @@
+# 放射影像重點筆記
+
+個人整理，僅供參考；非任何學會或醫院的官方文件。
+
+- 網頁版：`index.html`（https://cxrfile39-cell.github.io/radiology-board/handbook/ ）
+- GitHub 直接閱讀：[HANDBOOK.md](HANDBOOK.md)
+
+## 修改方式
+
+1. 內容寫在 `content_a.py`、`content_b.py`，每一條格式為 `("文字", "來源代號 來源代號")`。
+2. 來源代號：純數字為 PubMed PMID（書目在 `refs.json`）；`W_` 開頭為網頁或法規（`web_refs.json`）。
+3. 執行 `python3 handbook/build.py`，會重新產生 `index.html` 與 `HANDBOOK.md`。任何一條沒有來源，程式會停止並指出是哪一條。
+
+醫學內容以英文書寫並沿用原文獻術語；台灣法規保留中文。
+
+更新紀錄：2026-12-26 加入近兩年指引（2024-12-26 起），對比劑章改以 ACR Manual on Contrast Media 2026 為主，補齊先天性心臟病、骨腫瘤 X 光、胰腺癌可切除性、壞死性腸炎，並補充輻射防護法規條文。
+
+`refs.json` 的 `lv` 是撰寫時實際核對到的範圍：全文、摘要，或摘要加網路摘錄。

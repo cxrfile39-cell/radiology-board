@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>放射影像重點筆記</title>
+<meta name="description" content="放射影像重點筆記，個人整理，每一條附來源，僅供參考。">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<meta name="theme-color" content="#123a4a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f3f4f2;--panel:#fff;--line:#dde1de;--ink:#1b2125;--mut:#55616a;--acc:#1f6f5e;--soft:#e6f0ec;--mark:#fff1c9;--band:#123a4a}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1316;--panel:#161b1f;--line:#2a3238;--ink:#e6e9eb;--mut:#9aa6ae;--acc:#7cc4b0;--soft:#1b2a29;--mark:#4a3c12;--band:#0c2a35}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.top{background:var(--band);color:#fff;padding:22px 20px 20px}
+.top h1{margin:0;font-size:22px;font-weight:600;line-height:1.35;text-wrap:balance}
+.top p{margin:6px 0 0;color:rgba(255,255,255,.82);font-size:14.5px;max-width:62ch}
+.top a{color:#8fd3c1}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:9px 20px;display:flex;gap:10px;align-items:center}
+.bar input[type=search]{flex:1;min-width:0;font:inherit;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.bar select{display:none;font:inherit;padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);max-width:42%}
+.bar label{display:flex;gap:6px;align-items:center;font-size:14.5px;white-space:nowrap;color:var(--mut)}
+input[type=checkbox]{accent-color:var(--acc);width:18px;height:18px;margin:0}
+.wrap{display:grid;grid-template-columns:236px minmax(0,1fr);gap:28px;max-width:1120px;margin:0 auto;padding:20px}
+nav{position:sticky;top:70px;align-self:start;max-height:calc(100vh - 84px);overflow:auto;font-size:14.5px}
+nav a{display:flex;justify-content:space-between;gap:8px;padding:6px 10px;border-radius:7px;color:var(--ink);text-decoration:none}
+nav a:hover{background:var(--soft)}
+nav i{font-style:normal;color:var(--mut);font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ch{margin:0 0 40px}
+.ch>header{border-bottom:2px solid var(--acc);padding-bottom:6px;margin-bottom:12px}
+h2{margin:0;font-size:21px;font-weight:600;line-height:1.4}
+.ex{margin:2px 0 0;color:var(--mut);font-size:14.5px}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 6px;margin:0 0 14px}
+h3{margin:0 0 6px;font-size:16.5px;font-weight:600;color:var(--acc)}
+ul{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:26px minmax(0,1fr);padding:8px 0;border-top:1px solid var(--line)}
+.sec li.it:first-child{border-top:0}
+.ck{padding-top:5px}
+.it p{margin:0;overflow-wrap:anywhere}
+.it.done .tx>p,.it.done .tw{opacity:.55}
+.rf{white-space:nowrap}
+.c{font:500 12px/1 "IBM Plex Sans",sans-serif;color:var(--acc);background:var(--soft);border:0;border-radius:5px;padding:5px 6px;margin-left:4px;cursor:pointer;vertical-align:1px;min-width:24px}
+.c[aria-expanded=true]{background:var(--acc);color:var(--bg)}
+.src{margin:8px 0 2px;padding:9px 12px;border-radius:8px;background:var(--soft);font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.src b{display:block;font-weight:500}.src span{display:block;color:var(--mut)}
+.src em,.refs em{font-style:normal;color:var(--mut)}
+.src a,.refs a{margin-right:12px}
+.tw{overflow-x:auto;margin:0 0 4px}
+table{border-collapse:collapse;font-size:14.5px;line-height:1.5;min-width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 12px 6px 0;text-align:left;vertical-align:top;min-width:5.2em}
+thead th{color:var(--mut);font-weight:500}
+tbody th{font-weight:500}
+.cap{font-size:13.5px;color:var(--mut)}
+mark{background:var(--mark);color:inherit;border-radius:2px}
+.hide{display:none!important}
+#none{padding:24px 0;color:var(--mut)}
+.refs{padding-left:2.4em;margin:0;font-size:14px;line-height:1.55;list-style:decimal}
+.refs li{padding:6px 0;overflow-wrap:anywhere}.refs b{font-weight:500;display:block}.refs span{display:block;color:var(--mut)}
+footer{max-width:1120px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:14px}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);padding:16px 14px}nav{display:none}.bar{padding:9px 14px;flex-wrap:wrap}.bar select{display:block}.bar input[type=search]{flex:1 1 100%;order:3}.bar label{margin-left:auto}.top{padding:18px 14px}.sec{padding:12px 12px 4px}html{scroll-padding-top:122px}.ck{padding-top:4px}table{font-size:13px}th,td{min-width:3em;padding:6px 7px 6px 0;hyphens:auto;overflow-wrap:break-word}.tb{gap:8px}}
+@media print{.bar,nav,.ck{display:none!important}.wrap{display:block}.it{display:block}.sec{break-inside:auto;border:0;padding:0}.top{background:none;color:#000;padding:0}.top p{color:#333}}
+</style>
+</head>
+<body>
+<div class="top"><h1>放射影像重點筆記</h1>
+<p>個人整理，僅供參考，非任何學會或醫院的官方文件。依次專科分章，共 {{NI}} 條重點、{{NR}} 筆來源。醫學內容以英文書寫並沿用原文獻術語；台灣法規保留中文。點條文後的數字即可看出處；勾選代表已熟悉，進度只存在這台裝置。制度與考試相關事項請自行查閱<a href="https://www.rsroc.org.tw/" target="_blank" rel="noopener">中華民國放射線醫學會</a>最新簡章。</p>
+<p><a href="../">回 Rad Board</a>　<a href="HANDBOOK.md">Markdown 版</a></p></div>
+<div class="bar"><select id="jump" aria-label="跳到章節"></select><label><input type="checkbox" id="todo">只看未熟悉</label><input type="search" id="q" placeholder="搜尋，例如 LI-RADS、metformin、eGFR" aria-label="搜尋筆記"></div>
+<div class="wrap"><nav aria-label="章節">{{NAV}}<a href="#refs"><span>參考文獻</span><i>{{NR}}</i></a></nav>
+<main>{{BODY}}<p id="none" class="hide">找不到符合的條目，換個關鍵字或取消「只看未熟悉」。</p>
+<section class="ch" id="refs"><header><h2>參考文獻</h2><p class="ex">「核對依據」表示撰寫時實際讀到的範圍：全文、摘要或網頁。只讀到摘要的條目，引用前請自行查閱原文。</p></header><ol class="refs">{{REFS}}</ol></section></main></div>
+<footer>更新：{{UPD}}。個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻；藥物劑量與處置請以現行指引為準。文獻資料取自 PubMed。製作：JH CHIU MD，以 Claude 協助整理。</footer>
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let done={};try{done=JSON.parse(localStorage.getItem("rb_handbook"))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem("rb_handbook",JSON.stringify(done))}catch(e){}};
+const items=$$(".it"),raw=new Map(items.map(i=>[i,i.textContent.toLowerCase()]));
+// 進度
+function prog(){$$("nav i[data-p]").forEach(n=>{const b=$$("#"+n.dataset.p+" input[data-k]");n.textContent=b.filter(x=>x.checked).length+"/"+b.length})}
+$$("input[data-k]").forEach(b=>{b.checked=!!done[b.dataset.k];b.closest(".it").classList.toggle("done",b.checked);
+  b.addEventListener("change",()=>{if(b.checked)done[b.dataset.k]=1;else delete done[b.dataset.k];b.closest(".it").classList.toggle("done",b.checked);save();prog();if($("#todo").checked)filter()})});
+prog();
+// 來源展開
+document.addEventListener("click",e=>{const c=e.target.closest(".c");if(!c)return;const tx=c.closest(".tx"),old=$(".src",tx),was=c.getAttribute("aria-expanded")==="true";
+  if(old)old.remove();$$(".c",tx).forEach(x=>x.setAttribute("aria-expanded","false"));if(was)return;
+  const d=document.createElement("div");d.className="src";d.innerHTML=$("#r"+c.dataset.r).innerHTML;tx.append(d);c.setAttribute("aria-expanded","true")});
+// 搜尋與標示
+function unmark(){$$("mark").forEach(m=>{const p=m.parentNode;m.replaceWith(m.textContent);p.normalize()})}
+function mark(el,q){const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".rf,.src")?2:1}),ns=[];while(w.nextNode())ns.push(w.currentNode);
+  ns.forEach(n=>{const i=n.data.toLowerCase().indexOf(q);if(i<0)return;const r=n.splitText(i);r.splitText(q.length);const m=document.createElement("mark");r.replaceWith(m);m.append(r)})}
+function filter(){const q=$("#q").value.trim().toLowerCase(),t=$("#todo").checked;unmark();let n=0;
+  items.forEach(i=>{const head=i.closest(".sec").querySelector("h3").textContent.toLowerCase();
+    const ok=(!q||raw.get(i).includes(q)||head.includes(q))&&!(t&&$("input",i).checked);i.classList.toggle("hide",!ok);if(ok){n++;if(q)mark($(".tx",i),q)}});
+  $$(".sec").forEach(s=>s.classList.toggle("hide",!$(".it:not(.hide)",s)));
+  $$("main>.ch:not(#refs)").forEach(s=>s.classList.toggle("hide",!$(".sec:not(.hide)",s)));
+  $("#refs").classList.toggle("hide",!!q||t);$("#none").classList.toggle("hide",n>0)}
+let h;$("#q").addEventListener("input",()=>{clearTimeout(h);h=setTimeout(filter,120)});$("#todo").addEventListener("change",filter);
+// 手機章節選單
+const j=$("#jump");$$("nav a").forEach(a=>j.add(new Option($("span",a).textContent,a.getAttribute("href"))));
+j.addEventListener("change",()=>{if($("#q").value||$("#todo").checked){$("#q").value="";$("#todo").checked=false;filter()}location.hash=j.value;$(j.value).scrollIntoView()});
+})();
+</script>
+</body>
+</html>
