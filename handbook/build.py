@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """由 content_a.py、content_b.py、refs.json、web_refs.json 產生 index.html 與 HANDBOOK.md。
 任何一條內容沒有來源，或來源代號不存在，就停止產生。用法：python3 handbook/build.py"""
-import html, json, pathlib, re, sys
+import hashlib, html, json, pathlib, re, sys
 D = pathlib.Path(__file__).resolve().parent
 ns = {}
 for f in ("content_a.py", "content_b.py"):
@@ -49,6 +49,10 @@ def url(r):
     return f"https://pubmed.ncbi.nlm.nih.gov/{r}/"
 
 # ---------- HTML ----------
+def hk(i):
+    """勾選紀錄用的代號，取自條目內容：插入新條目不會讓舊勾選錯位；內容改寫後該條會回到未勾選。"""
+    t = json.dumps([i["head"], i["rows"]], ensure_ascii=False) if isinstance(i, dict) else i[0]
+    return hashlib.sha1(t.encode()).hexdigest()[:10]
 def chips(refs):
     return '<span class="rf">' + "".join(f'<button type="button" class="c" data-r="{num[r]}" aria-label="來源 {num[r]}">{num[r]}</button>' for r in refs) + "</span>"
 nav, body = [], []
@@ -70,7 +74,7 @@ for c in CH:
                 cls = "it tb"
             else:
                 inner = "<p>" + " ".join(e(t) + chips(rs) for t, rs in pairs(i)) + "</p>"; cls = "it"
-            b.append(f'<li class="{cls}" id="{key}"><label class="ck"><input type="checkbox" data-k="{key}" aria-label="標記為已熟悉" title="讀熟了就打勾"></label><div class="tx">{inner}</div></li>')
+            b.append(f'<li class="{cls}" id="{key}"><label class="ck"><input type="checkbox" data-k="{hk(i)}" aria-label="標記為已熟悉" title="讀熟了就打勾"></label><div class="tx">{inner}</div></li>')
         b.append("</ul></div>")
     b.append("</section>"); body.append("".join(b))
 rl = []
