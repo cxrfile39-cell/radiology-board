@@ -451,7 +451,9 @@
      "p": "結節處置仍依 2017 Fleischner guideline。",
      "k": "Consensus"
     }
-   ]
+   ],
+   "par": "Chest",
+   "sub": "Thoracic"
   },
   {
    "grp": "dx",
@@ -509,7 +511,85 @@
      "p": "CAD-RADS 2.0 專家共識：冠狀動脈 CT 血管攝影的標準化報告系統，新增斑塊負荷（P 分級）與缺血評估修飾詞，並對應後續處置建議。",
      "k": "Guideline"
     }
-   ]
+   ],
+   "par": "Chest",
+   "sub": "Cardiac"
+  },
+  {
+   "grp": "dx",
+   "id": "breast",
+   "name": "Breast Imaging",
+   "q": "(breast OR mammogra* OR tomosynthesis)",
+   "j": [
+    "J Breast Imaging",
+    "Eur J Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-14",
+     "d": "2026-12",
+     "k": "Statement",
+     "o": "AWHONN · J Obstet Gynecol Neonatal Nurs",
+     "t": "Breast Cancer Screening Position Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43170753/",
+     "p": "美國婦女健康、產科與新生兒護理學會（AWHONN）更新乳癌篩檢立場聲明（同文亦刊於 Nurs Womens Health）。"
+    },
+    {
+     "w": "2026-12-07",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "EUSOBI · Eur Radiol",
+     "t": "Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43137774/",
+     "p": "EUSOBI 對對比增強乳房攝影（CEM）的使用建議，涵蓋適應症、技術、判讀與作為 MRI 替代的角色。",
+     "f": "6.0",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-11",
+     "k": "Meta-analysis",
+     "o": "Radiol Imaging Cancer",
+     "t": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43102378/",
+     "p": "38 篇研究、逾 420 萬次檢查：AI 輔助判讀偵測率最高，AI 分流最能減少偽陽性召回；不支持單獨以 AI 取代放射科醫師。",
+     "f": "7.2",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-30",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "RadioGraphics",
+     "t": "Role of Cryoablation in Breast Cancer: Current Evidence, Clinical Applications, and Future Directions",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43084432/",
+     "p": "影像導引冷凍消融用於高齡、低風險早期乳癌的證據、技術與可能的免疫調節角色。",
+     "f": "6.2",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-23",
+     "d": "2026-11",
+     "k": "Original",
+     "o": "Eur Radiol",
+     "t": "Multiparametric MRI to predict response to neoadjuvant chemotherapy in breast cancer: Are we ready for NacBI-RADS?",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43007412/",
+     "p": "探討以多參數 MRI 標準化評估乳癌術前化療反應（NacBI-RADS 概念）的可行性。",
+     "f": "6.0",
+     "fy": "2025"
+    },
+    {
+     "w": "2026-11-19",
+     "d": "2025-12",
+     "o": "ACR",
+     "t": "BI-RADS v2025 Manual（第 6 版）",
+     "u": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BIRADS-v2025-Whats-New.pdf",
+     "p": "CEM 成為正式章節，納入 DBT、synthetic 2D、ABUS。",
+     "k": "RADS"
+    }
+   ],
+   "par": "Chest",
+   "sub": "Breast"
   },
   {
    "grp": "dx",
@@ -985,80 +1065,6 @@
    ],
    "par": "Abdominal",
    "sub": "GYN"
-  },
-  {
-   "grp": "dx",
-   "id": "breast",
-   "name": "Breast Imaging",
-   "q": "(breast OR mammogra* OR tomosynthesis)",
-   "j": [
-    "J Breast Imaging",
-    "Eur J Radiol"
-   ],
-   "g": [
-    {
-     "w": "2026-12-14",
-     "d": "2026-12",
-     "k": "Statement",
-     "o": "AWHONN · J Obstet Gynecol Neonatal Nurs",
-     "t": "Breast Cancer Screening Position Statement",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43170753/",
-     "p": "美國婦女健康、產科與新生兒護理學會（AWHONN）更新乳癌篩檢立場聲明（同文亦刊於 Nurs Womens Health）。"
-    },
-    {
-     "w": "2026-12-07",
-     "d": "2026-12",
-     "k": "Consensus",
-     "o": "EUSOBI · Eur Radiol",
-     "t": "Contrast-enhanced mammography (CEM): recommendations from the European Society of Breast Imaging (EUSOBI)",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43137774/",
-     "p": "EUSOBI 對對比增強乳房攝影（CEM）的使用建議，涵蓋適應症、技術、判讀與作為 MRI 替代的角色。",
-     "f": "6.0",
-     "fy": "2025"
-    },
-    {
-     "w": "2026-11-30",
-     "d": "2026-11",
-     "k": "Meta-analysis",
-     "o": "Radiol Imaging Cancer",
-     "t": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43102378/",
-     "p": "38 篇研究、逾 420 萬次檢查：AI 輔助判讀偵測率最高，AI 分流最能減少偽陽性召回；不支持單獨以 AI 取代放射科醫師。",
-     "f": "7.2",
-     "fy": "2025"
-    },
-    {
-     "w": "2026-11-30",
-     "d": "2026-12",
-     "k": "Review",
-     "o": "RadioGraphics",
-     "t": "Role of Cryoablation in Breast Cancer: Current Evidence, Clinical Applications, and Future Directions",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43084432/",
-     "p": "影像導引冷凍消融用於高齡、低風險早期乳癌的證據、技術與可能的免疫調節角色。",
-     "f": "6.2",
-     "fy": "2025"
-    },
-    {
-     "w": "2026-11-23",
-     "d": "2026-11",
-     "k": "Original",
-     "o": "Eur Radiol",
-     "t": "Multiparametric MRI to predict response to neoadjuvant chemotherapy in breast cancer: Are we ready for NacBI-RADS?",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/43007412/",
-     "p": "探討以多參數 MRI 標準化評估乳癌術前化療反應（NacBI-RADS 概念）的可行性。",
-     "f": "6.0",
-     "fy": "2025"
-    },
-    {
-     "w": "2026-11-19",
-     "d": "2025-12",
-     "o": "ACR",
-     "t": "BI-RADS v2025 Manual（第 6 版）",
-     "u": "https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/RADS/BI-RADS/BIRADS-v2025-Whats-New.pdf",
-     "p": "CEM 成為正式章節，納入 DBT、synthetic 2D、ABUS。",
-     "k": "RADS"
-    }
-   ]
   },
   {
    "grp": "dx",
