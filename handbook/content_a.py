@@ -3,7 +3,7 @@ CH = []
 def chap(id, name, note, secs): CH.append(dict(id=id, name=name, note=note, secs=secs))
 def T(head, rows, refs, cap=""): return dict(t="table", head=head, rows=rows, refs=refs.split(), cap=cap)
 
-chap("upd", "近兩年指引更新 Guideline & consensus update", "2024-12-26 to 2026-12-26 · guidelines, consensus statements and society recommendations only", [
+chap("upd", "近兩年指引更新 Guideline & consensus update", "2024-12-28 to 2026-12-28 · guidelines, consensus statements and society recommendations only", [
  ("Read first: updates that change practice", [
   T(["Topic", "Before", "Now"], [["Acute stroke EVT", "Mainly ASPECTS ≥6", "2026: ASPECTS 3–10 within 0–6 h and 3–5 within 6–24 h are COR 1; medium/distal vessel EVT not recommended"], ["Lung-RADS", "v2022: growth threshold 1.5 mm; PET/CT an option for 4A", "v2026: whole-mm measurement, growth ≥2 mm; PET/CT removed from 4A, diagnostic chest CT removed from 4B"], ["BI-RADS", "5th edition", "v2025: US non-mass lesion and CEM chapter added; MRI focus removed"], ["ICM hypersensitivity", "Routine corticosteroid premedication", "2025: after a mild reaction, switch agent; no routine steroid"], ["ILA", "Incidental finding; high-risk groups excluded", "2025: high-risk groups included; fibrosis ≥5% of total lung volume = ILD"]], "41582814 W_aha W_lr26 W_lr26b W_birads 41078020 40387336", "Details in each chapter"),
  ]),
@@ -35,6 +35,7 @@ chap("upd", "近兩年指引更新 Guideline & consensus update", "2024-12-26 to
   ("Rectal cancer: high-resolution pelvic imaging for local staging and restaging is considered separately from distant metastatic work-up, so a combination of modalities is often needed.", "41193050"),
   ("Liver metastases after systemic therapy (ESR Essentials 2025): RECIST 1.1 is standard. Targeted or immunotherapy may act without shrinkage: consider Chun (colorectal) or Choi (GIST) criteria.", "40185923"),
   ("HCC follow-up after local therapy (EORTC/ESGAR 2025): TACE — first imaging within 1 month, then every 3 months; thermal ablation — every 3 months, MRI preferred; TARE — first imaging within 3 months.", "40410331"),
+  ("HCC imaging diagnosis (KLCA-NCC 2026, Korea): enhancing capsule is now a major feature, so arterial hyperenhancement plus washout or capsule in a nodule ≥1 cm is definite HCC in high-risk patients.", "42618020"),
   ("IPNB (Bangkok consensus 2026): oncologic resection for all patients without distant metastasis; assess multiplicity.", "43049212"),
  ]),
  ("GU, gynecology and MSK", [
@@ -245,6 +246,10 @@ chap("nr", "神經影像 Neuroradiology", "", [
   ("CT or structured observation: GCS 14; GCS 15 with a shunt or dual antiplatelet therapy; or GCS 15 with at least two of anticoagulant, single antiplatelet, suspected LOC, repeated vomiting, scalp wound, age ≥65.", "43034829"),
   ("Biomarker below threshold rules out the need for CT, only at age ≤65: S100B ≤6 h from injury without extracranial injury; GFAP (± UCH-L1) ≤12 h.", "43034829"),
   ("Observe at least 6 h. No routine repeat CT unless GCS drops ≥2 points or new deficits appear.", "43034829"),
+ ]),
+ ("Severe head injury in pregnancy (EANS/WSES 2026)", [
+  ("Severe isolated TBI, acute or life-threatening phase: brain CT without delay, with or without contrast, using a dose-minimizing protocol. Do not shield the abdomen; with modern scanners this can paradoxically increase maternal and fetal dose.", "43145426"),
+  ("Non-acute phase: consider non-contrast brain MRI rather than CT. Avoid gadolinium unless there is no alternative study and waiting until after delivery would directly harm mother or fetus.", "43145426"),
  ]),
  ("Intracranial hemorrhage and vascular disease", [
   T(["Stage", "Hemoglobin", "T1", "T2"], [["Hyperacute <24 h", "Oxyhemoglobin", "iso", "high"], ["Acute 1–3 days", "Deoxyhemoglobin", "iso", "low"], ["Early subacute 3–7 days", "Intracellular methemoglobin", "high", "low"], ["Late subacute 7–28 days", "Extracellular methemoglobin", "high", "high"], ["Chronic >1 month", "Ferritin, hemosiderin", "low", "low"]], "35766940 38784090 W_uw_ich"),
@@ -538,6 +543,8 @@ chap("ch", "胸腔影像 Chest", "", [
  ("Airways and emphysema", [
   ("Emphysema types: centrilobular, panlobular and paraseptal (next to the pleura). Usual CT density cut-off: −950 HU.", "33313212"),
   ("Bronchiectasis: bronchoarterial ratio >1; lack of tapering >2 cm beyond a bifurcation is the most sensitive sign.", "31508157"),
+  ("German bronchiectasis guideline (2026), CT criteria, at least one of: bronchoarterial ratio ≥1, no tapering toward the periphery, airways visible within 1 cm of the visceral pleura. A ratio ≥1.5 (inner bronchial diameter) gives the highest confidence, but the ratio is not an absolute cut-off.", "43194622"),
+  ("Bronchiectasis CT technique: slices ≤1 mm, typically without IV contrast; contrast may be warranted for suspected vascular complications such as hemoptysis. MRI can be considered in younger patients.", "43194622"),
   ("Upper-lobe bronchiectasis: cystic fibrosis, sarcoidosis, post-tuberculous or radiation fibrosis. Central bronchiectasis with high-attenuation mucus suggests ABPA.", "31508157"),
  ]),
  ("Lung cancer staging (TNM 9th edition)", [
@@ -665,6 +672,11 @@ chap("cv", "心臟血管影像 Cardiovascular", "", [
   ("Typical sites of cardiac masses: myxoma — left side of the interatrial septum on a stalk; thrombus — left ventricular apex; fibroelastoma — valves.", "39801632"),
   ("Cardiac mass features suspicious for malignancy: >5 cm, polylobate, broad base, irregular or infiltrating margins.", "39801632"),
   ("Cardiac amyloidosis: wall >12 mm, apical-sparing strain, abnormal gadolinium kinetics (blood and myocardium null together), raised native T1 and ECV.", "34957240"),
+ ]),
+ ("Ultrasound-enhancing agents in echocardiography (SBC 2026)", [
+  ("Consider an enhancing agent on transthoracic echo when ≥2 contiguous LV segments are poorly seen, or to detect and differentiate intracavitary thrombus and masses. For rest studies with an adequate window and no other reason, evidence is insufficient to support use.", "43203052"),
+  ("Mass perfusion: thrombus does not enhance; myxoma and fibroelastoma enhance partially or imperceptibly; complete enhancement or hyperenhancement relative to myocardium raises suspicion of malignancy.", "43203052"),
+  ("Agitated saline: bubbles in the left atrium before the fourth beat after reaching the right atrium indicate an intracardiac shunt; at four or more beats, suspect an intrapulmonary shunt. The beat count is not absolute.", "43203052"),
  ]),
  ("Aneurysm and vasculitis", [
   ("Ascending aortic aneurysm: repair is typically advised at 5.5 cm. Measure on double-oblique planes, the same way each time.", "32471540"),

@@ -11,6 +11,14 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
   ("Ancillary features can upgrade or downgrade, but never up to LR-5.", "29690933"),
   ("Treatment response v2024: separate nonradiation and radiation algorithms; viability simplified to masslike enhancement in any phase.", "42045702"),
  ]),
+ ("HCC: KLCA-NCC 2026 criteria (Korea)", [
+  ("High-risk patient (cirrhosis, chronic hepatitis B or C) with a new nodule ≥1 cm: definite HCC on CT or MRI = APHE plus washout or enhancing capsule. Because the capsule is now a major feature, a 10–19 mm nodule with APHE and capsule only is definite HCC here but LR-4 in LI-RADS v2018.", "42618020 | 42618020 W_lr"),
+  ("Washout phase: portal venous or delayed for CT and extracellular-agent MRI; portal venous, transitional or hepatobiliary for hepatocyte-specific agents. Do not apply the criteria to lesions with a targetoid appearance (CT or MRI) or marked T2 hyperintensity (MRI).", "42618020"),
+  ("CEUS should not precede CT or MRI; use it when they are limited or not feasible. Hallmark: APHE with late (≥60 s) mild washout or Kupffer-phase washout, without peripheral globular or rim arterial enhancement.", "42618020"),
+  ("Probable HCC (hallmarks absent, ≥1 cm, CT or MRI): at least one ancillary feature with APHE, at least two without APHE. Image again within 3 months or biopsy.", "42618020"),
+  ("Indeterminate nodule: follow-up imaging within 6 months or biopsy can be considered. New nodule <1 cm: follow-up surveillance within 6 months.", "42618020"),
+  ("Surveillance: liver US plus AFP every 6 months; consider dynamic CT or MRI when US is inadequate. After complete response or curative resection: dynamic CT or MRI plus tumor markers every 2–6 months for the first 2 years.", "42618020"),
+ ]),
  ("Benign and other liver lesions", [
   ("FNH and FNH-like lesions are the commonest cause of hepatobiliary-phase hyperintensity in noncirrhotic liver; about 9–14% of well-differentiated HCC also take up the agent.", "33432491"),
   ("Hepatobiliary-phase enhancement depends on gadoxetate uptake by OATP1B3 on hepatocytes.", "33432491"),
@@ -320,6 +328,7 @@ chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
   ("Knee osteoarthritis radiograph: joint space narrowing, osteophytes, subchondral sclerosis; graded by Kellgren–Lawrence.", "37969633"),
   ("Femoroacetabular impingement: cam, pincer or, most often, mixed. Alpha angle >55° is a risk factor, but these shapes occur in up to 25% of asymptomatic people.", "26715128"),
   ("Muscle injury on MRI: grade 1 is edema without fiber disruption. In adults of intermediate age the myotendinous junction is the usual site; in grade 3 report the retraction.", "30771029"),
+  ("Muscle-RADS 1.0 (2026 expert proposal): categories 0–6 follow the highest injured structure, in the order muscle, deep fascia, higher-order connective tissue, tendon; suffix a, b or c = <10%, 10–49% or ≥50% of its cross-section. Categories do not equal clinical severity; reader agreement and links to outcome are untested.", "43198429"),
   ("Elbow: the anterior band of the ulnar collateral ligament resists valgus; the lateral ulnar collateral ligament is the key lateral stabilizer.", "30945023"),
   ("Necrotizing fasciitis: thick (>3 mm) fluid-bright deep fascia on fat-suppressed T2WI or STIR; enhancement is variable.", "24288403"),
   ("Fatty tumor suspicious for atypical lipomatous tumor (ESSR 2024): >11 cm, deep, septa >2 mm, septal enhancement or nodules.", "39030374"),
@@ -625,6 +634,7 @@ chap("us", "超音波 Ultrasound", "", [
  ("Lung ultrasound", [
   ("B-lines: laser-like vertical artifacts from the pleural line to the bottom of the screen, moving with lung sliding. They occur in edema, interstitial disease, contusion and pneumonia.", "35993596"),
   ("Pneumothorax: absent pleural sliding, supported by a lung point.", "35993596"),
+  ("Children (2026 Delphi): lung US is a valid alternative to radiography in selected pneumonia scenarios, not a universal replacement. Consensus supported follow-up and pleural effusion assessment and drainage; predicting oxygen requirement did not reach consensus.", "43162190"),
  ]),
  ("FAST and eFAST", [
   ("Views for free fluid include the hepatorenal space (Morison’s pouch). Detection reaches 85% sensitivity only above 150–200 mL.", "37576415"),
@@ -749,6 +759,7 @@ chap("nm", "核醫與腫瘤療效評估 Nuclear medicine & oncologic response", 
   ("Exclude monoclonal protein first with serum and urine immunofixation and serum free light chains, because AL amyloidosis can also take up tracer.", "36537896"),
   ("SPECT, preferably SPECT/CT, is required to separate myocardial uptake from blood pool. Image at 2–3 hours.", "36537896"),
   ("False positives: blood pool, recent myocardial infarction and other myocardial injury.", "36537896"),
+  ("Wild-type ATTR cardiomyopathy (ISA 2026), order of work-up: monoclonal protein screen, then bone-avid tracer scintigraphy with SPECT-confirmed grade 2–3 uptake, and TTR genetic testing. Echocardiography is part of longitudinal monitoring.", "43179124"),
  ]),
  ("Amyloid PET", [
   ("Negative: uptake stays in white matter, so gray–white contrast is preserved. Positive: cortical uptake equals or exceeds white matter and the contrast is lost.", "35649652"),

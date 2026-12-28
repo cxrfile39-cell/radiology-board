@@ -24,7 +24,7 @@ def pairs(i):
 R = json.loads((D / "refs.json").read_text("utf-8"))
 for k, v in json.loads((D / "web_refs.json").read_text("utf-8")).items():
     R[k] = dict(v, lv="網頁")
-UPDATED = "2026-12-26"
+UPDATED = "2026-12-28"
 order, errs, n_items = [], [], 0
 for c in CH:
     for title, items in c["secs"]:
