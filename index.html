@@ -478,6 +478,16 @@ function favHTML(){
     <div class="body"><div class="favbar"><button class="tbtn" id="favRis">📥 匯出全部收藏（RIS，可匯入 EndNote／Zotero）</button><span class="fsrc">收藏存在這個瀏覽器；換電腦或手機請先匯出。</span></div>
     ${rows||'<div class="empty">還沒有收藏。點文章右邊的 ☆ 即可收藏，重點指引與最新文章都可以。</div>'}</div></section>`;
 }
+/* 分享：手機（含主畫面 App）開啟系統分享選單，可直接傳 LINE、訊息、Email；不支援時改為複製連結 */
+function shareView(){
+  const u=location.href.split("#")[0]+hashOf();
+  const n=state.sel.length, title="Radiology Guideline & Journal Board";
+  const text=n?`放射科最新指引與文章（${n} 個科別）`:"放射科最新指引與文章";
+  const copy=()=> (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("已複製連結，傳給別人點開就是同樣的畫面"),()=>{window.prompt("複製這個連結：",u);});
+  if(navigator.share && /iphone|ipad|ipod|android/i.test(navigator.userAgent+(navigator.maxTouchPoints>1?" ipad":""))){
+    navigator.share({title,text,url:u}).catch(e=>{ if(e&&e.name!=="AbortError") copy(); });
+  } else copy();
+}
 /* 分享：把目前的篩選寫進網址 */
 function hashOf(){
   const p=new URLSearchParams(); p.set("p",state.sel.join(",")); p.set("w",state.win); p.set("r",curWeek||"cur"); p.set("c",state.cols);
@@ -591,7 +601,7 @@ document.addEventListener("click",e=>{
   if(b.dataset.star){ toggleStar(b.dataset.star); return; }
   if(b.dataset.pexp){ const s=findPanel(b.dataset.pexp); downloadRIS(panelItems(b.dataset.pexp), "radboard-"+(s?.id||"panel")); return; }
   if(b.id==="favRis"){ downloadRIS(Object.values(pins).map(v=>v.item), "radboard-favorites"); return; }
-  if(b.id==="shareBtn"){ const u=location.href.split("#")[0]+hashOf(); (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("已複製連結，傳給別人點開就是同樣的畫面"),()=>{window.prompt("複製這個連結：",u);}); return; }
+  if(b.id==="shareBtn"||b.id==="pwaShare"){ shareView(); return; }
   if(b.id==="favBtn"||b.id==="favClose"){ state.fav=!state.fav && b.id==="favBtn"; save(); render(); if(state.fav) window.scrollTo({top:0,behavior:"smooth"}); return; }
   if(b.dataset.hi!==undefined){ state.ifHi=+b.dataset.hi; save(); render(); return; }
   if(b.dataset.g){const ids=D.panels.filter(s=>s.grp===b.dataset.g).map(s=>s.id);const allOn=ids.every(i=>state.sel.includes(i));state.sel=allOn?state.sel.filter(i=>!ids.includes(i)):[...new Set([...state.sel,...ids])];}
@@ -660,15 +670,18 @@ Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.jso
 .pwa-reload:focus-visible{outline:3px solid #2242c9;outline-offset:3px}
 .pwa-reload.spin svg{animation:pwaspin .8s linear infinite}
 @keyframes pwaspin{to{transform:rotate(360deg)}}
+.pwa-share{bottom:calc(76px + env(safe-area-inset-bottom));background:#2f7f6c}
+.pwa-share:focus-visible{outline-color:#2f7f6c}
 @media print{.pwa-reload{display:none!important}}
 </style>
+<button class="pwa-reload pwa-share" id="pwaShare" type="button" title="分享" aria-label="分享此畫面"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
 <button class="pwa-reload" id="pwaReload" type="button" title="重新整理" aria-label="重新整理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></button>
 <script>
 {
   const b=document.getElementById("pwaReload");
   let framed=true; try{framed=window.self!==window.top}catch(e){}
   const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
-  if(b&&standalone&&!framed){b.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+  if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
 }
 </script>
 </body>
