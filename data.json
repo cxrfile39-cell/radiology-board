@@ -1,6 +1,6 @@
 {
- "latest": "2026-12-21",
- "updated": "2026-12-21 06:33",
+ "latest": "2026-12-28",
+ "updated": "2026-12-28 06:33",
  "groups": [
   [
    "dx",
@@ -183,6 +183,15 @@
     "AJNR Am J Neuroradiol"
    ],
    "g": [
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Review",
+     "o": "Endocr Pract",
+     "t": "Diagnostic Performance of ACR TI-RADS versus ATA Sonographic Risk Stratification System in Cytologically Indeterminate Thyroid Nodules (Bethesda III and IV): A Systematic Review and Meta-Analysis.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43234224/",
+     "p": "系統性回顧與統合分析，配對比較 ACR TI-RADS 與 ATA 超音波分層在 Bethesda III／IV 結節的診斷效能，以減少不必要的診斷性手術。"
+    },
     {
      "w": "2026-11-19",
      "d": "2026-07",
@@ -376,6 +385,24 @@
     "JACC Cardiovasc Imaging"
    ],
    "g": [
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "FIFA · Br J Sports Med",
+     "t": "Recommendations for cardiac screening and management of cardiovascular conditions in adult professional football players: a FIFA consensus statement.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43234471/",
+     "p": "FIFA 共識聲明訂出成年職業足球員的心臟篩檢流程（含心電圖、心臟超音波與進一步影像）及心血管疾病的處置與重返賽場原則。"
+    },
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Commentary",
+     "o": "AHA/ACC · Circulation",
+     "t": "Expression of Concern: 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43233291/",
+     "p": "Circulation 對 2026 年 AHA/ACC 肥厚性心肌病變指引發出關切聲明（Expression of Concern），引用該指引時應留意後續更正或說明。"
+    },
     {
      "w": "2026-12-19",
      "d": "2026-12",
@@ -668,6 +695,24 @@
    "q": "(esophag* OR gastr* OR stomach OR bowel OR intestin* OR colorectal OR colon* OR rectal OR rectum OR appendic* OR peritone* OR mesenter* OR abdominal)",
    "g": [
     {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "ECCO · J Crohns Colitis",
+     "t": "Position statement on \"Intestinal ultrasound in IBD-harmonization and standardization\".",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43222284/",
+     "p": "ECCO 立場文件統一發炎性腸道疾病腸道超音波（IUS）的檢查技術、判讀與報告標準，以確保各中心品質一致。"
+    },
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "Chinese expert panel · Zhonghua Wei Chang Wai Ke Za Zhi",
+     "t": "[Expert consensus on defecography in the evaluation of chronic constipation (2026 edition)].",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43235620/",
+     "p": "中國專家共識規範慢性便秘排便攝影的病人訓練、標準動作下的影像擷取，以及測量與判讀方式。"
+    },
+    {
      "w": "2026-12-14",
      "d": "2026-12",
      "k": "Guideline",
@@ -895,6 +940,15 @@
    ],
    "g": [
     {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "French multidisciplinary panel · J Gynecol Obstet Hum Reprod",
+     "t": "Pelvic Ultrasound and Chronic Pelvic and Perineal Pain: A Modified Delphi Consensus Statement.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43234095/",
+     "p": "以改良 Delphi 法為執行骨盆超音波的放射科、婦產科醫師與助產超音波人員，訂出評估慢性骨盆與會陰疼痛時的實務操作建議。"
+    },
+    {
      "w": "2026-12-21",
      "d": "2026-11",
      "k": "Review",
@@ -986,6 +1040,33 @@
     "Semin Musculoskelet Radiol"
    ],
    "g": [
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "International Delphi panel · Bone",
+     "t": "International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43228175/",
+     "p": "國際 Delphi 共識將骨髓水腫症候群、髖部暫時性骨質疏鬆與區域遊走性骨質疏鬆視為同一疾病譜，統一命名並訂出以 MRI 為核心的診斷標準。"
+    },
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "ESSKA-AFAS · Knee Surg Sports Traumatol Arthrosc",
+     "t": "The ESSKA-AFAS 2026 Achilles tendon rupture formal consensus: Part 1 terminology, diagnosis and treatment.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43230937/",
+     "p": "ESSKA-AFAS 正式共識第一部分，統一阿基里斯腱斷裂的術語，並說明臨床與影像（超音波、MRI）診斷及治療選擇。"
+    },
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "China Anti-Cancer Association · Ultrasound Med Biol",
+     "t": "Chinese Expert Consensus on Ultrasound Examination and Diagnosis of Superficial Soft-Tissue Tumors.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43234677/",
+     "p": "中國抗癌協會等多學會共識，規範淺層軟組織腫瘤的超音波檢查流程、良惡性特徵判讀與轉介切片時機。"
+    },
     {
      "w": "2026-12-19",
      "d": "2026-11",
@@ -1191,6 +1272,15 @@
     "J Trauma Acute Care Surg"
    ],
    "g": [
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "Brain Spine",
+     "t": "Consensus guidelines for the management of pregnant women with moderate to severe traumatic brain injury in countries with limited resources.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43219748/",
+     "p": "針對資源有限國家，提出懷孕婦女中重度創傷性腦損傷的處置共識，包括 CT 等影像檢查的使用與胎兒防護考量。"
+    },
     {
      "w": "2026-12-21",
      "d": "2026-09",
@@ -1657,6 +1747,24 @@
    ],
    "g": [
     {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "JSIR · Interv Radiol (Higashimatsuyama)",
+     "t": "Guidelines for Computed Tomography-guided Splanchnic Nerve Block: Japanese Society of Interventional Radiology Clinical Practice Guidelines 2026: English Version.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43236367/",
+     "p": "日本介入放射學會 2026 臨床指引英文版，標準化 CT 導引內臟神經阻斷術的技術、適應症與術前後處置，用於難治性上腹部內臟痛。"
+    },
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "Expert panel · Pain Physician",
+     "t": "Best Practices and Expert Recommendations on Using Intrathecal Ziconotide to Manage Severe Chronic Pain.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43226393/",
+     "p": "專家小組整理鞘內注射 ziconotide 治療嚴重慢性疼痛的病人選擇、起始劑量調整與副作用監測建議。"
+    },
+    {
      "w": "2026-12-14",
      "d": "2026-09",
      "k": "Guideline",
@@ -1956,6 +2064,15 @@
     "Tomography"
    ],
    "g": [
+    {
+     "w": "2026-12-28",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "MR-Linac Consortium · Phys Imaging Radiat Oncol",
+     "t": "Multi-institutional characterization. and consensus recommendations for T1 and T2 mapping methods on the 1.5 T MR-linac from the MR-linac consortium.",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43219525/",
+     "p": "MR-linac 聯盟多中心評估 1.5T MR-linac 上的 T1／T2 定量序列，提出兼顧可近性與再現性的建議協定。"
+    },
     {
      "w": "2026-12-07",
      "d": "2026-11",
