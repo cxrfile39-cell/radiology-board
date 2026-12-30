@@ -251,7 +251,7 @@ header:not(.open) #chips{display:none}
 <body>
 <header>
   <div class="topband"><svg class="gantry" viewBox="0 0 32 28" aria-hidden="true"><circle cx="16" cy="12" r="10.5"/><circle cx="16" cy="12" r="5"/><path d="M1.5 15.5H30.5M1.5 18.5H30.5M9 18.5V25M23 18.5V25M6 25H26"/><path d="M16 1.5V4M16 20V22.5M5.5 12H8M24 12H26.5" class="tk"/></svg><div class="tb-main"><h1><span class="t1">Radiology</span> <span class="t2">Guideline & Journal Board</span><small id="sub">loading…</small></h1>
-  <div class="credit">製作者：JHC · Claude Opus 5.5</div><div class="credit views" id="views" hidden></div></div><div class="dcm" aria-hidden="true"><div>WW 400 · WL 40</div><div>120 kVp · 1.25 mm</div><div class="lutrow"><span class="lut"></span><span id="seim">Se 4 · Im 26</span></div><div class="scale"><span class="ticks"></span>5 cm</div></div></div>
+  <div class="credit">製作者：JHC · Claude Opus 5.5</div><div class="credit views" id="views" data-gc-today-text data-gc-today-box hidden></div></div><div class="dcm" aria-hidden="true"><div>WW 400 · WL 40</div><div>120 kVp · 1.25 mm</div><div class="lutrow"><span class="lut"></span><span id="seim">Se 4 · Im 26</span></div><div class="scale"><span class="ticks"></span>5 cm</div></div></div>
   <button id="chipToggle" type="button"></button>
   <div class="bar" id="chips"></div>
   <div class="ctrl">
@@ -621,16 +621,18 @@ window.addEventListener("hashchange",()=>{readHash(); save(); render();});
 document.getElementById("kw").addEventListener("keydown",e=>{if(e.key==="Enter")document.getElementById("add").click();});
 try{if(localStorage.getItem("rb_hdr")==="1")document.querySelector("header").classList.add("open")}catch(e){}
 /* ---------- 瀏覽人次：GoatCounter（cxrfile2.goatcounter.com）；顯示數字需在 GoatCounter 設定開啟「Allow adding visitor counts on your website」 ---------- */
-(()=>{
-  const GC="https://cxrfile2.goatcounter.com/counter/TOTAL.json";
-  const day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);   // 台北日期
-  const get=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
-  Promise.all([get(GC), get(GC+"?start="+day)]).then(([t,d])=>{
-    if(!t||!t.count) return;
-    const el=document.getElementById("views");
-    el.textContent=`瀏覽人次 ${t.count}`+(d&&d.count?` · 今日 ${d.count}`:"");
-    el.hidden=false;
-  });
+/* 今日本頁瀏覽人次：GoatCounter 本頁路徑、台北今天起算（數字最多延遲約 4 小時） */
+(function(){
+  var day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+  fetch("https://cxrfile2.goatcounter.com/counter/"+encodeURIComponent(location.pathname)+".json?start="+day)
+    .then(function(r){ return r.status===404 ? {count:"0"} : (r.ok ? r.json() : null); })
+    .then(function(j){
+      if(!j || j.count==null) return;
+      var n=String(j.count).trim();
+      document.querySelectorAll("[data-gc-today]").forEach(function(e){ e.textContent=n; });
+      document.querySelectorAll("[data-gc-today-text]").forEach(function(e){ e.textContent="今日本頁瀏覽人次 "+n; });
+      document.querySelectorAll("[data-gc-today-box]").forEach(function(e){ e.hidden=false; });
+    }).catch(function(){});
 })();
 /* ---------- 安裝成 App（PWA） ---------- */
 (()=>{
