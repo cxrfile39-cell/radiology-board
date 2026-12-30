@@ -1,6 +1,6 @@
 # 內容來源檔（上半）：每一條 = (文字, "來源代號 來源代號")；純數字為 PMID，W_ 開頭為網頁／法規
 CH = []
-def chap(id, name, note, secs): CH.append(dict(id=id, name=name, note=note, secs=secs))
+def chap(id, name, note, secs, link=None): CH.append(dict(id=id, name=name, note=note, secs=secs, link=link))  # link=("文字", "https://…")：章首的外部延伸閱讀連結
 def T(head, rows, refs, cap=""): return dict(t="table", head=head, rows=rows, refs=refs.split(), cap=cap)
 
 chap("upd", "近兩年指引更新 Guideline & consensus update", "2024-12-28 to 2026-12-28 · guidelines, consensus statements and society recommendations only", [

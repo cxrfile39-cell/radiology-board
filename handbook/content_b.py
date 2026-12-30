@@ -540,7 +540,7 @@ chap("pe", "小兒影像 Pediatric", "", [
  ]),
 ])
 
-chap("br", "乳房影像 Breast", "", [
+chap("br", "乳房影像 Breast", "", link=("📖 乳房影像重點整理（Breast Board）", "https://cxrfile39-cell.github.io/breast-board/handbook/"), secs=[
  ("Screening and density", [
   ("Taiwan: screening since 2004, currently biennial mammography for women aged 40–74.", "40736408"),
   ("Taiwan data: about 4–5 cancers per 1000 screens; recall rate fell from 9.90% to 8.15%.", "40736408"),

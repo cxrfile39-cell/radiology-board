@@ -60,7 +60,9 @@ for c in CH:
     subs = "".join(f'<a href="#{c["id"]}-s{k}">{e(x[0])}</a>' for k, x in enumerate(c["secs"], 1))
     nav.append(f'<details data-c="{c["id"]}"><summary><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></summary>{subs}</details>')
     sn = 0
-    b = [f'<section class="ch" id="{c["id"]}"><header><h2>{e(c["name"])}</h2>' + (f'<div class="ex tx">{e(c["note"])}</div>' if c["note"] else "") + "</header>"]
+    lk = c.get("link")
+    lkh = (f'<a class="xl" href="{e(lk[1])}" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;padding:4px 10px;border:1px solid currentColor;border-radius:8px;font-size:.92em;text-decoration:none">{e(lk[0])} ↗</a>' if lk else "")
+    b = [f'<section class="ch" id="{c["id"]}"><header><h2>{e(c["name"])}</h2>' + (f'<div class="ex tx">{e(c["note"])}</div>' if c["note"] else "") + lkh + "</header>"]
     k = 0
     for title, items in c["secs"]:
         sn += 1
@@ -95,7 +97,7 @@ m += [f"- [{c['name']}](#{c['id']})" for c in CH] + ["- [參考文獻](#refs)", 
 def mr(refs): return " " + "".join(f"[[{num[r]}]](#r{num[r]})" for r in refs)
 esc = lambda s: s.replace("|", "\\|").replace("<", "&lt;").replace("~", "\\~")
 for c in CH:
-    m += [f'<a id="{c["id"]}"></a>', "", f"## {c['name']}", ""] + ([f"*{c['note']}*", ""] if c["note"] else [])
+    m += [f'<a id="{c["id"]}"></a>', "", f"## {c['name']}", ""] + ([f"*{c['note']}*", ""] if c["note"] else []) + ([f"[{c['link'][0]}]({c['link'][1]})", ""] if c.get("link") else [])
     for title, items in c["secs"]:
         m += [f"### {title}", ""]
         for i in items:
