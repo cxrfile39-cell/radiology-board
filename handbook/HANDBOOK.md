@@ -8,6 +8,7 @@
 
 - [近兩年指引更新 Guideline & consensus update](#upd)
 - [放射物理與輻射防護 Physics, radiobiology & protection](#rp)
+  - [🧲 MRI 原理重點整理（MRI Board） ↗](https://cxrfile39-cell.github.io/mri-board/)
 - [對比劑 Contrast media](#cm)
 - [神經影像 Neuroradiology](#nr)
   - [🧠 神經影像重點整理（Neuro Board） ↗](https://cxrfile39-cell.github.io/neuro-hn-msk-board/handbook/neuro.html)
@@ -105,6 +106,8 @@ Details in each chapter [[1]](#r1)[[2]](#r2)[[3]](#r3)[[4]](#r4)[[5]](#r5)[[6]](
 <a id="rp"></a>
 
 ## 放射物理與輻射防護 Physics, radiobiology & protection
+
+[🧲 MRI 原理重點整理（MRI Board）](https://cxrfile39-cell.github.io/mri-board/)
 
 ### X-ray production and fluoroscopy
 

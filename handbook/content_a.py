@@ -56,7 +56,7 @@ chap("upd", "近兩年指引更新 Guideline & consensus update", "2024-12-28 to
  ]),
 ])
 
-chap("rp", "放射物理與輻射防護 Physics, radiobiology & protection", "", [
+chap("rp", "放射物理與輻射防護 Physics, radiobiology & protection", "", link=("🧲 MRI 原理重點整理（MRI Board）", "https://cxrfile39-cell.github.io/mri-board/"), secs=[
  ("X-ray production and fluoroscopy", [
   ("X-rays arise from bremsstrahlung (continuous spectrum) and characteristic radiation (narrow energy bands).", "9225393"),
   ("X-ray quantity is proportional to kVp², tube current, exposure time and anode atomic number, and falls with distance². Filtration and waveform also matter.", "9225393"),
