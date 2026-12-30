@@ -24,7 +24,7 @@
   - [🦴 骨骼肌肉影像重點整理（MSK Board） ↗](https://cxrfile39-cell.github.io/neuro-hn-msk-board/handbook/msk.html)
 - [小兒影像 Pediatric](#pe)
 - [乳房影像 Breast](#br)
-  - [📖 乳房影像重點整理（Breast Board） ↗](https://cxrfile39-cell.github.io/breast-board/handbook/)
+  - [🎗️ 乳房影像重點整理（Breast Board） ↗](https://cxrfile39-cell.github.io/breast-board/handbook/)
 - [超音波 Ultrasound](#us)
 - [介入放射 Interventional radiology](#ir)
 - [核醫與腫瘤療效評估 Nuclear medicine & oncologic response](#nm)
@@ -2086,7 +2086,7 @@ Respiratory distress in the newborn [[459]](#r459)
 
 ## 乳房影像 Breast
 
-[📖 乳房影像重點整理（Breast Board）](https://cxrfile39-cell.github.io/breast-board/handbook/)
+[🎗️ 乳房影像重點整理（Breast Board）](https://cxrfile39-cell.github.io/breast-board/handbook/)
 
 ### Screening and density
 
