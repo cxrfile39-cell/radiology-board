@@ -272,7 +272,7 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
  ]),
 ])
 
-chap("ms", "骨骼肌肉影像 Musculoskeletal", "", [
+chap("ms", "骨骼肌肉影像 Musculoskeletal", "", link=("🦴 骨骼肌肉影像重點整理（MSK Board）", "https://cxrfile39-cell.github.io/neuro-hn-msk-board/handbook/msk.html"), secs=[
  ("Bone lesions and marrow", [
   T(["Bone-RADS (SSR)", "Recommendation"], [["1", "Leave alone (e.g. enostosis, nonossifying fibroma)"], ["2", "Different imaging modality"], ["3", "Follow-up imaging"], ["4", "Biopsy and/or oncologic referral"]], "35344076", "Incidental solitary bone lesion on CT or MRI in adults"),
   ("Chemical shift MRI: >20% signal drop on opposed phase favors benign; ≤20% is indeterminate.", "35344076"),

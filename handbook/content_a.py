@@ -224,7 +224,7 @@ chap("cm", "對比劑 Contrast media", "", [
  ]),
 ])
 
-chap("nr", "神經影像 Neuroradiology", "", [
+chap("nr", "神經影像 Neuroradiology", "", link=("🧠 神經影像重點整理（Neuro Board）", "https://cxrfile39-cell.github.io/neuro-hn-msk-board/handbook/neuro.html"), secs=[
  ("Ischemic stroke", [
   ("ASPECTS: 10 points for 10 MCA regions — caudate, lentiform nucleus, internal capsule, insula and cortical M1–M6.", "28127292"),
   ("Score at two levels, ganglionic and supraganglionic, reviewing all sections.", "28127292"),
@@ -379,7 +379,7 @@ chap("nr", "神經影像 Neuroradiology", "", [
  ]),
 ])
 
-chap("hn", "頭頸影像 Head & neck", "", [
+chap("hn", "頭頸影像 Head & neck", "", link=("👂 頭頸影像重點整理（Head & Neck Board）", "https://cxrfile39-cell.github.io/neuro-hn-msk-board/handbook/hn.html"), secs=[
  ("Pharynx and larynx", [
   ("Nasopharyngeal carcinoma most often arises in the fossa of Rosenmüller and tends to extend up to the skull base.", "21161030"),
   ("Metastatic node by MRI short axis: lateral retropharyngeal ≥5 mm, jugulodigastric ≥11 mm, other neck nodes ≥10 mm. Necrosis or extracapsular spread counts whatever the size.", "21161030"),
