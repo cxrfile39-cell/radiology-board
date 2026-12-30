@@ -58,7 +58,8 @@ def chips(refs):
 nav, body = [], []
 for c in CH:
     subs = "".join(f'<a href="#{c["id"]}-s{k}">{e(x[0])}</a>' for k, x in enumerate(c["secs"], 1))
-    nav.append(f'<details data-c="{c["id"]}"><summary><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></summary>{subs}</details>')
+    nav.append(f'<details data-c="{c["id"]}"><summary><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></summary>{subs}</details>'
+               + (f'<a class="xl" href="{e(c["link"][1])}" target="_blank" rel="noopener" style="display:block;margin:2px 0 8px 14px;font-size:.9em;font-weight:600">{e(c["link"][0])} ↗</a>' if c.get("link") else ""))
     sn = 0
     lk = c.get("link")
     lkh = (f'<a class="xl" href="{e(lk[1])}" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;padding:4px 10px;border:1px solid currentColor;border-radius:8px;font-size:.92em;text-decoration:none">{e(lk[0])} ↗</a>' if lk else "")
@@ -93,7 +94,10 @@ for a, v in {"{{NAV}}": "".join(nav), "{{BODY}}": "".join(body), "{{REFS}}": "".
 # ---------- Markdown ----------
 m = ["# 放射影像重點筆記", "", f"更新：{UPDATED}　內容 {n_items} 條、來源 {len(order)} 筆。此檔由 `build.py` 產生，請改 `content_a.py`／`content_b.py`。", "",
      "個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。", "", "## 目錄", ""]
-m += [f"- [{c['name']}](#{c['id']})" for c in CH] + ["- [參考文獻](#refs)", ""]
+for c in CH:
+    m.append(f"- [{c['name']}](#{c['id']})")
+    if c.get("link"): m.append(f"  - [{c['link'][0]} ↗]({c['link'][1]})")
+m += ["- [參考文獻](#refs)", ""]
 def mr(refs): return " " + "".join(f"[[{num[r]}]](#r{num[r]})" for r in refs)
 esc = lambda s: s.replace("|", "\\|").replace("<", "&lt;").replace("~", "\\~")
 for c in CH:

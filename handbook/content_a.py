@@ -467,7 +467,7 @@ chap("hn", "頭頸影像 Head & neck", "", [
  ]),
 ])
 
-chap("ch", "胸腔影像 Chest", "", [
+chap("ch", "胸腔影像 Chest", "", link=("📖 心肺影像重點整理（Heart-Lung Board）", "https://cxrfile39-cell.github.io/heart-lung-board/handbook/"), secs=[
  ("Pulmonary nodules", [
   T(["Fleischner 2017, single nodule", "<6 mm", "6–8 mm", ">8 mm"], [
    ["Solid, low risk", "No routine follow-up", "CT at 6–12 months, then consider 18–24 months", "Consider CT at 3 months, PET/CT or biopsy"],
@@ -622,7 +622,7 @@ chap("ch", "胸腔影像 Chest", "", [
  ]),
 ])
 
-chap("cv", "心臟血管影像 Cardiovascular", "", [
+chap("cv", "心臟血管影像 Cardiovascular", "", link=("📖 心肺影像重點整理（Heart-Lung Board）", "https://cxrfile39-cell.github.io/heart-lung-board/handbook/"), secs=[
  ("Coronary CT", [
   T(["CAD-RADS", "Stenosis"], [["0", "No plaque or stenosis"], ["1", "1–24%"], ["2", "25–49%"], ["3", "50–69%"], ["4A", "70–99%"], ["4B", "Left main ≥50% or three-vessel ≥70%"], ["5", "Total occlusion"]], "39532741 38453814"),
   ("CAD-RADS 2.0 adds plaque burden P1–P4. Modifiers: N (non-diagnostic), S (stent), G (graft), HRP (high-risk plaque), I (ischemia), E (exception).", "36339062 | 38453814 W_cad"),
