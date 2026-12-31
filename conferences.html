@@ -119,7 +119,7 @@ function render(){
   $("#past").checked=st.past;
   const q=st.q.toLowerCase();
   let rows=D.items.map((it,i)=>({it,i,s:status(it)})).filter(({it,s})=>
-    (!st.cats.size||it.c.some(c=>st.cats.has(c)))&&(!st.reg||region(it.ctry)===st.reg)&&(st.past||s.k!=="past")&&
+    (!st.cats.size||it.c.some(c=>st.cats.has(c)))&&(!st.reg||(it.rg||region(it.ctry))===st.reg)&&(st.past||s.k!=="past")&&
     (!q||[it.n,it.f,it.city,it.ctry,it.v].join(" ").toLowerCase().includes(q)));
   const key=it=>it.s?it.s.slice(0,7):"9999";
   rows.sort((x,y)=>(x.it.s||"9999").localeCompare(y.it.s||"9999"));
@@ -127,7 +127,7 @@ function render(){
   for(const {it,i,s} of rows){
     const m=key(it);
     if(m!==cur){cur=m;h+=`<div class="mon">${m==="9999"?"日期未公布":m.slice(0,4)+" 年 "+(+m.slice(5))+" 月"}</div>`}
-    const place=[it.city,it.ctry].filter(Boolean).join("・")||"地點未公布";
+    const place=[it.city,it.ctry].filter(Boolean).join("・")||(it.rg==="as"?"亞洲・地點未公布":"地點未公布");
     h+=`<div class="card ${s.k}">${dateHTML(it)}
       <div class="body"><div class="nm">${it.u?`<a href="${esc(it.u)}" target="_blank" rel="noopener">${esc(it.n)}</a>`:esc(it.n)}</div>
       <div class="fl">${esc(it.f)}</div>
