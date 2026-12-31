@@ -1,5 +1,5 @@
 // 讓網站可「安裝」成 App：先上網抓最新內容，離線時才用上次的備份。
-const CACHE = "radboard-v2";
+const CACHE = "radboard-v3";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", e => {
