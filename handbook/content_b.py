@@ -67,7 +67,8 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
   ("C-RADS 2023: new C2b (masslike diverticular stricture, likely benign); E1 and E2 merged.", "38289209"),
  ]),
  ("Rectal cancer MRI", [
-  T(["Stage", "Extension into mesorectal fat"], [["T3a", "<1 mm"], ["T3b", "1–5 mm"], ["T3c", "5–15 mm"], ["T3d", ">15 mm"], ["T4a", "Peritoneum"], ["T4b", "Adjacent organs"]], "32880782"),
+  T(["Stage", "Extension into mesorectal fat"], [["T3a", "<1 mm"], ["T3b", "1–5 mm"], ["T3c", "5–15 mm"], ["T3d", ">15 mm"], ["T4a", "Peritoneum"], ["T4b", "Adjacent organs"]], "32880782", "MRI subgroups of T3; TNM itself does not divide T3 by millimeters"),
+  T(["Rectal TNM, UICC ninth edition", "Definition"], [["T1 / T2", "Submucosa / muscularis propria"], ["T3", "Through muscularis propria into perirectal tissue"], ["N1a / N1b / N1c", "1 node / 2–3 nodes / tumor deposits without nodal metastasis"], ["N2a / N2b", "4–6 / ≥7 nodes"], ["M1a / M1b / M1c", "One organ / more than one organ / peritoneum"]], "W_t9crc W_t9upd", "Unchanged from the eighth edition"),
   ("Do not rely on node size alone: about 48% of positive nodes are ≤5 mm.", "32880782"),
   ("EMVI independently predicts local recurrence, distant metastasis and worse survival; MRI sensitivity 62%, specificity 88%.", "32880782"),
   ("Circumferential resection margin: shortest distance from tumor to mesorectal fascia on high-resolution T2WI perpendicular to the tumor axis.", "32880782"),
@@ -94,8 +95,26 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
  ("Perianal fistula", [
   ("Parks classification: intersphincteric, transsphincteric, suprasphincteric, extrasphincteric. Active tracts and abscesses are bright on T2WI against dark muscle.", "22933919"),
  ]),
+ ("Esophageal cancer TNM, UICC ninth edition", [
+  T(["Category", "Definition"], [
+   ["T1a", "Lamina propria or muscularis mucosae"],
+   ["T1b", "Submucosa"],
+   ["T2", "Muscularis propria"],
+   ["T3", "Adventitia, including fat around the esophagus"],
+   ["T4a", "Pleura, pericardium, azygos vein, diaphragm or peritoneum"],
+   ["T4b", "Other structures such as aorta, vertebral body or trachea"],
+   ["N1 / N2 / N3", "1–2 / 3–6 / ≥7 regional nodes"]], "W_t9eso"),
+  ("Regional nodes include celiac and neck paraesophageal nodes, but not supraclavicular nodes.", "W_t9rcp"),
+  T(["Clinical stage", "Squamous cell carcinoma", "Adenocarcinoma"], [
+   ["I", "T1 N0–1", "T1 N0"],
+   ["II", "T2 N0–1; T3 N0", "IIA: T1 N1; IIB: T2 N0"],
+   ["III", "T1–2 N2; T3 N1–2", "T2 N1; T3–T4a N0–1"],
+   ["IVA", "T4 N0–2; any N3", "T1–T4a N2; T4b N0–2; any N3"],
+   ["IVB", "M1", "M1"]], "W_t9eso"),
+  ("UICC recommends its ninth edition from January 2026. The 2026 AJCC list still keeps the eighth edition for esophagus, so state which system you report.", "W_uicc9 | W_ajcc26"),
+  ("Junction tumors (eighth-edition rule; ninth-edition wording not verified): Siewert 1 and 2 are staged as esophageal cancer, Siewert 3 (epicenter 2–5 cm into the stomach) as gastric cancer.", "35671095"),
+ ]),
  ("Esophagus, small bowel and spleen", [
-  T(["Esophageal cancer T stage", "Invades"], [["T1a / T1b", "Mucosa / submucosa"], ["T2", "Muscularis propria"], ["T3", "Adventitia"], ["T4a", "Pleura, pericardium, azygos vein, diaphragm, peritoneum"], ["T4b", "Aorta, vertebral body, airway"]], "35671095"),
   ("Small bowel obstruction on US: loop ≥2.5 cm (outer wall to outer wall) with abnormal peristalsis. Wall and fold changes and free fluid are used for staging.", "33808245"),
   ("Hypodense splenic lesion: hemangioma is the commonest benign tumor, lymphoma the commonest malignant one. Heterogeneous enhancement in the arterial phase is normal.", "23208585"),
   ("Splenic torsion: whorled pedicle. Subcapsular hematoma is linked to delayed rupture.", "26883137"),
@@ -197,8 +216,10 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
   ("Endometrioma: T2 shading, from high iron and protein after repeated bleeding.", "29450853"),
   ("Pelvic endometriosis MRI should include fat-suppressed T1WI to detect hemorrhagic cysts.", "27921160"),
   T(["Endometrial cancer FIGO 2023", "Definition"], [["IA1", "Nonaggressive histology, limited to polyp or endometrium"], ["IA2", "Nonaggressive, <50% myometrium, no or focal LVSI"], ["IA3", "Low grade, limited to uterus and ovary"], ["IB", "Nonaggressive, ≥50% myometrium"], ["IC", "Aggressive histology, no myometrial invasion"]], "37337978 38791948"),
+  ("FIGO 2023 is not TNM. The UICC ninth edition left endometrial TNM unchanged, so name the system you report.", "37337978 | W_t9upd"),
   ("FIGO 2023 adds molecular class: POLE-mutated has better prognosis; p53-abnormal has the worst recurrence-free survival.", "38791948"),
   T(["Cervical cancer FIGO 2018", "Definition"], [["IB1", "≥5 mm and <2 cm"], ["IB2", "2 to <4 cm"], ["IB3", "≥4 cm"], ["IIIC1", "Pelvic nodal metastasis"], ["IIIC2", "Para-aortic nodal metastasis"]], "30656645"),
+  ("Cervical TNM, UICC ninth edition: T category and stage were revised to follow FIGO staging.", "W_t9upd"),
   ("Cervical cancer stage may be assigned by imaging (r) or pathology (p); note which.", "30656645"),
   ("Placenta accreta spectrum: MRI best at 24–30 weeks; intraplacental dark T2 bands, placental or uterine bulge. Main risk factors: placenta previa and prior cesarean.", "33169550"),
  ]),
@@ -263,7 +284,8 @@ chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
  ]),
  ("Penile cancer", [
   ("MRI: infiltrating mass, hypointense to the corpora on T1 and T2. Small-field T2 images are most important for local staging.", "35054337"),
-  ("T2: corpus spongiosum. T3: corpus cavernosum. T4: scrotum, prostate or pubic bone.", "35054337"),
+  ("TNM ninth edition (UICC): T2 is corpus spongiosum, T3 is corpus cavernosum and T4 is other adjacent structures. T4 examples are scrotum, prostate and pubic bone.", "W_t9pen | 35054337"),
+  ("Clinical N3: a fixed inguinal nodal mass or pelvic lymphadenopathy.", "W_t9pen"),
   ("Spread is stepwise: superficial inguinal, deep inguinal, then pelvic nodes.", "35054337"),
  ]),
  ("Penile trauma", [

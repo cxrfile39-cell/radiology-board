@@ -547,9 +547,35 @@ chap("ch", "胸腔影像 Chest", "", link=("🫁 肺臟影像重點整理（Hear
   ("Bronchiectasis CT technique: slices ≤1 mm, typically without IV contrast; contrast may be warranted for suspected vascular complications such as hemoptysis. MRI can be considered in younger patients.", "43194622"),
   ("Upper-lobe bronchiectasis: cystic fibrosis, sarcoidosis, post-tuberculous or radiation fibrosis. Central bronchiectasis with high-attenuation mucus suggests ABPA.", "31508157"),
  ]),
- ("Lung cancer staging (TNM 9th edition)", [
-  T(["T by size (unchanged from 8th)", "Diameter"], [["T1a / T1b / T1c", "≤1 / >1–2 / >2–3 cm"], ["T2a / T2b", ">3–4 / >4–5 cm"], ["T3", ">5–7 cm"], ["T4", ">7 cm"]], "38070600", "Part-solid lesion: use only the solid or invasive part"),
-  ("New in the 9th edition: N2 is split into N2a (single station) and N2b (multiple stations), because prognosis differs.", "37866624"),
+ ("Lung cancer TNM, ninth edition", [
+  T(["T by size (unchanged from 8th)", "Diameter"], [
+   ["T1a / T1b / T1c", "≤1 / >1–2 / >2–3 cm"],
+   ["T2a / T2b", ">3–4 / >4–5 cm"],
+   ["T3", ">5–7 cm"],
+   ["T4", ">7 cm"]], "38070600", "Part-solid lesion: use only the solid or invasive part"),
+  ("T categories are unchanged. N2 is split into N2a (single station) and N2b (multiple stations).", "38070600 | 37866624"),
+  ("M1c is split into M1c1 (one organ system) and M1c2 (multiple organ systems); both stay in stage IVB.", "38447919"),
+  T(["M0", "N0", "N1", "N2a", "N2b", "N3"], [
+   ["T1", "IA", "IIA", "IIB", "IIIA", "IIIB"],
+   ["T2a", "IB", "IIB", "IIIA", "IIIB", "IIIB"],
+   ["T2b", "IIA", "IIB", "IIIA", "IIIB", "IIIB"],
+   ["T3", "IIB", "IIIA", "IIIA", "IIIB", "IIIC"],
+   ["T4", "IIIA", "IIIA", "IIIB", "IIIB", "IIIC"]], "W_t9lung 38447919", "Stage groups. T1N0: IA1, IA2, IA3 for T1a, T1b, T1c. M1a–b: IVA. M1c: IVB"),
+  T(["Category", "Invasion or nodules"], [
+   ["T3", "Chest wall, parietal pleura, pericardium, phrenic nerve, azygos vein, T1–T2 roots or stellate ganglion; nodule in the same lobe"],
+   ["T4", "Mediastinum, trachea, carina, esophagus, diaphragm, heart, great vessels, recurrent laryngeal nerve, spine or brachial plexus; nodule in another ipsilateral lobe"]], "W_t9lung"),
+ ]),
+ ("Pleural mesothelioma TNM, ninth edition", [
+  ("Tumor size enters the T category for the first time; N and M are unchanged.", "41165441"),
+  T(["Clinical T", "Psum", "Other features"], [
+   ["T1", "≤12 mm", "No fissure involvement (Fmax ≤5 mm)"],
+   ["T2", ">12–30 mm, or ≤12 mm with a feature", "Fmax >5 mm, mediastinal fat invasion or one chest wall focus"],
+   ["T3", ">30 mm", "With or without the T2 features"],
+   ["T4", "Any", "Rib, diffuse chest wall, mediastinal organs, or through the diaphragm or pericardium"]], "40956163 W_t9meso"),
+  ("Psum adds the thickest pleura in the upper, middle and lower thirds, measured perpendicular to the chest wall on axial images. The dividing levels are the top of the aortic arch and the first left atrial image.", "40956163 | 40956163"),
+  ("Fmax is the thickest fissural tumor on sagittal reformats. Effusion does not count toward T.", "40956163 | 40956163"),
+  T(["Stage", "TNM"], [
+   ["I", "T1 N0"], ["II", "T1 N1 or T2 N0"], ["IIIA", "T1 N2, T2 N1–2 or T3 any N"], ["IIIB", "T4 any N"], ["IV", "M1"]], "W_t9meso", "N1: ipsilateral intrathoracic nodes. N2: contralateral or supraclavicular nodes"),
  ]),
  ("Pleura", [
   ("Empyema on CT: pleural enhancement was the most sensitive sign (84%), then thickening (68%), loculation (52%) and fat stranding (39%).", "35049844"),
@@ -615,10 +641,17 @@ chap("ch", "胸腔影像 Chest", "", link=("🫁 肺臟影像重點整理（Hear
   ("Thymoma often spreads to the pleura; nodal and distant metastases are infrequent.", "39161582"),
   ("Chemical shift MRI helps confirm thymic hyperplasia by showing fat when CT is inconclusive.", "39161582"),
  ]),
- ("Thymic tumor TNM: 9th edition T category", [
-  T(["T", "Invasion"], [["T1a", "≤5 cm; thymus, mediastinal fat or mediastinal pleura"], ["T1b", ">5 cm; same structures"], ["T2", "Pericardium, lung or phrenic nerve"], ["T3", "Brachiocephalic vein, superior vena cava, chest wall, extrapericardial pulmonary vessels"], ["T4", "Unchanged from the 8th edition; includes aorta and arch vessels"]], "38276116", "Proposed 9th edition T category for thymic epithelial tumors"),
+ ("Thymic tumor TNM, ninth edition", [
+  T(["T", "Invasion"], [
+   ["T1a", "≤5 cm; thymus or mediastinal pleura"],
+   ["T1b", ">5 cm; same structures"],
+   ["T2", "Pericardium, lung or phrenic nerve"],
+   ["T3", "Brachiocephalic vein, superior vena cava, chest wall, extrapericardial pulmonary vessels"],
+   ["T4", "Aorta, arch vessels, intrapericardial pulmonary vessels, myocardium, trachea or esophagus"]], "W_t9thym 41128665", "Effective January 2025 (AJCC)"),
   ("Main changes: size (5 cm) now matters within T1, and lung or phrenic nerve invasion moved from T3 to T2.", "38276116"),
   ("N1: anterior (perithymic) nodes. N2: deep cervical or thoracic nodes.", "38276116"),
+  T(["Stage", "TNM"], [
+   ["I", "T1 N0"], ["II", "T2 N0"], ["IIIA / IIIB", "T3 N0 / T4 N0"], ["IVA", "N1, or M1a (pleural or pericardial nodules)"], ["IVB", "N2, or M1b (lung nodules or distant)"]], "W_t9thym"),
  ]),
 ])
 
