@@ -131,7 +131,7 @@ const KL={pn:"面板",hb:"筆記",st:"分站",sp:"",sy:"每週同步",tl:"工具
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function li([t,n,u,d,kids]){
   const ext=u&&/^https?:/.test(u)&&!u.startsWith(location.origin+"/radiology-board");
-  const name=u?`<a class="lk" href="${esc(u)}"${ext?' target="_blank" rel="noopener"':''}>${esc(n)}${ext?" ↗":""}</a>`:`<span>${esc(n)}</span>`;
+  const name=u?`<a class="lk" href="${esc(u)}">${esc(n)}${ext?" ↗":""}</a>`:`<span>${esc(n)}</span>`;
   const tag=KL[t]?`<span class="k ${t}">${KL[t]}</span>`:"";
   const has=kids&&kids.length;
   return `<li class="${t==="g"?"grp":t==="st"?"site":""}"><span class="nd">${has?'<button class="tg" aria-label="展開或收合">▾</button>':""}${tag}${name}${d?`<span class="ds">${esc(d)}</span>`:""}</span>${has?`<ul>${kids.map(li).join("")}</ul>`:""}</li>`;
@@ -143,7 +143,13 @@ tree.addEventListener("click",e=>{const b=e.target.closest(".tg");if(!b)return;c
 const all=()=>tree.querySelectorAll("li");
 document.getElementById("ex").onclick=()=>all().forEach(l=>setOpen(l,true));
 document.getElementById("co").onclick=()=>all().forEach(l=>setOpen(l,!l.classList.contains("grp")));
-document.getElementById("co").click();
+/* 點進其他頁時記住展開狀態與捲動位置，回來時還原；目標頁顯示「回網站地圖」鍵（backbtn.js） */
+let st=null;try{st=JSON.parse(sessionStorage.getItem("rb_sm_state")||"null");sessionStorage.removeItem("rb_from_sm")}catch(e){}
+if(st&&st.open){const L=[...all()];L.forEach((l,i)=>setOpen(l,st.open.includes(i)));requestAnimationFrame(()=>scrollTo(0,st.y||0))}
+else document.getElementById("co").click();
+document.addEventListener("click",e=>{const a=e.target.closest("a.lk");if(!a)return;
+  try{const L=[...all()];sessionStorage.setItem("rb_sm_state",JSON.stringify({open:L.map((l,i)=>{const u=l.querySelector(":scope>ul");return u&&!u.classList.contains("hide")?i:-1}).filter(i=>i>=0),y:scrollY}));
+  sessionStorage.setItem("rb_from_sm","1")}catch(_){}});
 const orig=new Map();
 document.getElementById("q").addEventListener("input",e=>{
   const q=e.target.value.trim().toLowerCase();

@@ -686,5 +686,6 @@ Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.jso
   if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
 }
 </script>
+<script src="backbtn.js"></script>
 </body>
 </html>

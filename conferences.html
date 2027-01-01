@@ -151,5 +151,6 @@ fetch("conferences.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;
   $("#foot").innerHTML=`每週一由排程查核各學會官網並更新。標「待官網確認」者日期或地點來自會議列表網站，出發或投稿前請以官網為準。<br>${esc(d.note||"")}`;
   render()}).catch(()=>{$("#list").innerHTML=`<div class="empty">讀取失敗，請重新整理</div>`});
 </script>
+<script src="backbtn.js"></script>
 </body>
 </html>
