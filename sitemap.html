@@ -38,6 +38,11 @@ main{max-width:980px;margin:0 auto;padding:14px 18px 60px}
 .hd .ct{margin-left:auto;font:400 11.5px "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap}
 .bd{border-top:1px solid var(--line);padding:4px 13px 10px}
 .br.closed .bd{display:none}
+/* 收合時仍顯示分站捷徑 */
+.qs{display:none;flex-wrap:wrap;gap:6px;padding:0 13px 10px 33px}
+.br.closed .qs{display:flex}
+.qs a{border:1px solid color-mix(in srgb,var(--sub) 45%,transparent);background:color-mix(in srgb,var(--sub) 7%,var(--panel));color:var(--ink);border-radius:999px;padding:2px 10px;font-size:12.5px;text-decoration:none}
+.qs a::before{content:"分站 ";color:var(--sub);font:11px "IBM Plex Mono",monospace}
 /* 固定列：面板／筆記／分站 */
 .row{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:7px 0;align-items:start}
 .row+.row{border-top:1px dashed var(--line)}
@@ -76,6 +81,8 @@ mark{background:color-mix(in srgb,var(--acc2) 35%,transparent);color:inherit;bor
   .hd{flex-wrap:wrap;padding:10px 11px;row-gap:2px}
   .hd .ct{flex-basis:100%;margin-left:20px}
   .bd{padding:4px 10px 10px}
+  .qs{padding:0 11px 10px 31px}
+  .qs a{padding:5px 11px;font-size:13px}
   a.ch{padding:6px 12px;font-size:13px;line-height:1.35}
   .chips{gap:7px}
   .site{padding:9px 10px}
@@ -168,7 +175,7 @@ function branch(b,k){
     b.t&&`<div class="row"><span class="lb tl">工具</span><div class="chips">${b.t.map(([t,u])=>A(t,u)).join("")}</div></div>`,
     b.see&&`<div class="see">另見：${esc(b.see)}</div>`].filter(Boolean).join("");
   const tags=[b.p&&`${b.p.length} 面板`,b.h&&`${b.h.length} 筆記`,b.s&&`${b.s.length} 分站`].filter(Boolean).join(" · ");
-  return `<div class="br"><div class="card"><button class="hd"><span class="ar">▾</span><span class="nm"><span>${b.i} ${esc(b.n.split(" ")[0])}</span>${b.n.includes(" ")?`<span class="en">${esc(b.n.slice(b.n.indexOf(" ")+1))}</span>`:""}</span><span class="ct">${tags}</span></button><div class="bd">${rows}</div></div></div>`;
+  return `<div class="br"><div class="card"><button class="hd"><span class="ar">▾</span><span class="nm"><span>${b.i} ${esc(b.n.split(" ")[0])}</span>${b.n.includes(" ")?`<span class="en">${esc(b.n.slice(b.n.indexOf(" ")+1))}</span>`:""}</span><span class="ct">${tags}</span></button>${b.s?`<div class="qs">${b.s.map(s=>`<a href="${esc(s.u)}">${esc(s.n.replace(/^[^\x00-\x7F\u4e00-\u9fff]+\s/u,""))} ↗</a>`).join("")}</div>`:""}<div class="bd">${rows}</div></div></div>`;
 }
 const tree=document.getElementById("tree");
 tree.innerHTML=B.map(branch).join("");
