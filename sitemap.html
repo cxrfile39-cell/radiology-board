@@ -116,7 +116,7 @@ mark{background:color-mix(in srgb,var(--acc2) 35%,transparent);color:inherit;bor
 </main>
 <script>
 const G="https://cxrfile39-cell.github.io/";
-const BL=G+"breast-board/",HL=G+"heart-lung-board/",NM=G+"neuro-hn-msk-board/",MRI=G+"mri-board/";
+const BL=G+"breast-board/",HL=G+"heart-lung-board/",NM=G+"neuro-hn-msk-board/",MRI=G+"mri-board/",AG=G+"abd-gugyn-board/";
 /* 每個分支：p 面板 [子群組, 名稱, id]、all 整類、h 筆記 [名稱, 章代號]、s 分站、t 工具、see 另見 */
 const B=[
  {i:"🧠",n:"神經放射 Neuroradiology",p:[["","Brain","neuro"],["","Spine","spine"],["","Head & Neck","hn"],["","Thyroid（屬 H&N）","thyroid"]],
@@ -128,7 +128,8 @@ const B=[
   s:[{n:"Heart & Lung Board",u:HL,d:"心臟、肺臟的內科、外科、放射",pg:[["🫀 心臟筆記",HL+"handbook/heart.html"],["🫁 肺臟筆記",HL+"handbook/lung.html"],["💊 健保給付",HL+"nhi.html"],["🗓 心肺國際會議",HL+"meetings.html"]],sy:"心臟血管影像 → 心臟筆記；胸腔影像 → 肺臟筆記",xr:[["心臟 MRI 章節 → MRI 原理教室「心臟 MRI」",MRI+"#cardiac"]]},
      {n:"Breast Board",u:BL,d:"乳房外科、腫瘤、放射",pg:[["🎗️ 乳房筆記",BL+"handbook/"],["💊 健保給付",BL+"nhi.html"]],sy:"乳房影像 → 乳房筆記",xr:[["乳房腫瘤面板 → 血液腫瘤每週期刊（乳癌篩選）",G+"hemaonco/?tab=asco&cats=asco0%2Casco1"]]}]},
  {i:"🫃",n:"腹部 Abdominal",p:[["GI","Liver / Biliary","abd"],["GI","Pancreas","pancreas"],["GI","Spleen","spleen"],["GI","GI Tract / Abdomen","gitract"],["GU","Genitourinary","gu"],["GU","Prostate","prostate"],["GYN","GYN / Women's","women"]],
-  all:"abd,pancreas,spleen,gitract,gu,prostate,women",h:[["腸胃與肝膽胰影像","gi"],["泌尿生殖與婦科影像","gu"]]},
+  all:"abd,pancreas,spleen,gitract,gu,prostate,women",h:[["腸胃與肝膽胰影像","gi"],["泌尿生殖與婦科影像","gu"]],
+  s:[{n:"Abdomen & GU/GYN Board",u:AG,d:"腸胃、肝膽胰脾、泌尿、婦科的內科、外科、放射",pg:[["🫃 消化筆記",AG+"handbook/gi.html"],["🫘 泌尿婦科筆記",AG+"handbook/gu.html"],["🧲 腹部 MRI 教學",AG+"teach/abd.html"],["🧲 泌尿婦科 MRI 教學",AG+"teach/gugyn.html"],["💊 健保給付",AG+"nhi.html"],["🗓 國際會議",AG+"meetings.html"]],sy:"腸胃與肝膽胰影像 → 消化筆記；泌尿生殖與婦科影像 → 泌尿婦科筆記",xr:[["MRI 教學各章連到 MRI 原理教室",MRI]]}]},
  {i:"🦴",n:"骨骼肌肉 Musculoskeletal",p:[["","Musculoskeletal","msk"]],h:[["骨骼肌肉影像","ms"]],
   s:[{n:"Neuro · Head & Neck · MSK Board",u:NM,d:"與神經放射同一個分站",pg:[["🦴 骨骼肌肉筆記",NM+"handbook/msk.html"]],sy:"骨骼肌肉影像 → 骨骼肌肉筆記"}],
   see:"介入疼痛治療在「血管與介入」"},

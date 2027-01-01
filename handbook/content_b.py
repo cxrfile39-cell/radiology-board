@@ -1,5 +1,5 @@
 # 內容來源檔（下半）
-chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
+chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", link=("🫃 腹部影像重點整理（Abdomen Board）", "https://cxrfile39-cell.github.io/abd-gugyn-board/handbook/gi.html"), secs=[
  ("HCC and LI-RADS", [
   ("Applies to high-risk patients (cirrhosis, chronic liver disease). Not for cirrhosis from vascular disorders: Budd-Chiari, chronic portal vein occlusion, cardiac congestion, hereditary hemorrhagic telangiectasia.", "29690933 W_lr2 | 29690933 W_lr2"),
   ("Major features: nonrim APHE, nonperipheral washout, enhancing capsule, size, threshold growth.", "W_lr 29690933"),
@@ -176,7 +176,7 @@ chap("gi", "腸胃與肝膽胰影像 GI & hepatobiliary", "", [
  ]),
 ])
 
-chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", [
+chap("gu", "泌尿生殖與婦科影像 GU & gynecology", "", link=("🫘 泌尿婦科影像重點整理（GU/GYN Board）", "https://cxrfile39-cell.github.io/abd-gugyn-board/handbook/gu.html"), secs=[
  ("Kidney", [
   T(["Bosniak 2019", "Key features", "Management"], [
    ["I", "Thin wall ≤2 mm, homogeneous simple fluid (−9 to 20 HU), no septa or calcification", "No follow-up"], ["II", "Thin wall; 1–3 thin septa; or homogeneous ≥70 HU, etc.", "No follow-up"],

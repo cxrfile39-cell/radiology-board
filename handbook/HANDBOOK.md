@@ -19,7 +19,9 @@
 - [心臟血管影像 Cardiovascular](#cv)
   - [🫀 心臟影像重點整理（Heart-Lung Board） ↗](https://cxrfile39-cell.github.io/heart-lung-board/handbook/heart.html)
 - [腸胃與肝膽胰影像 GI & hepatobiliary](#gi)
+  - [🫃 腹部影像重點整理（Abdomen Board） ↗](https://cxrfile39-cell.github.io/abd-gugyn-board/handbook/gi.html)
 - [泌尿生殖與婦科影像 GU & gynecology](#gu)
+  - [🫘 泌尿婦科影像重點整理（GU/GYN Board） ↗](https://cxrfile39-cell.github.io/abd-gugyn-board/handbook/gu.html)
 - [骨骼肌肉影像 Musculoskeletal](#ms)
   - [🦴 骨骼肌肉影像重點整理（MSK Board） ↗](https://cxrfile39-cell.github.io/neuro-hn-msk-board/handbook/msk.html)
 - [小兒影像 Pediatric](#pe)
@@ -1289,6 +1291,8 @@ Ankle-brachial index [[269]](#r269)
 
 ## 腸胃與肝膽胰影像 GI & hepatobiliary
 
+[🫃 腹部影像重點整理（Abdomen Board）](https://cxrfile39-cell.github.io/abd-gugyn-board/handbook/gi.html)
+
 ### HCC and LI-RADS
 
 - Applies to high-risk patients (cirrhosis, chronic liver disease). [[273]](#r273)[[274]](#r274) Not for cirrhosis from vascular disorders: Budd-Chiari, chronic portal vein occlusion, cardiac congestion, hereditary hemorrhagic telangiectasia. [[273]](#r273)[[274]](#r274)
@@ -1579,6 +1583,8 @@ C-RADS v2023 colonic categories [[340]](#r340)
 <a id="gu"></a>
 
 ## 泌尿生殖與婦科影像 GU & gynecology
+
+[🫘 泌尿婦科影像重點整理（GU/GYN Board）](https://cxrfile39-cell.github.io/abd-gugyn-board/handbook/gu.html)
 
 ### Kidney
 
