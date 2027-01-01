@@ -181,7 +181,8 @@ const tree=document.getElementById("tree");
 tree.innerHTML=B.map(branch).join("");
 const brs=()=>[...tree.querySelectorAll(".br")];
 const setOpen=(el,o)=>{el.classList.toggle("closed",!o);el.querySelector(".ar").textContent=o?"▾":"▸"};
-const dflt=()=>brs().forEach((el,i)=>setOpen(el,i<2));
+/* 預設展開有分站的分支（神經、胸腔、腹部、骨骼肌肉、進階影像） */
+const dflt=()=>brs().forEach((el,i)=>setOpen(el,!!B[i].s));
 tree.addEventListener("click",e=>{const h=e.target.closest(".hd");if(h){const el=h.closest(".br");setOpen(el,el.classList.contains("closed"))}});
 document.getElementById("ex").onclick=()=>brs().forEach(el=>setOpen(el,true));
 document.getElementById("co").onclick=()=>brs().forEach(el=>setOpen(el,false));
