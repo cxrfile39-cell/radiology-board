@@ -1935,7 +1935,7 @@
      "o": "SAR · AJR",
      "t": "Adult Abdominal Photon-Counting CT Protocols: consensus",
      "u": "https://pubmed.ncbi.nlm.nih.gov/41060190/",
-     "p": "PV phase、多期 aortic CTA、pancreas protocol 等。",
+     "p": "PV phase、multiphase aortic CTA、pancreas protocol 等。",
      "k": "Consensus"
     },
     {
@@ -2106,7 +2106,7 @@
      "o": "QIBA",
      "t": "DWI-ADC Profile",
      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11537247",
-     "p": "QIBA DWI-ADC Profile：規範擴散加權 MRI 的掃描與 ADC 量測流程，訂出可重複性要求與品質檢查方法。",
+     "p": "QIBA DWI-ADC Profile：規範 DWI 的掃描與 ADC 量測流程，訂出可重複性要求與品質檢查方法。",
      "k": "Guideline"
     }
    ]

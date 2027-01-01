@@ -6,7 +6,7 @@
 <title>閱片出題工具</title>
 <meta name="claude:search" content="放射科住院醫師閱片測驗的出題表單。填入命題醫師、出題醫院、次專科、病史與診斷並匯入影像，即可依出題規範輸出 16:9 黑底 PowerPoint 題目與答案投影片。版面像讀片室的燈箱，題目卡旁有即時投影片預覽。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 /* VOICE: clinical, calm, exact — a reading-room tool.
    IDEA: the radiology light box: black film, yellow case label, white history line.
@@ -435,5 +435,5 @@ render();
     }).catch(function(){});
 })();
 </script>
-</body>
+<script src="../reload.js?v=1"></script></body>
 </html>

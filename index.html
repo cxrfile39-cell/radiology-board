@@ -12,7 +12,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Rad Board">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#0f1316; --panel:#161b1f; --line:#262d33; --ink:#e6e9eb; --mut:#8a959e; --dim:#5d6870;
@@ -247,6 +247,7 @@ header:not(.open) #chips{display:none}
 
 </style>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
+<style>#add,.custom button{white-space:nowrap;flex:none}</style>
 </head>
 <body>
 <header>
@@ -351,10 +352,12 @@ const PM = t => "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(t)
 const GUIDE = '(guideline[pt] OR practice guideline[pt] OR consensus[ti] OR "appropriateness criteria"[ti] OR recommendation*[ti] OR "reporting and data system"[ti] OR statement[ti])';
 const IMG = '(imaging OR radiolog* OR CT OR MRI OR ultrasound OR PET)';
 const EU = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
-let AB = null;   // abstracts.json：PMID → 摘要（首頁顯示後才在背景載入）
-const absHTML = id => { const t = AB && AB[id]; if(!t) return "";
-  const ps = t.split("\n").map(l => { const m = l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/); return m ? `<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>` : `<p>${esc(l)}</p>`; }).join("");
-  return `<details class="ab"><summary>摘要</summary><div class="abx">${ps}</div></details>`; };
+let AB = null;   // abstracts.json：PMID → 摘要（點「摘要」才載入）
+const absBody = id => { const t = AB && AB[id]; if(!t) return "<p>PubMed 未提供摘要，內容請看原文。</p>";
+  return t.split("\n").map(l => { const m = l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/); return m ? `<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>` : `<p>${esc(l)}</p>`; }).join(""); };
+const absHTML = id => id ? `<details class="ab" data-ab="${esc(id)}"><summary>摘要</summary><div class="abx">${AB?absBody(id):""}</div></details>` : "";
+let abP = null; const loadAB = () => abP ??= fetch("abstracts.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>AB=a).catch(e=>{abP=null;throw e});   /* 摘要檔很大，點「摘要」才下載 */
+document.addEventListener("toggle", e => { const d=e.target; if(!d.matches?.("details[data-ab]")||!d.open) return; const x=d.querySelector(".abx"); if(AB){x.innerHTML=absBody(d.dataset.ab);return} x.textContent="讀取摘要中…"; loadAB().then(()=>{x.innerHTML=absBody(d.dataset.ab)}).catch(()=>{x.textContent="讀取失敗，請收合後再點一次。"}); }, true);
 let FEED = null; // feed.json：GitHub Actions 每天用 NCBI API key 查好的結果（網頁本身不帶 key）
 let D = {latest:"",groups:[],gen:[],panels:[]};
 const LS = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -573,7 +576,7 @@ function render(){
   const hd=document.querySelector("header"), op=hd.classList.contains("open");
   document.getElementById("chipToggle").textContent=(op?"收起科別 ▴":"選擇科別 ▾")+"（已開 "+(state.sel.length+state.custom.length)+"）";
   {const si=document.getElementById("seim"); if(si) si.textContent=`Se ${D.groups.length} · Im ${D.panels.length}`;}
-  document.getElementById("sub").textContent = `${D.groups.length} groups · ${D.panels.length} panels · 上次更新 ${D.updated||D.latest} · 下次更新 ${nextRun()}（台北時間）`;
+  document.getElementById("sub").innerHTML = [`${D.groups.length} groups · ${D.panels.length} panels`,`上次更新 ${esc(D.updated||D.latest)}`,`下次更新 ${esc(nextRun())}（台北時間）`].map(x=>`<span style="display:inline-block">${x}</span>`).join(" · ");
   document.getElementById("chips").innerHTML = `<div class="grp"><button class="chip none" id="selNone">✕ 全不選</button></div>` + D.groups.map(([k,l])=>`<div class="grp g-${k}"><span class="gl">${esc(l)}</span><button class="chip all" data-g="${k}">全選</button>${chipsFor(k)}</div>`).join("")
     + (state.custom.length?`<div class="grp"><span class="gl">Custom</span>${state.custom.map(k=>`<button class="chip on" data-c="${esc(k)}">★ ${esc(k)}</button>`).join("")}</div>`:"");
   {const ws=WEEKS(); if(!curWeek) curWeek="cur"; document.getElementById("wk").innerHTML=ws.map((w,i)=>`<option value="${w}" ${w===curWeek?"selected":""}>${weekLabel(w,i,ws)}</option>`).join("");}
@@ -660,8 +663,8 @@ try{if(localStorage.getItem("rb_hdr")==="1")document.querySelector("header").cla
   tip.addEventListener("click",e=>{ if(e.target===tip||e.target.id==="iosTipClose") tip.hidden=true; });
 })();
 readHash();
-Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; render();
-  fetch("abstracts.json?v="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AB=a; render(); } }).catch(()=>{});}).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
+Promise.all([fetch("data.json").then(r=>r.json()), fetch("feed.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; render();
+  }).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
 </script>
 <!-- 重新整理按鈕：只在「加到主畫面」打開時出現（瀏覽器有自己的重新整理；在整合入口頁 iframe 中也不顯示） -->
 <style>
@@ -683,9 +686,9 @@ Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.jso
   const b=document.getElementById("pwaReload");
   let framed=true; try{framed=window.self!==window.top}catch(e){}
   const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
-  if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+  if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");window.hardReload?hardReload():location.reload()})}
 }
 </script>
 <script src="backbtn.js"></script>
-</body>
+<script src="nowrap.js?v=1"></script><script src="reload.js?v=1"></script></body>
 </html>

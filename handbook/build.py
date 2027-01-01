@@ -8,6 +8,12 @@ for f in ("content_a.py", "content_b.py"):
     exec((D / f).read_text("utf-8"), ns)
 CH = ns["CH"]
 AB = re.compile(r"(?:\be\.g|\bi\.e|\bet al|\bvs|\bed|\bNo|\bmax|\bFig)\.$")
+BRAND = {"gadoxetate": "Primovist/Eovist", "gadobenate": "MultiHance", "gadobutrol": "Gadovist", "gadoterate": "Dotarem", "gadoteridol": "ProHance", "gadopiclenol": "Elucirem/Vueway",
+         "gadoquatrane": "Ambelvist", "gadodiamide": "Omniscan", "gadopentetate dimeglumine": "Magnevist", "gadoversetamide": "OptiMARK"}
+BRX = re.compile(r"(?<!\()\b(" + "|".join(sorted(BRAND, key=len, reverse=True)) + r")\b", re.I)
+def trade(t):
+    """顯影劑一律寫成「商品名 (學名)」；內容檔只寫學名，產生網頁時自動加上。"""
+    return BRX.sub(lambda m: f"{BRAND[m[1].lower()]} ({m[1].lower()})", t)
 def sents(t):
     """切成句子（避開 e.g.、vs. 等縮寫）。"""
     out, p = [], 0
@@ -72,11 +78,11 @@ for c in CH:
             k += 1; key = f'{c["id"]}-{k}'
             if isinstance(i, dict):
                 h = "".join(f"<th scope=col>{e(x)}</th>" for x in i["head"])
-                rows = "".join("<tr>" + "".join((f"<th scope=row>{e(x)}</th>" if j == 0 else f"<td>{e(x)}</td>") for j, x in enumerate(r)) + "</tr>" for r in i["rows"])
+                rows = "".join("<tr>" + "".join((f"<th scope=row>{e(trade(x))}</th>" if j == 0 else f"<td>{e(trade(x))}</td>") for j, x in enumerate(r)) + "</tr>" for r in i["rows"])
                 inner = f'<div class="tw"><table lang="en"><thead><tr>{h}</tr></thead><tbody>{rows}</tbody></table></div><p class="cap">{e(i["cap"])}{chips(i["refs"])}</p>'
                 cls = "it tb"
             else:
-                inner = "<p>" + " ".join(e(t) + chips(rs) for t, rs in pairs(i)) + "</p>"; cls = "it"
+                inner = "<p>" + " ".join(e(trade(t)) + chips(rs) for t, rs in pairs(i)) + "</p>"; cls = "it"
             b.append(f'<li class="{cls}" id="{key}"><label class="ck"><input type="checkbox" data-k="{hk(i)}" aria-label="標記為已熟悉" title="讀熟了就打勾"></label><div class="tx">{inner}</div></li>')
         b.append("</ul></div>")
     b.append("</section>"); body.append("".join(b))

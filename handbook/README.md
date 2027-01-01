@@ -24,3 +24,11 @@
 
 每週一由排程檢查 `../data.json` 新出現的 Guideline、Consensus、RADS、Statement，符合收錄範圍的寫入筆記。
 `seen.json` 記錄已評估過的連結（無論是否收錄），避免重複處理。
+
+## 顯示與速度規則（2027-01-02，與腹部泌尿婦科站一致）
+- 顯影劑寫「商品名（學名）」，例：Primovist（gadoxetate）。筆記內容檔只寫學名，`handbook/build.py` 的 `BRAND` 會自動加商品名；新藥在那裡補一筆。
+- MRI sequence 與 phase 名稱全用英文（T1WI、fat-suppressed T2WI、arterial phase、bi-phase CT）。首頁指引重點的中文句子也一樣。
+- 手機按鍵文字不可斷行；比較表一列一個選項，第一欄要有欄名。
+- `sw.js`：頁面先開手機裡的備份，背景更新後顯示「這一頁有新版，點此更新」。改版時把 `CACHE` 版號加一；改 js／css 時把各頁與 `PRE` 裡的 `?v=` 一起加一。
+- `abstracts.json` 很大，點「摘要」才下載，不要改回開頁就載入。
+- `reload.js`：App 內每一頁的重新整理鍵與新版提示；`nowrap.js`：數字與單位等不拆行。新頁面都要載入這兩支。
