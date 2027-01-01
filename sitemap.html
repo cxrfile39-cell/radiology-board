@@ -33,6 +33,8 @@ main{max-width:980px;margin:0 auto;padding:14px 18px 60px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .hd{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;color:var(--ink);font:600 14.5px "IBM Plex Sans","Noto Sans TC",sans-serif;padding:9px 13px;cursor:pointer;text-align:left}
 .hd .ar{color:var(--dim);font:12px "IBM Plex Mono",monospace;width:12px}
+.hd .nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 7px;min-width:0}
+.hd .en{font-weight:400;font-size:12.5px;color:var(--mut)}
 .hd .ct{margin-left:auto;font:400 11.5px "IBM Plex Mono",monospace;color:var(--dim);white-space:nowrap}
 .bd{border-top:1px solid var(--line);padding:4px 13px 10px}
 .br.closed .bd{display:none}
@@ -64,10 +66,23 @@ mark{background:color-mix(in srgb,var(--acc2) 35%,transparent);color:inherit;bor
 @media (max-width:640px){
   header{position:static;padding:10px 12px}
   main{padding:10px 10px 50px}
-  .trunk{margin-left:8px;padding-left:14px}
-  .br::before{left:-14px;width:12px}
-  .br:last-child::after{left:-16px}
-  .row{grid-template-columns:1fr;gap:5px}
+  .trunk{margin-left:6px;padding-left:10px}
+  .br::before{left:-10px;width:8px}
+  .br:last-child::after{left:-12px}
+  .row{grid-template-columns:40px 1fr;gap:8px}
+  .row .lb{margin-top:7px}
+  .row.stw{grid-template-columns:1fr;gap:6px}
+  .row.stw .lb{margin-top:0}
+  .hd{flex-wrap:wrap;padding:10px 11px;row-gap:2px}
+  .hd .ct{flex-basis:100%;margin-left:20px}
+  .bd{padding:4px 10px 10px}
+  a.ch{padding:6px 12px;font-size:13px;line-height:1.35}
+  .chips{gap:7px}
+  .site{padding:9px 10px}
+  .site .tt a{display:inline-block;padding:3px 0}
+  .xr a,.see{line-height:1.9}
+  .tbtn{padding:6px 11px}
+  .root{padding:10px 11px}
   .lb{justify-self:start}
   input[type=search]{width:100%}
 }
@@ -148,11 +163,11 @@ function branch(b,k){
   const rows=[
     b.p&&`<div class="row"><span class="lb pn">面板</span><div class="chips">${panels(b)}</div></div>`,
     b.h&&`<div class="row hb"><span class="lb hb">筆記</span><div class="chips">${b.h.map(([t,c])=>A(t,"handbook/#"+c)).join("")}</div></div>`,
-    b.s&&`<div class="row"><span class="lb st">分站</span><div>${b.s.map(site).join("")}</div></div>`,
+    b.s&&`<div class="row stw"><span class="lb st">分站</span><div>${b.s.map(site).join("")}</div></div>`,
     b.t&&`<div class="row"><span class="lb tl">工具</span><div class="chips">${b.t.map(([t,u])=>A(t,u)).join("")}</div></div>`,
     b.see&&`<div class="see">另見：${esc(b.see)}</div>`].filter(Boolean).join("");
   const tags=[b.p&&`${b.p.length} 面板`,b.h&&`${b.h.length} 筆記`,b.s&&`${b.s.length} 分站`].filter(Boolean).join(" · ");
-  return `<div class="br"><div class="card"><button class="hd"><span class="ar">▾</span><span>${b.i} ${esc(b.n)}</span><span class="ct">${tags}</span></button><div class="bd">${rows}</div></div></div>`;
+  return `<div class="br"><div class="card"><button class="hd"><span class="ar">▾</span><span class="nm"><span>${b.i} ${esc(b.n.split(" ")[0])}</span>${b.n.includes(" ")?`<span class="en">${esc(b.n.slice(b.n.indexOf(" ")+1))}</span>`:""}</span><span class="ct">${tags}</span></button><div class="bd">${rows}</div></div></div>`;
 }
 const tree=document.getElementById("tree");
 tree.innerHTML=B.map(branch).join("");
