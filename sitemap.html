@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>網站地圖 · Radiology Board</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#123a4a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1316;--panel:#161b1f;--line:#2c343a;--ink:#e6e9eb;--mut:#8a959e;--dim:#5d6870;--acc:#7cc4b0;--acc2:#e3b26b;--sub:#8fb4ea;--syn:#c6a3ee}
+@media (prefers-color-scheme: light){:root{--bg:#f3f4f2;--panel:#fff;--line:#d5dad7;--ink:#1b2125;--mut:#5c676e;--dim:#8c969c;--acc:#2f7f6c;--acc2:#a86b12;--sub:#2563a8;--syn:#6d4bb3}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 18px 10px}
+h1{margin:0;font-size:17px;font-weight:600}
+h1 small{font:400 12px "IBM Plex Mono",monospace;color:var(--mut);margin-left:8px}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}
+.tbtn{background:none;border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:3px 9px;font:12px "IBM Plex Mono",monospace;cursor:pointer;text-decoration:none;white-space:nowrap}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px;align-items:center;font-size:12.5px;color:var(--mut)}
+input[type=search]{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:4px 8px;font:inherit;font-size:12.5px;width:200px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--mut)}
+.k{font:11px "IBM Plex Mono",monospace;border:1px solid var(--line);border-radius:5px;padding:0 5px;white-space:nowrap}
+.k.pn{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 50%,transparent)}
+.k.hb{color:var(--acc2);border-color:color-mix(in srgb,var(--acc2) 50%,transparent)}
+.k.st{color:var(--sub);border-color:color-mix(in srgb,var(--sub) 50%,transparent)}
+.k.sy{color:var(--syn);border-color:color-mix(in srgb,var(--syn) 50%,transparent)}
+.k.tl{color:var(--mut)}
+main{max-width:980px;margin:0 auto;padding:14px 18px 60px}
+.root{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.root b{font-size:15px}
+ul.tree{list-style:none;margin:0;padding:0 0 0 18px}
+ul.tree ul{list-style:none;margin:0;padding:0 0 0 22px}
+.tree li{position:relative;padding:3px 0 3px 16px}
+.tree li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1px solid var(--line)}
+.tree li:last-child::before{bottom:auto;height:16px}
+.tree li::after{content:"";position:absolute;left:0;top:16px;width:12px;border-top:1px solid var(--line)}
+.nd{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;max-width:100%}
+.grp>.nd{font-weight:600;font-size:14.5px}
+.tg{background:none;border:0;color:var(--mut);cursor:pointer;font:12px "IBM Plex Mono",monospace;padding:0 2px;width:16px}
+a.lk{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--dim)}
+a.lk:hover{color:var(--acc);border-bottom-color:var(--acc)}
+.ds{color:var(--mut);font-size:12.5px}
+.site>.nd{background:color-mix(in srgb,var(--sub) 8%,var(--panel));border:1px solid color-mix(in srgb,var(--sub) 35%,transparent);border-radius:8px;padding:3px 9px}
+.hide{display:none}
+mark{background:color-mix(in srgb,var(--acc2) 35%,transparent);color:inherit;border-radius:3px}
+.foot{color:var(--dim);font-size:12px;margin-top:26px;line-height:1.7}
+@media (max-width:640px){header{position:static;padding:10px 12px}main{padding:10px 10px 50px}ul.tree{padding-left:4px}ul.tree ul{padding-left:12px}input[type=search]{width:100%}}
+</style>
+<script data-goatcounter="https://cxrfile2.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>🌳 網站地圖<small>次專科與分站的關係</small></h1>
+    <span><a class="tbtn" href="./">← 回指引面板</a></span>
+  </div>
+  <div class="ctrl">
+    <input type="search" id="q" placeholder="搜尋科別、章節或網站">
+    <button class="tbtn" id="ex">全部展開</button><button class="tbtn" id="co">全部收合</button>
+  </div>
+  <div class="ctrl legend">
+    <span class="k pn">面板</span>首頁指引與文章
+    <span class="k hb">筆記</span>放射重點筆記的章節
+    <span class="k st">分站</span>獨立網站
+    <span class="k sy">每週同步</span>放射筆記自動補進分站筆記
+  </div>
+</header>
+<main>
+  <div class="root"><b>📡 Radiology Board</b>
+    <a class="lk" href="./">指引面板</a><a class="lk" href="handbook/">📖 重點筆記</a><a class="lk" href="conferences.html">🗓 國際會議</a><a class="lk" href="reading-quiz/">閱片出題工具</a>
+  </div>
+  <ul class="tree" id="tree"></ul>
+  <div class="foot">
+    面板連結會打開指引面板並只勾選該科；筆記連結跳到放射重點筆記該章。分站的重點筆記每週一由各站的 GitHub Actions 從放射重點筆記補入對應章節尚未收錄的條目（「放射重點筆記補充」章）。MRI 原理教室是互動教學網站，不在同步範圍。
+  </div>
+</main>
+<script>
+const G="https://cxrfile39-cell.github.io/";
+const BL=`${G}breast-board/`,HL=`${G}heart-lung-board/`,NM=`${G}neuro-hn-msk-board/`,MRI=`${G}mri-board/`;
+/* 節點：[類型, 名稱, 連結, 說明, 子節點]；類型 g=大類 pn=面板 hb=筆記章 st=分站 sp=分站頁 sy=同步 tl=工具 */
+const P=ids=>`./#p=${ids}`, H=id=>`handbook/#${id}`;
+const T=[
+ ["g","🧠 神經放射 Neuroradiology","","",[
+   ["pn","Brain",P("neuro")],["pn","Spine",P("spine")],["pn","Head & Neck",P("hn")],["pn","Thyroid",P("thyroid"),"歸在 Head & Neck 之下"],
+   ["pn","Neurointerventional / INR",P("nir"),"介入放射大類"],
+   ["hb","神經影像 Neuroradiology",H("nr")],["hb","頭頸影像 Head & neck",H("hn")],
+   ["st","Neuro · Head & Neck · MSK Board",NM,"三領域合一的分站",[
+     ["sp","🧠 神經重點筆記",NM+"handbook/neuro.html"],["sp","👂 頭頸重點筆記",NM+"handbook/hn.html"],["sp","🦴 骨骼肌肉重點筆記",NM+"handbook/msk.html"],
+     ["sy","放射筆記 nr → neuro.html、hn → hn.html","","每週一同步"]]]]],
+ ["g","🫁 胸腔 Chest","","",[
+   ["pn","Thoracic",P("chest")],["pn","Cardiac",P("cardiac")],["pn","Breast",P("breast")],
+   ["hb","胸腔影像 Chest",H("ch")],["hb","心臟血管影像 Cardiovascular",H("cv")],["hb","乳房影像 Breast",H("br")],
+   ["st","Heart & Lung Board",HL,"心臟與肺臟合一的分站（內科、外科、放射）",[
+     ["sp","🫀 心臟重點筆記",HL+"handbook/heart.html"],["sp","🫁 肺臟重點筆記",HL+"handbook/lung.html"],
+     ["sp","💊 健保給付",HL+"nhi.html"],["sp","🗓 心肺國際會議",HL+"meetings.html"],
+     ["sy","放射筆記 cv → heart.html、ch → lung.html","","每週一同步"],
+     ["sp","心臟 MRI、灌流等章節 → MRI 原理教室",MRI,"連結"]]],
+   ["st","Breast Board",BL,"乳房外科、腫瘤、放射三部分",[
+     ["sp","🎗️ 乳房重點筆記",BL+"handbook/"],["sp","💊 健保給付",BL+"nhi.html"],
+     ["sy","放射筆記 br → handbook/","","每週一同步"],
+     ["sp","乳房腫瘤面板 → 血液腫瘤網站乳癌篩選頁",G+"hemaonco/","連結"]]]]],
+ ["g","🫃 腹部 Abdominal","","",[
+   ["g","GI","","",[["pn","Liver / Biliary",P("abd")],["pn","Pancreas",P("pancreas")],["pn","Spleen",P("spleen")],["pn","GI Tract / Abdomen",P("gitract")]]],
+   ["g","GU","","",[["pn","Genitourinary",P("gu")],["pn","Prostate",P("prostate")]]],
+   ["g","GYN","","",[["pn","GYN / Women's Imaging",P("women")]]],
+   ["pn","腹部全部面板",P("abd,pancreas,spleen,gitract,gu,prostate,women")],
+   ["hb","腸胃與肝膽胰影像 GI & hepatobiliary",H("gi")],["hb","泌尿生殖與婦科影像 GU & gynecology",H("gu")]]],
+ ["g","🦴 骨骼肌肉 Musculoskeletal","","",[
+   ["pn","Musculoskeletal",P("msk")],["pn","Interventional Pain",P("pain"),"介入放射大類"],["hb","骨骼肌肉影像 Musculoskeletal",H("ms")],
+   ["st","Neuro · Head & Neck · MSK Board",NM,"",[["sp","🦴 骨骼肌肉重點筆記",NM+"handbook/msk.html"],["sy","放射筆記 ms → msk.html","","每週一同步"]]]]],
+ ["g","🧸 小兒 Pediatric","","",[["pn","Pediatric",P("peds")],["hb","小兒影像 Pediatric",H("pe")]]],
+ ["g","🚑 急診 Emergency","","",[["pn","Emergency",P("er")]]],
+ ["g","☢️ 核醫 Nuclear Medicine","","",[["pn","Nuclear Medicine",P("nm")],["pn","Molecular Imaging",P("mol"),"進階影像大類"],["hb","核醫與腫瘤療效評估 Nuclear medicine & oncologic response",H("nm")]]],
+ ["g","🩸 血管與介入 Vascular & IR","","",[
+   ["pn","Vascular Imaging",P("vasc")],["pn","Vascular & Interventional",P("vir")],["pn","Interventional Oncology",P("io")],
+   ["pn","Neurointerventional / INR",P("nir")],["pn","Interventional Pain",P("pain")],["hb","介入放射 Interventional radiology",H("ir")]]],
+ ["g","🔬 進階影像 Advanced Imaging","","",[
+   ["pn","Cardiovascular Imaging",P("cvi")],["pn","Advanced CT",P("adct")],["pn","Advanced MRI",P("admri")],["pn","Quantitative Imaging",P("quant")],
+   ["pn","Imaging Informatics",P("info")],["pn","AI in Radiology",P("ai")],["hb","超音波 Ultrasound",H("us")],
+   ["st","🧲 MRI 原理互動教室",MRI,"19 章模擬器、測驗、名詞表、序列對照",[["sp","Pulseq 互動手冊（姊妹站）",G+"pulseq-manual/"]]]]],
+ ["g","🛡️ 安全與物理 Safety & Physics","","",[
+   ["pn","Contrast / Safety",P("safety")],["hb","對比劑 Contrast media",H("cm")],["hb","放射物理與輻射防護 Physics",H("rp"),"章首連到 MRI 原理教室"],
+   ["st","🧲 MRI 原理互動教室",MRI,"MRI 安全、假影、訊雜比章節"]]],
+ ["g","📋 跨科別","","",[["hb","近兩年指引更新 Guideline & consensus update",H("upd")],["tl","🗓 國際會議","conferences.html"],["tl","閱片出題工具","reading-quiz/"]]]
+];
+const KL={pn:"面板",hb:"筆記",st:"分站",sp:"",sy:"每週同步",tl:"工具",g:""};
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function li([t,n,u,d,kids]){
+  const ext=u&&/^https?:/.test(u)&&!u.startsWith(location.origin+"/radiology-board");
+  const name=u?`<a class="lk" href="${esc(u)}"${ext?' target="_blank" rel="noopener"':''}>${esc(n)}${ext?" ↗":""}</a>`:`<span>${esc(n)}</span>`;
+  const tag=KL[t]?`<span class="k ${t}">${KL[t]}</span>`:"";
+  const has=kids&&kids.length;
+  return `<li class="${t==="g"?"grp":t==="st"?"site":""}"><span class="nd">${has?'<button class="tg" aria-label="展開或收合">▾</button>':""}${tag}${name}${d?`<span class="ds">${esc(d)}</span>`:""}</span>${has?`<ul>${kids.map(li).join("")}</ul>`:""}</li>`;
+}
+const tree=document.getElementById("tree");
+tree.innerHTML=T.map(li).join("");
+const setOpen=(l,o)=>{const u=l.querySelector(":scope>ul"),b=l.querySelector(":scope>.nd>.tg");if(!u)return;u.classList.toggle("hide",!o);b.textContent=o?"▾":"▸"};
+tree.addEventListener("click",e=>{const b=e.target.closest(".tg");if(!b)return;const l=b.closest("li");setOpen(l,l.querySelector(":scope>ul").classList.contains("hide"))});
+const all=()=>tree.querySelectorAll("li");
+document.getElementById("ex").onclick=()=>all().forEach(l=>setOpen(l,true));
+document.getElementById("co").onclick=()=>all().forEach(l=>setOpen(l,!l.classList.contains("grp")));
+document.getElementById("co").click();
+const orig=new Map();
+document.getElementById("q").addEventListener("input",e=>{
+  const q=e.target.value.trim().toLowerCase();
+  all().forEach(l=>{l.classList.remove("hide");const nd=l.querySelector(":scope>.nd");if(!orig.has(nd))orig.set(nd,nd.innerHTML);nd.innerHTML=orig.get(nd)});
+  if(!q){document.getElementById("co").click();return}
+  [...all()].reverse().forEach(l=>{
+    const self=l.querySelector(":scope>.nd").textContent.toLowerCase().includes(q);
+    const kid=[...l.querySelectorAll(":scope>ul>li")].some(c=>!c.classList.contains("hide"));
+    l.classList.toggle("hide",!(self||kid));
+    if(self||kid) setOpen(l,true);
+    if(self) l.querySelectorAll(":scope>.nd a, :scope>.nd>span:not(.k)").forEach(x=>{x.innerHTML=x.innerHTML.replace(new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi"),m=>`<mark>${m}</mark>`)});
+  });
+});
+</script>
+</body>
+</html>
